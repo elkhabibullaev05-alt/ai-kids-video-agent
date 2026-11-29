@@ -1,0 +1,1988 @@
+{
+ "id": "20261129-1-boston-molasses-wave",
+ "plot": "Second person, daily-life format: you are a wagon driver in Boston's North End in January 1919; eleven chapters cover the neighborhood, the giant leaking molasses tank, the man who built it without testing it, winter life, the warm day, the rupture, the wave, the Navy cadets' rescue, the cleanup, the court case, and the last chapter answers how a syrup could kill (cold air thickened it) plus the legend that the street still smells sweet.",
+ "script": {
+  "title": "Boston Molasses Flood, 1919",
+  "lead_in": 0,
+  "set": {
+   "place": "village",
+   "fog": 0.04,
+   "eyes": 0,
+   "moonlight": 12
+  },
+  "chars": {
+   "you": {
+    "name": "You",
+    "voice": "am_liam",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.55,
+     0.36,
+     0.2
+    ],
+    "kind": "human",
+    "size": 0.86,
+    "home": [
+     -3,
+     9
+    ]
+   },
+   "isaac": {
+    "name": "Isaac Gonzales",
+    "voice": "am_eric",
+    "speed": 0.96,
+    "pitch": -1,
+    "color": [
+     0.2,
+     0.3,
+     0.22
+    ],
+    "kind": "human",
+    "size": 0.93,
+    "home": [
+     3,
+     12
+    ]
+   },
+   "jell": {
+    "name": "Arthur Jell",
+    "voice": "am_onyx",
+    "speed": 0.94,
+    "pitch": -2,
+    "color": [
+     0.15,
+     0.15,
+     0.2
+    ],
+    "kind": "human",
+    "size": 0.97,
+    "home": [
+     6,
+     14
+    ]
+   },
+   "cadet": {
+    "name": "Navy Cadet",
+    "voice": "am_puck",
+    "speed": 1.02,
+    "pitch": 1,
+    "color": [
+     0.12,
+     0.2,
+     0.45
+    ],
+    "kind": "human",
+    "size": 0.9,
+    "home": [
+     -6,
+     13
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "am_michael",
+    "speed": 0.97,
+    "pitch": -1
+   }
+  },
+  "props": [
+   {
+    "id": "lamp",
+    "type": "ball",
+    "color": [
+     1.0,
+     0.72,
+     0.35
+    ],
+    "glow": 4.0,
+    "visible": true,
+    "scale": 0.35,
+    "at": [
+     -4,
+     9,
+     1.8
+    ]
+   },
+   {
+    "id": "tank",
+    "type": "box",
+    "color": [
+     0.36,
+     0.2,
+     0.08
+    ],
+    "glow": 0.5,
+    "visible": true,
+    "scale": 1.6,
+    "at": [
+     5,
+     15,
+     0
+    ]
+   },
+   {
+    "id": "wheel",
+    "type": "wheel",
+    "color": [
+     0.45,
+     0.3,
+     0.15
+    ],
+    "glow": 0.6,
+    "visible": true,
+    "scale": 0.8,
+    "at": [
+     -1,
+     12,
+     1.0
+    ]
+   },
+   {
+    "id": "pail",
+    "type": "cone",
+    "color": [
+     0.55,
+     0.32,
+     0.1
+    ],
+    "glow": 0.7,
+    "visible": true,
+    "scale": 0.7,
+    "at": [
+     2,
+     10,
+     0
+    ]
+   }
+  ],
+  "beats": [
+   {
+    "who": "narr",
+    "say": "January 15, 1919. Boston. Just after lunch, a wave as tall as a two-story house rolls down the street at 35 miles an hour. And it isn't water.",
+    "cam": "overhead",
+    "do": [
+     [
+      "you",
+      "enter:left"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "tank",
+      "bounce"
+     ]
+    ],
+    "text": "IT ISN'T WATER",
+    "sfx": "alarm"
+   },
+   {
+    "who": "you",
+    "say": "Wait. Why is the street turning brown? Why is everybody running?",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "to:3,10,0"
+     ],
+     [
+      "you",
+      "eyes_big"
+     ],
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ]
+    ],
+    "text": "WHAT IS THAT?"
+   },
+   {
+    "who": "isaac",
+    "say": "I told them that tank was going to break. I told them a hundred times!",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "isaac",
+      "enter:right"
+     ],
+     [
+      "tank",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:4,12,1.8"
+     ]
+    ],
+    "text": "I WARNED THEM"
+   },
+   {
+    "who": "narr",
+    "say": "Today, you live in Boston's North End in the winter of 1919. You'll learn the work, the food, the cold, and the giant tank by the water. And at the end, the strangest question of all: how can something this sweet be this deadly?",
+    "cam": "two:you,isaac",
+    "do": [
+     [
+      "isaac",
+      "to:2,11,0"
+     ],
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ]
+    ],
+    "text": "YOU LIVE HERE NOW"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter one. Who are you, and what do you do all day?",
+    "cam": "prop:wheel",
+    "do": [
+     [
+      "wheel",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "1. WHO ARE YOU?"
+   },
+   {
+    "who": "you",
+    "say": "I drive a horse and wagon for the docks. Barrels, crates, coal, whatever pays.",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "HORSE AND WAGON"
+   },
+   {
+    "who": "narr",
+    "say": "The North End is the oldest and most crowded part of Boston. Thousands of families are packed into brick buildings, most of them newcomers from Italy.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "A CROWDED CORNER"
+   },
+   {
+    "who": "narr",
+    "say": "A family of six might share two small rooms. There's often one toilet for the whole hallway, and the bathtub is a metal tub in the kitchen.",
+    "cam": "prop:pail",
+    "do": [
+     [
+      "pail",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "SIX PEOPLE, TWO ROOMS"
+   },
+   {
+    "who": "you",
+    "say": "I'm up before the sun. I feed the horse, load the wagon, and I'm on the street by six.",
+    "cam": "two:you,isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "LONG DAYS"
+   },
+   {
+    "who": "isaac",
+    "say": "Ten hours of work, six days a week. That's normal here. Nobody complains out loud.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "isaac",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "TEN HOURS A DAY"
+   },
+   {
+    "who": "narr",
+    "say": "Above your head, the elevated train rattles along Commercial Street on iron legs. Under it are wagons, trucks, horses, kids, and the smell of the harbor.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "TRAINS OVERHEAD"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter two. What is that giant tank by the water?",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "tank",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "2. THE GIANT TANK"
+   },
+   {
+    "who": "you",
+    "say": "Every day I drive past that thing. It's huge. What's even in there?",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "WHAT'S INSIDE?"
+   },
+   {
+    "who": "isaac",
+    "say": "Molasses. Thick, brown, sticky molasses. Ships bring it up from Cuba and pump it right in.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "MOLASSES"
+   },
+   {
+    "who": "narr",
+    "say": "The tank is 50 feet tall, about as high as a four-story building. It's 90 feet across, almost the length of a basketball court.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "isaac",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "50 FEET TALL"
+   },
+   {
+    "who": "narr",
+    "say": "When it's full, it holds about 2.3 million gallons. That's enough to fill more than three Olympic swimming pools, all of it sweet and sticky.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "2.3 MILLION GALLONS"
+   },
+   {
+    "who": "you",
+    "say": "Who needs that much molasses? That's a lot of cookies.",
+    "cam": "two:you,isaac",
+    "do": [
+     [
+      "you",
+      "laugh"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "WHY SO MUCH?"
+   },
+   {
+    "who": "isaac",
+    "say": "Not cookies. They turn it into alcohol. Industrial alcohol, for making explosives.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "isaac",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "NOT FOR COOKIES"
+   },
+   {
+    "who": "narr",
+    "say": "During World War One, fermented molasses was turned into alcohol for munitions. The company behind the tank, United States Industrial Alcohol, was making a lot of money.",
+    "cam": "prop:pail",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "SUGAR FOR BOMBS"
+   },
+   {
+    "who": "narr",
+    "say": "Now the war is over. But a new law is coming that will ban alcohol in America. Historians say the company may have planned to make rum and sell it first.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "BEFORE PROHIBITION"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter three. Who built this thing, and did anyone check it?",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "tank",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "3. WHO BUILT IT?"
+   },
+   {
+    "who": "jell",
+    "say": "Arthur Jell. I'm in charge here. And we built this tank fast, because we had to.",
+    "cam": "close:jell",
+    "do": [
+     [
+      "jell",
+      "enter:right"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ]
+    ],
+    "text": "THE BOSS"
+   },
+   {
+    "who": "narr",
+    "say": "Arthur Jell was a company money man, not an engineer. He couldn't even read a blueprint. But he was put in charge of building the tank in 1915.",
+    "cam": "two:jell,isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "NOT AN ENGINEER"
+   },
+   {
+    "who": "you",
+    "say": "So, did you test it before you filled it up?",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "DID YOU TEST IT?"
+   },
+   {
+    "who": "jell",
+    "say": "We put in a few inches of water. It didn't leak. Good enough.",
+    "cam": "close:jell",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "jell",
+      "to:5,13,0"
+     ]
+    ],
+    "text": "SIX INCHES"
+   },
+   {
+    "who": "narr",
+    "say": "That's true. The usual test was to fill a new tank all the way with water. This one got about six inches, and then the molasses went in.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "isaac",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "ONLY SIX INCHES"
+   },
+   {
+    "who": "isaac",
+    "say": "The steel is too thin. You can hear it. Nobody wants to hear it.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "TOO THIN"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter four. Why do the kids carry buckets to the tank?",
+    "cam": "prop:pail",
+    "do": [
+     [
+      "pail",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "4. THE TANK THAT CRIES"
+   },
+   {
+    "who": "you",
+    "say": "Hey, what are those kids doing by the wall of the tank with their pails?",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "FREE CANDY"
+   },
+   {
+    "who": "isaac",
+    "say": "It leaks. Brown syrup runs down the seams. The kids catch it and take it home.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "isaac",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "IT LEAKS"
+   },
+   {
+    "who": "narr",
+    "say": "That's in the history books. North End kids filled pails and cans with the molasses dripping down the side. For poor families, it was free sugar.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "isaac",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "LEAKING FROM DAY ONE"
+   },
+   {
+    "who": "narr",
+    "say": "Neighbors complained about the leaks. So what did the company do? It painted the whole tank brown. That way the dripping was harder to see.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "PAINTED BROWN"
+   },
+   {
+    "who": "you",
+    "say": "They didn't fix it. They just painted it so we couldn't see it?",
+    "cam": "two:you,isaac",
+    "do": [
+     [
+      "you",
+      "shake"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "THEY PAINTED IT?"
+   },
+   {
+    "who": "isaac",
+    "say": "And at night, it groans. A low sound, like something big is breathing in there.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "IT GROANS"
+   },
+   {
+    "who": "narr",
+    "say": "Isaac Gonzales was a real worker at the tank. He was so scared it would burst that he lost sleep over it. He reported the leaks and the noises again and again.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "jell",
+      "to:3,13.5,0"
+     ]
+    ],
+    "text": "A WORRIED WORKER"
+   },
+   {
+    "who": "jell",
+    "say": "It's fine. Molasses always leaks a little. Get back to work.",
+    "cam": "close:jell",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "jell",
+      "to:6,12,0"
+     ]
+    ],
+    "text": "STOP WORRYING"
+   },
+   {
+    "who": "narr",
+    "say": "His boss brushed him off. The tank stayed full, the seams kept weeping, and life in the North End went on around it.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "NOTHING CHANGED"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter five. How do you survive a Boston winter in 1919?",
+    "cam": "prop:wheel",
+    "do": [
+     [
+      "wheel",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "isaac",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "5. A BOSTON WINTER"
+   },
+   {
+    "who": "you",
+    "say": "My fingers freeze to the reins in the morning. The horse's breath looks like smoke.",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "sad"
+     ],
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "SO COLD"
+   },
+   {
+    "who": "narr",
+    "say": "Homes are heated with a coal stove or nothing at all. You sleep in your clothes. Kids share one bed to stay warm.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "COAL AND STOVES"
+   },
+   {
+    "who": "narr",
+    "say": "Lunch might be bread, cheese, a few olives, maybe a little sausage if it's a good week. Dinner is pasta and beans. Meat is for Sundays.",
+    "cam": "prop:pail",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "isaac",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "WHAT YOU EAT"
+   },
+   {
+    "who": "you",
+    "say": "Snow, then slush, then ice. The wagon wheels slide all over the cobblestones.",
+    "cam": "two:you,isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "SNOW AND SLUSH"
+   },
+   {
+    "who": "narr",
+    "say": "In the days before January 15, Boston was bitterly cold. Molasses doesn't like the cold. It gets thick and slow, almost like taffy.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "A FROZEN WEEK"
+   },
+   {
+    "who": "isaac",
+    "say": "Big ship came in from Cuba this week. They pumped in fresh, warm molasses on top of the cold stuff. The tank is almost full.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "A NEW SHIPMENT"
+   },
+   {
+    "who": "narr",
+    "say": "That's also true. A few days before the disaster, a tanker delivered a huge load. The tank was close to full, holding about 2.3 million gallons.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "tank",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "jell",
+      "to:5,13,0"
+     ]
+    ],
+    "text": "FILLED TO THE TOP"
+   },
+   {
+    "who": "narr",
+    "say": "Then, on January 15, the weather flipped. The temperature climbed into the 40s. After a frozen week, it felt like spring.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "A STRANGE WARM DAY"
+   },
+   {
+    "who": "you",
+    "say": "Finally, some sun! I'm eating lunch outside today, right by the water.",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "happy"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "LUNCH OUTSIDE"
+   },
+   {
+    "who": "narr",
+    "say": "And so did a lot of people. Workers ate on the docks. Kids played in the street. Firemen rested in the firehouse next door.",
+    "cam": "two:you,isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "isaac",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "EVERYONE OUTSIDE"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter six. What does a tank sound like when it breaks?",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "tank",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "6. 12:30 PM"
+   },
+   {
+    "who": "isaac",
+    "say": "Do you hear that? That rumble? That's not the train.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "isaac",
+      "eyes_big"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "isaac",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "LISTEN!"
+   },
+   {
+    "who": "narr",
+    "say": "At about 12:30, people heard a low rumble. Many thought it was the elevated train coming. Then came a sound like a machine gun.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "isaac",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "A DEEP RUMBLE"
+   },
+   {
+    "who": "narr",
+    "say": "Witnesses said it was the metal rivets popping out of the tank, one after another. Then the steel walls ripped open like a paper bag.",
+    "cam": "prop:wheel",
+    "do": [
+     [
+      "wheel",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "POPPING RIVETS"
+   },
+   {
+    "who": "you",
+    "say": "The tank is splitting! Run! Get away from the water!",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "eyes_big"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "RUN!"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter seven. Can you outrun a wave of syrup?",
+    "cam": "overhead",
+    "do": [
+     [
+      "tank",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "jell",
+      "to:3,13.5,0"
+     ]
+    ],
+    "text": "7. THE WAVE"
+   },
+   {
+    "who": "narr",
+    "say": "A wall of molasses burst out, about 25 feet high and 160 feet wide. That's taller than a two-story house and half as wide as a football field.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "25 FEET HIGH"
+   },
+   {
+    "who": "narr",
+    "say": "It moved at about 35 miles an hour. That's as fast as a car on a city street. Nobody on foot could outrun it.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "isaac",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "35 MILES AN HOUR"
+   },
+   {
+    "who": "you",
+    "say": "It's not slow at all! It's coming faster than a horse can run!",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "shake"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "IT'S SO FAST"
+   },
+   {
+    "who": "narr",
+    "say": "Pieces of the tank smashed into the elevated train tracks. The steel legs bent, and a train car was knocked right off the tracks.",
+    "cam": "prop:wheel",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "THE TRAIN TRACKS"
+   },
+   {
+    "who": "narr",
+    "say": "The wave hit the firehouse of Engine 31 and shoved it off its foundation. Firefighters were trapped inside as it caved in.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "THE FIREHOUSE"
+   },
+   {
+    "who": "isaac",
+    "say": "That house was right there. It's gone. The whole thing just folded.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "isaac",
+      "sad"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "isaac",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "HOUSES GONE"
+   },
+   {
+    "who": "narr",
+    "say": "Horses got stuck in the syrup. A newspaper wrote that they died like flies on sticky flypaper. The more they fought, the deeper they sank.",
+    "cam": "prop:pail",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "HORSES TRAPPED"
+   },
+   {
+    "who": "you",
+    "say": "My legs are stuck! It's like wet cement! Somebody help!",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "shake"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "I CAN'T MOVE"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter eight. Who comes to help, and how do you pull someone out of syrup?",
+    "cam": "two:you,cadet",
+    "do": [
+     [
+      "cadet",
+      "enter:left"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ]
+    ],
+    "text": "8. WHO COMES TO HELP?"
+   },
+   {
+    "who": "cadet",
+    "say": "We're cadets from the USS Nantucket. Our ship is right at the dock. Grab my hand!",
+    "cam": "close:cadet",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "cadet",
+      "to:-5,12,0"
+     ]
+    ],
+    "text": "THE NAVY"
+   },
+   {
+    "who": "narr",
+    "say": "That's real. More than a hundred young sailors from the training ship Nantucket ran straight into the mess. Police, firefighters and the Red Cross came right behind them.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "jell",
+      "to:6,12,0"
+     ]
+    ],
+    "text": "SAILORS RUN IN"
+   },
+   {
+    "who": "cadet",
+    "say": "It's up to my waist. Every step is a fight. Keep your head up!",
+    "cam": "two:you,cadet",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "cadet",
+      "to:-3,11.5,0"
+     ]
+    ],
+    "text": "WAIST DEEP"
+   },
+   {
+    "who": "narr",
+    "say": "Rescuers couldn't tell who was a person and who was an animal. Everything was covered in brown. They looked for any movement at all.",
+    "cam": "prop:pail",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "SEEING NOTHING"
+   },
+   {
+    "who": "narr",
+    "say": "And as the afternoon went on, the air got colder again. The molasses got thicker and thicker. By night, parts of it were almost solid.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "isaac",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "IT GETS HARDER"
+   },
+   {
+    "who": "cadet",
+    "say": "It's setting like glue! We have to get them out before dark!",
+    "cam": "close:cadet",
+    "do": [
+     [
+      "cadet",
+      "eyes_big"
+     ],
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "cadet",
+      "to:-6,10.5,0"
+     ]
+    ],
+    "text": "IT'S HARDENING"
+   },
+   {
+    "who": "narr",
+    "say": "In the end, 21 people died and about 150 were hurt. Most were workers. Two were 10-year-old kids who had been out enjoying the warm day.",
+    "cam": "two:jell,isaac",
+    "do": [
+     [
+      "isaac",
+      "sad"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "21 LIVES"
+   },
+   {
+    "who": "narr",
+    "say": "Rescuers searched the wreck for days. Some victims were not found until much later.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "isaac",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "SEARCHING FOR DAYS"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter nine. How do you clean up two million gallons of syrup?",
+    "cam": "prop:pail",
+    "do": [
+     [
+      "pail",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "9. THE STICKIEST CLEANUP"
+   },
+   {
+    "who": "you",
+    "say": "It's on the walls, the windows, the streetcars. It's even on the ceiling.",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "EVERYTHING STICKS"
+   },
+   {
+    "who": "narr",
+    "say": "Crews sprayed the streets with salt water from fireboats, then threw down sand to soak it up. Hundreds of workers scrubbed for weeks.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "jell",
+      "to:5,13,0"
+     ]
+    ],
+    "text": "SALT WATER"
+   },
+   {
+    "who": "narr",
+    "say": "So much syrup washed into the water that Boston Harbor stayed brown for months. People tracked it on their shoes all over the city.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "A BROWN HARBOR"
+   },
+   {
+    "who": "isaac",
+    "say": "On the trolleys, in the phone booths, in the churches. The whole city is sticky.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "isaac",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "IT'S EVERYWHERE"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter ten. Whose fault was it?",
+    "cam": "prop:wheel",
+    "do": [
+     [
+      "wheel",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "10. WHO IS TO BLAME?"
+   },
+   {
+    "who": "jell",
+    "say": "This was no accident. Someone planted a bomb in that tank. Anarchists did this.",
+    "cam": "close:jell",
+    "do": [
+     [
+      "jell",
+      "shake"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "jell",
+      "to:3,13.5,0"
+     ]
+    ],
+    "text": "IT WAS A BOMB"
+   },
+   {
+    "who": "narr",
+    "say": "That really was the company's story. It said troublemakers had blown up the tank. There was no proof of a bomb at all.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "BLAME SOMEONE ELSE"
+   },
+   {
+    "who": "isaac",
+    "say": "No bomb. The tank was weak. I told you every single week.",
+    "cam": "two:jell,isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "isaac",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "I TOLD YOU"
+   },
+   {
+    "who": "narr",
+    "say": "More than a hundred lawsuits were filed. The case dragged on for years. Workers, engineers and neighbors all came to testify.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "isaac",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "THE COURT CASE"
+   },
+   {
+    "who": "narr",
+    "say": "In 1925, a court official ruled that the tank was badly built and unsafe. The company had to pay about 630,000 dollars to the victims and families.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "THE VERDICT, 1925"
+   },
+   {
+    "who": "narr",
+    "say": "After that, Massachusetts and other states made new building rules. Big projects needed an engineer to check the plans and sign them. That rule still keeps you safe today.",
+    "cam": "prop:wheel",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "jell",
+      "to:6,12,0"
+     ]
+    ],
+    "text": "NEW RULES"
+   },
+   {
+    "who": "you",
+    "say": "So every time a building gets an inspection, it's partly because of this street?",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "ALL BECAUSE OF THIS"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter eleven. The strangest question of all.",
+    "cam": "overhead",
+    "do": [
+     [
+      "tank",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "11. THE SWEET MYSTERY"
+   },
+   {
+    "who": "you",
+    "say": "It's syrup. You put it on pancakes. How could syrup kill people?",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "HOW?"
+   },
+   {
+    "who": "narr",
+    "say": "For almost a hundred years, people asked that. A slow, sticky liquid doesn't sound dangerous. So how did it move so fast and trap so many?",
+    "cam": "prop:pail",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "THE QUESTION"
+   },
+   {
+    "who": "narr",
+    "say": "In 2016, scientists at Harvard tested it with models. They found the cold air was the hidden killer.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "SCIENTISTS, 2016"
+   },
+   {
+    "who": "narr",
+    "say": "The molasses inside the tank was warmer and runnier. When it hit the cold winter air, it cooled down fast and turned thick, like cold honey.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "isaac",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "WARM INSIDE, COLD OUTSIDE"
+   },
+   {
+    "who": "isaac",
+    "say": "So it ran fast like water, then grabbed you like glue.",
+    "cam": "close:isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "isaac",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "LIKE A TRAP"
+   },
+   {
+    "who": "narr",
+    "say": "Exactly. It hit with the speed of a flood, then hardened around people. That's why rescuers couldn't pull victims out in time.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "TOO THICK TO ESCAPE"
+   },
+   {
+    "who": "narr",
+    "say": "And there's one more strange part. For years after, people said the North End smelled sweet. Some locals swear that on hot summer days, you can still smell molasses.",
+    "cam": "prop:pail",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "jell",
+      "to:5,13,0"
+     ]
+    ],
+    "text": "THE SMELL"
+   },
+   {
+    "who": "you",
+    "say": "Wait. You're telling me the street still smells like it, a hundred years later?",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "eyes_big"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "STILL THERE?"
+   },
+   {
+    "who": "narr",
+    "say": "Today, the spot is a park with ball fields and a playground. A small sign near the entrance is all that's left of the tank.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "A PARK TODAY"
+   },
+   {
+    "who": "narr",
+    "say": "One worker heard it groan. Kids caught its leaks in buckets. The warning signs were there. Nobody in charge wanted to listen.",
+    "cam": "two:you,isaac",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "isaac",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "THE LESSON"
+   },
+   {
+    "who": "you",
+    "say": "If I'd heard that tank groaning, I'd have stayed far away from that street.",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "sad"
+     ],
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "WOULD YOU?"
+   },
+   {
+    "who": "narr",
+    "say": "So tell me honestly. A leaking tank, a groaning sound, and a warm day by the water. Would you have noticed the warning signs? Tell me in the comments, and subscribe for more true history.",
+    "cam": "prop:tank",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "WOULD YOU NOTICE?"
+   }
+  ]
+ },
+ "long": {
+  "title": "A 25-Foot Wave of Molasses Hit Boston in 1919 🌊",
+  "description": "Would you have noticed the warning signs? Tell me in the comments.\n\nOn January 15, 1919, a 50-foot tank in Boston's North End split open and sent 2.3 million gallons of molasses down Commercial Street at about 35 miles an hour. Live a day as a North End wagon driver: the crowded homes, the leaking tank the kids collected syrup from, the warm winter day, the wave, the Navy cadets who ran in, the court case, and why a syrup turned deadly.\n\nSources:\nhttps://www.britannica.com/event/Great-Molasses-Flood\nhttps://www.boston.gov/news/100-years-ago-today-molasses-crashes-through-bostons-north-end\nhttps://www.bpl.org/blogs/post/bostons-great-molasses-flood\nhttps://news.northeastern.edu/2019/01/15/heres-what-boston-looked-like-after-a-deadly-wave-of-molasses-swallowed-the-north-end\nStephen Puleo, Dark Tide: The Great Boston Molasses Flood of 1919 (2003)\n\n#molassesflood #bostonhistory #truestory",
+  "tags": [
+   "great molasses flood",
+   "boston molasses disaster 1919",
+   "molasses flood",
+   "north end boston history",
+   "commercial street boston",
+   "purity distilling",
+   "united states industrial alcohol",
+   "arthur jell",
+   "isaac gonzales",
+   "uss nantucket cadets",
+   "engine 31 firehouse",
+   "dark tide stephen puleo",
+   "weird american history",
+   "strange disasters",
+   "1919 boston",
+   "Hollowmere Tales",
+   "3D animation"
+  ],
+  "thumb_text": "IT WASN'T WATER",
+  "thumb_beat": 1,
+  "localizations": {
+   "es": {
+    "title": "Una ola de melaza de 25 pies golpeó Boston en 1919 🌊",
+    "description": "¿Habrías notado las señales de alarma? Cuéntamelo en los comentarios.\n\nEl 15 de enero de 1919, un tanque gigante del North End de Boston se partió y 2,3 millones de galones de melaza corrieron por la calle a 35 millas por hora. Así era la vida allí, y por qué un jarabe se volvió mortal."
+   },
+   "pt": {
+    "title": "Uma onda de melaço de 25 pés atingiu Boston em 1919 🌊",
+    "description": "Você teria notado os sinais de alerta? Conte nos comentários.\n\nEm 15 de janeiro de 1919, um tanque gigante no North End de Boston se rompeu e 2,3 milhões de galões de melaço desceram a rua a 35 milhas por hora. Veja como era a vida ali e por que um xarope se tornou mortal."
+   },
+   "ar": {
+    "title": "موجة دبس بارتفاع 25 قدمًا ضربت بوسطن عام 1919 🌊",
+    "description": "هل كنت ستلاحظ علامات الخطر؟ أخبرني في التعليقات.\n\nفي 15 يناير 1919 انشق خزان عملاق في حي نورث إند في بوسطن، فاندفع 2.3 مليون غالون من الدبس في الشارع بسرعة 35 ميلًا في الساعة. هكذا كانت الحياة هناك، ولماذا أصبح شراب حلو قاتلًا."
+   },
+   "fr": {
+    "title": "Une vague de mélasse de 25 pieds a frappé Boston en 1919 🌊",
+    "description": "Aurais-tu remarqué les signes d'alerte ? Dis-le-moi en commentaire.\n\nLe 15 janvier 1919, une cuve géante du North End de Boston s'est fendue et 2,3 millions de gallons de mélasse ont dévalé la rue à 35 miles à l'heure. Voici la vie là-bas, et pourquoi un sirop est devenu mortel."
+   },
+   "ja": {
+    "title": "1919年、高さ25フィートの糖蜜の波がボストンを襲った 🌊",
+    "description": "あなたなら危険のサインに気づけましたか?コメントで教えてください。\n\n1919年1月15日、ボストンのノースエンドで巨大タンクが裂け、230万ガロンの糖蜜が時速35マイルで通りを流れました。当時の暮らしと、甘いシロップがなぜ命を奪ったのかを紹介します。"
+   },
+   "ko": {
+    "title": "1919년, 25피트 당밀 파도가 보스턴을 덮쳤다 🌊",
+    "description": "당신이라면 경고 신호를 알아챘을까요? 댓글로 알려주세요.\n\n1919년 1월 15일, 보스턴 노스엔드의 거대한 탱크가 갈라지며 230만 갤런의 당밀이 시속 35마일로 거리를 휩쓸었습니다. 그곳의 삶과 달콤한 시럽이 왜 치명적이었는지 알아봅니다."
+   },
+   "de": {
+    "title": "Eine 25 Fuß hohe Melassewelle traf Boston 1919 🌊",
+    "description": "Hättest du die Warnzeichen bemerkt? Sag es mir in den Kommentaren.\n\nAm 15. Januar 1919 riss in Bostons North End ein riesiger Tank auf, und 2,3 Millionen Gallonen Melasse schossen mit 35 Meilen pro Stunde durch die Straße. So war das Leben dort, und darum wurde ein Sirup tödlich."
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 22,
+   "top": "THIS WAVE ISN'T WATER",
+   "title": "This 1919 Wave Wasn't Water 🌊 #shorts",
+   "description": "Boston, January 15, 1919: a wave as tall as a house rolled down the street. It wasn't water. Full story: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "molasses flood",
+    "boston",
+    "history",
+    "weird history"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Esta ola de 1919 no era agua 🌊 #shorts",
+     "description": "Boston, 15 de enero de 1919: una ola alta como una casa bajó por la calle. No era agua. Historia completa: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Esta onda de 1919 não era água 🌊 #shorts",
+     "description": "Boston, 15 de janeiro de 1919: uma onda alta como uma casa desceu a rua. Não era água. História completa: {LONG_URL}"
+    },
+    "ar": {
+     "title": "هذه الموجة عام 1919 لم تكن ماءً 🌊 #shorts",
+     "description": "بوسطن، 15 يناير 1919: موجة بطول بيت اندفعت في الشارع، ولم تكن ماءً. القصة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Cette vague de 1919 n'était pas de l'eau 🌊 #shorts",
+     "description": "Boston, 15 janvier 1919 : une vague haute comme une maison a dévalé la rue. Ce n'était pas de l'eau. Histoire complète : {LONG_URL}"
+    },
+    "ja": {
+     "title": "1919年のこの波は水じゃなかった 🌊 #shorts",
+     "description": "1919年1月15日のボストン。家ほどの高さの波が通りを流れた。それは水ではなかった。全編はこちら: {LONG_URL}"
+    },
+    "ko": {
+     "title": "1919년 이 파도는 물이 아니었다 🌊 #shorts",
+     "description": "1919년 1월 15일 보스턴, 집채만 한 파도가 거리를 덮쳤다. 그건 물이 아니었다. 전체 이야기: {LONG_URL}"
+    },
+    "de": {
+     "title": "Diese Welle von 1919 war kein Wasser 🌊 #shorts",
+     "description": "Boston, 15. Januar 1919: Eine Welle so hoch wie ein Haus rollte durch die Straße. Es war kein Wasser. Ganze Geschichte: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 27,
+   "dur": 26,
+   "top": "THEY PAINTED IT BROWN",
+   "title": "They Hid the Leaks With Brown Paint 🛢️ #shorts",
+   "description": "Kids filled buckets from the leaking tank. The company's fix? Paint it brown. Full story: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "boston 1919",
+    "molasses tank",
+    "true story",
+    "history"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Taparon las fugas con pintura marrón 🛢️ #shorts",
+     "description": "Los niños llenaban cubos con lo que goteaba del tanque. ¿La solución de la empresa? Pintarlo de marrón. Historia completa: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Esconderam os vazamentos com tinta marrom 🛢️ #shorts",
+     "description": "Crianças enchiam baldes com o que vazava do tanque. A solução da empresa? Pintá-lo de marrom. História completa: {LONG_URL}"
+    },
+    "ar": {
+     "title": "أخفوا التسريب بطلاء بني 🛢️ #shorts",
+     "description": "كان الأطفال يملؤون الدلاء مما يتسرب من الخزان. حل الشركة؟ طلاؤه باللون البني. القصة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Ils ont caché les fuites avec de la peinture 🛢️ #shorts",
+     "description": "Les enfants remplissaient des seaux sous la cuve qui fuyait. La solution de l'entreprise ? La peindre en marron. Histoire complète : {LONG_URL}"
+    },
+    "ja": {
+     "title": "漏れを茶色のペンキで隠した 🛢️ #shorts",
+     "description": "子どもたちは漏れるタンクからバケツで糖蜜を集めた。会社の対策は、茶色に塗ることだった。全編はこちら: {LONG_URL}"
+    },
+    "ko": {
+     "title": "새는 탱크를 갈색 페인트로 숨겼다 🛢️ #shorts",
+     "description": "아이들은 새는 탱크 아래서 양동이를 채웠다. 회사의 해결책은 갈색으로 칠하기였다. 전체 이야기: {LONG_URL}"
+    },
+    "de": {
+     "title": "Sie versteckten die Lecks mit brauner Farbe 🛢️ #shorts",
+     "description": "Kinder füllten Eimer am undichten Tank. Die Lösung der Firma? Ihn braun streichen. Ganze Geschichte: {LONG_URL}"
+    }
+   }
+  }
+ ],
+ "variation": {
+  "music": "slowed, slightly detuned ragtime upright piano with a low tuba pulse and wagon-wheel clatter, turning into scraping low strings at the rupture (not celesta/brass, harmonica/banjo, flute/lute, snare/fife, accordion or fiddle)",
+  "palette": "warm molasses amber and brick red in a pale winter noon, the brown wave darkening everything after chapter 6",
+  "opening_shot": "top-down overhead of the street with the lamp glow sliding across as You walk in (previous video opened on a prop close-up)",
+  "camera_set": "overhead for the street and the wave, prop cuts on the tank, pail and wagon wheel, close-ups on worried faces, two-shots for arguments, no wide",
+  "transitions": "hard cuts, a quick shake on the tank at every chapter about it, long hold on the tank at the end",
+  "caption_style": "cream block caps with a thick brown drip underline, chapter number first"
+ }
+}

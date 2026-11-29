@@ -1,0 +1,1727 @@
+{
+ "id": "20261129-2-thames-frost-fair-1684",
+ "plot": "Second person, daily-life format: you are an apprentice Thames boatman in the Great Frost of 1683-84; ten chapters cover the lost rowing work, the cold, the booth street on the ice, games, food, the name printer who served the king, the suffering on land, the sudden thaw, the 1814 last fair with its elephant, and the last chapter solves why the Thames can't freeze like that anymore (old London Bridge's 19 arches acted as a dam).",
+ "script": {
+  "title": "Thames Frost Fair, 1684",
+  "lead_in": 0,
+  "set": {
+   "place": "tundra",
+   "fog": 0.08,
+   "eyes": 0,
+   "moonlight": 26
+  },
+  "chars": {
+   "you": {
+    "name": "You",
+    "voice": "af_jessica",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.5,
+     0.18,
+     0.2
+    ],
+    "kind": "human",
+    "size": 0.84,
+    "home": [
+     -3,
+     9
+    ]
+   },
+   "tom": {
+    "name": "Waterman Tom",
+    "voice": "am_santa",
+    "speed": 0.95,
+    "pitch": -2,
+    "color": [
+     0.25,
+     0.22,
+     0.18
+    ],
+    "kind": "human",
+    "size": 0.98,
+    "home": [
+     3,
+     12
+    ]
+   },
+   "croom": {
+    "name": "Printer Croom",
+    "voice": "am_adam",
+    "speed": 0.98,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.25,
+     0.35
+    ],
+    "kind": "human",
+    "size": 0.92,
+    "home": [
+     -6,
+     13
+    ]
+   },
+   "evelyn": {
+    "name": "John Evelyn",
+    "voice": "am_echo",
+    "speed": 0.94,
+    "pitch": -1,
+    "color": [
+     0.32,
+     0.28,
+     0.4
+    ],
+    "kind": "human",
+    "size": 0.95,
+    "home": [
+     6,
+     14
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "am_fenrir",
+    "speed": 0.97,
+    "pitch": -1
+   }
+  },
+  "props": [
+   {
+    "id": "lamp",
+    "type": "ball",
+    "color": [
+     1.0,
+     0.8,
+     0.5
+    ],
+    "glow": 4.0,
+    "visible": true,
+    "scale": 0.35,
+    "at": [
+     -4,
+     9,
+     1.8
+    ]
+   },
+   {
+    "id": "card",
+    "type": "star",
+    "color": [
+     0.95,
+     0.92,
+     0.8
+    ],
+    "glow": 1.2,
+    "visible": true,
+    "scale": 0.6,
+    "at": [
+     -2,
+     11,
+     1.2
+    ]
+   },
+   {
+    "id": "coach",
+    "type": "wheel",
+    "color": [
+     0.55,
+     0.4,
+     0.2
+    ],
+    "glow": 0.6,
+    "visible": true,
+    "scale": 0.9,
+    "at": [
+     3,
+     13,
+     1.0
+    ]
+   },
+   {
+    "id": "booth",
+    "type": "box",
+    "color": [
+     0.6,
+     0.15,
+     0.12
+    ],
+    "glow": 0.5,
+    "visible": true,
+    "scale": 1.2,
+    "at": [
+     5,
+     15,
+     0
+    ]
+   }
+  ],
+  "beats": [
+   {
+    "who": "narr",
+    "say": "January 1684. A coach pulled by six horses races across the River Thames in London. Not over a bridge. Straight across the river itself.",
+    "cam": "prop:coach",
+    "do": [
+     [
+      "you",
+      "enter:left"
+     ],
+     [
+      "coach",
+      "drift:-2,12,1.0"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ]
+    ],
+    "text": "NOT OVER A BRIDGE",
+    "sfx": "alarm"
+   },
+   {
+    "who": "you",
+    "say": "Wait. That's where my boat goes every day. Where did the water go?",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "to:2,10,0"
+     ],
+     [
+      "you",
+      "eyes_big"
+     ],
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ]
+    ],
+    "text": "THE RIVER IS GONE"
+   },
+   {
+    "who": "tom",
+    "say": "It's not gone. It's frozen solid. Bank to bank. And it's going to stay that way for weeks.",
+    "cam": "two:you,tom",
+    "do": [
+     [
+      "tom",
+      "enter:right"
+     ],
+     [
+      "coach",
+      "drift:4,12,1.0"
+     ],
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ]
+    ],
+    "text": "IT'S ICE, KID"
+   },
+   {
+    "who": "narr",
+    "say": "Today, you're an apprentice boatman in London during the Great Frost of 1683 and 1684. You'll learn how people ate, worked and stayed alive in the coldest winter England ever recorded. And at the end, a puzzle: why can't this river freeze like this anymore?",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "YOU'RE A BOAT KID"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter one. What is your job, and why does the ice ruin it?",
+    "cam": "prop:coach",
+    "do": [
+     [
+      "coach",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "tom",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "1. WHAT'S YOUR JOB?"
+   },
+   {
+    "who": "you",
+    "say": "I row people across the river. It's like a taxi, but with oars.",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "A WATER TAXI"
+   },
+   {
+    "who": "narr",
+    "say": "In 1683, London had only one bridge across the Thames. So thousands of watermen rowed people from one side to the other, all day long.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "THE RIVER IS THE ROAD"
+   },
+   {
+    "who": "tom",
+    "say": "You learn for seven years before you're a real waterman. Rowing, tides, which stairs to land at.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "tom",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "SEVEN YEARS"
+   },
+   {
+    "who": "narr",
+    "say": "The landing spots along the river were called stairs. You'd shout for a boat, and a waterman would row over and take you, for a few pennies.",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "STAIRS ON THE RIVER"
+   },
+   {
+    "who": "you",
+    "say": "So if the river freezes, nobody needs a boat. And I don't get paid.",
+    "cam": "two:you,tom",
+    "do": [
+     [
+      "you",
+      "sad"
+     ],
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "NO WATER, NO WORK"
+   },
+   {
+    "who": "tom",
+    "say": "Then we stop rowing and start thinking. People will pay to walk on that ice.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "tom",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "THEN WE GET SMART"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter two. Just how cold is the Great Frost?",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11,2.4"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "2. HOW COLD IS IT?"
+   },
+   {
+    "who": "you",
+    "say": "I can't feel my fingers. My breath freezes on my scarf.",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "shake"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "MY FINGERS"
+   },
+   {
+    "who": "narr",
+    "say": "This was during a time scientists call the Little Ice Age. For a few hundred years, winters in Europe were much colder than they are today.",
+    "cam": "prop:coach",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "THE LITTLE ICE AGE"
+   },
+   {
+    "who": "narr",
+    "say": "And this winter was the worst of all. The frost began in mid-December and didn't let go until early February. That's about two months of hard freeze.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "THE WORST WINTER"
+   },
+   {
+    "who": "narr",
+    "say": "The ice on the Thames got about 11 inches thick. That's about as thick as a football is long. Thick enough to hold horses, carts and crowds.",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "tom",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "11 INCHES OF ICE"
+   },
+   {
+    "who": "evelyn",
+    "say": "The trees are splitting open, as if lightning struck them. I have seen it with my own eyes.",
+    "cam": "close:evelyn",
+    "do": [
+     [
+      "evelyn",
+      "enter:right"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ]
+    ],
+    "text": "TREES SPLITTING"
+   },
+   {
+    "who": "narr",
+    "say": "That's John Evelyn, a real writer who kept a diary all his life. He wrote that trees cracked in the cold, and that people and cattle were dying in many places.",
+    "cam": "two:you,evelyn",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "A REAL DIARY"
+   },
+   {
+    "who": "narr",
+    "say": "Even the sea froze along the coasts. Ice stretched for miles off England, France and Holland. Ships couldn't get in or out of the harbors.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "FROZEN SEA"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter three. What do you build on a frozen river?",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "booth",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "3. A STREET ON THE RIVER"
+   },
+   {
+    "who": "tom",
+    "say": "Booths. Tents, tables, signs. We build a whole street right out on the ice.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "tom",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "BOOTHS!"
+   },
+   {
+    "who": "narr",
+    "say": "People really did this. A main street of booths ran across the river from the Temple to Southwark. Londoners nicknamed it Freezeland Street.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "evelyn",
+      "to:5,13,0"
+     ]
+    ],
+    "text": "FREEZELAND STREET"
+   },
+   {
+    "who": "you",
+    "say": "There's a tavern over there. A coffee shop. A guy selling knives. It's like a whole town!",
+    "cam": "two:you,tom",
+    "do": [
+     [
+      "you",
+      "happy"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "A TOWN ON ICE"
+   },
+   {
+    "who": "narr",
+    "say": "There were shops for toys, food, drinks, shoes and souvenirs. Some booths were just blankets thrown over oars. People called that part the Blanket Fair.",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "ALL KINDS OF SHOPS"
+   },
+   {
+    "who": "tom",
+    "say": "And to get down onto the ice, you pay the watermen. We own the stairs, so we charge a toll.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "tom",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "PAY THE TOLL"
+   },
+   {
+    "who": "narr",
+    "say": "That's true too. With their boats stuck, watermen charged people to step onto the ice. Some even pulled boats across it on wheels, as rides.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "tom",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "BOATMEN GET PAID"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter four. What can you actually do on the ice?",
+    "cam": "prop:coach",
+    "do": [
+     [
+      "coach",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "4. WHAT DO YOU DO FOR FUN?"
+   },
+   {
+    "who": "you",
+    "say": "There are horse races, puppet shows, and people sliding everywhere!",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "SO MUCH TO SEE"
+   },
+   {
+    "who": "narr",
+    "say": "Coaches raced up and down the river. People went sledding and skating. They bowled with nine pins, like an early version of bowling.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "RACES AND GAMES"
+   },
+   {
+    "who": "narr",
+    "say": "Not everything was nice. People also watched cruel animal fights, which were sadly common back then. It was loud, crowded and wild.",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "CRUEL SPORTS TOO"
+   },
+   {
+    "who": "evelyn",
+    "say": "It seems like a carnival on the water. Coaches drive from Westminster as if it were a street.",
+    "cam": "close:evelyn",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "evelyn",
+      "to:3,13.5,0"
+     ]
+    ],
+    "text": "A CARNIVAL"
+   },
+   {
+    "who": "narr",
+    "say": "In the first week of January, someone even drove a coach and six horses across the ice just to win a bet. That's the moment our story began.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "evelyn",
+      "to:6,12,0"
+     ]
+    ],
+    "text": "FOR A BET"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter five. What's for dinner on a frozen river?",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "booth",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "5. WHAT DO YOU EAT?"
+   },
+   {
+    "who": "you",
+    "say": "Something smells amazing. Is that meat cooking out here on the ice?",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "I'M STARVING"
+   },
+   {
+    "who": "tom",
+    "say": "A whole ox, roasting over a fire. Right on the ice. Don't ask me how it doesn't melt through.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "tom",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "A WHOLE OX"
+   },
+   {
+    "who": "narr",
+    "say": "An ox really was roasted on the ice near Whitehall, the royal palace. People said King Charles the Second himself ate a piece.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "tom",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "THE KING'S SLICE"
+   },
+   {
+    "who": "narr",
+    "say": "Sellers offered hot drinks, roasted meat and sweets. For a few weeks, the river was the busiest food court in London.",
+    "cam": "prop:coach",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "HOT DRINKS"
+   },
+   {
+    "who": "you",
+    "say": "Why does bread cost so much more now? It's double what it was!",
+    "cam": "two:you,tom",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "BUT IT'S EXPENSIVE"
+   },
+   {
+    "who": "tom",
+    "say": "No ships can get up the river. No food, no coal, no firewood. Prices go up.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "tom",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "NO SHIPS"
+   },
+   {
+    "who": "narr",
+    "say": "That was the hard part. With the river and the sea frozen, coal and wood ran short. For poor families, the Great Frost meant hunger and bitter cold at home.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "THE POOR SUFFER"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter six. Why does everyone want a tiny piece of paper?",
+    "cam": "prop:card",
+    "do": [
+     [
+      "card",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "6. THE PRINTER ON THE ICE"
+   },
+   {
+    "who": "croom",
+    "say": "Get your name printed! Printed on the Thames, with today's date! Only a few pennies!",
+    "cam": "close:croom",
+    "do": [
+     [
+      "croom",
+      "enter:left"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ]
+    ],
+    "text": "YOUR NAME HERE"
+   },
+   {
+    "who": "you",
+    "say": "Why would anybody pay just to see their own name on a card?",
+    "cam": "two:you,croom",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "WHY?"
+   },
+   {
+    "who": "croom",
+    "say": "Because it's proof! Proof you stood on a frozen river. Nobody back home will believe you otherwise.",
+    "cam": "close:croom",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "croom",
+      "to:-5,12,0"
+     ]
+    ],
+    "text": "PROOF"
+   },
+   {
+    "who": "narr",
+    "say": "Printers really set up presses on the ice. Evelyn wrote that one printer made a fortune, printing about four hundred names a day.",
+    "cam": "prop:card",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "evelyn",
+      "to:5,13,0"
+     ]
+    ],
+    "text": "THE FIRST SOUVENIR"
+   },
+   {
+    "who": "narr",
+    "say": "It was kind of like a selfie in 1684. A little card that said: I was here, on the river, on this day.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "LIKE A SELFIE"
+   },
+   {
+    "who": "croom",
+    "say": "And guess who came to my booth? The king. The whole royal family!",
+    "cam": "close:croom",
+    "do": [
+     [
+      "croom",
+      "happy"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "croom",
+      "to:-3,13,0"
+     ]
+    ],
+    "text": "THE KING CAME"
+   },
+   {
+    "who": "narr",
+    "say": "That's real too. A card printed on the ice for King Charles the Second still exists. It lists the king, the queen, his brother James, and other royals.",
+    "cam": "prop:card",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "tom",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "A ROYAL CARD"
+   },
+   {
+    "who": "narr",
+    "say": "At the bottom is a strange name: Hans in Kelder. It wasn't a person. It was a joke toast to a baby on the way. Princess Anne was pregnant.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "A SECRET NAME"
+   },
+   {
+    "who": "you",
+    "say": "Okay, I want one. Print my name. I'll keep it forever.",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "happy"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "I WANT ONE"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter seven. What happens to the people who can't afford the fun?",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:0,12,2.4"
+     ],
+     [
+      "croom",
+      "to:-6,11,0"
+     ]
+    ],
+    "text": "7. THE DARK SIDE"
+   },
+   {
+    "who": "evelyn",
+    "say": "On the river, a carnival. On the land, a severe judgment. People freeze in their homes.",
+    "cam": "close:evelyn",
+    "do": [
+     [
+      "evelyn",
+      "sad"
+     ],
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "evelyn",
+      "to:3,13.5,0"
+     ]
+    ],
+    "text": "A JUDGMENT"
+   },
+   {
+    "who": "narr",
+    "say": "That same winter, smallpox was spreading through London. Cold, crowded homes and short food made everything worse.",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "SICKNESS"
+   },
+   {
+    "who": "tom",
+    "say": "Coal ships are stuck out at sea. If you can't pay for fuel, you burn your furniture.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "tom",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "NO COAL"
+   },
+   {
+    "who": "narr",
+    "say": "Farm animals froze in the fields. Birds dropped from the sky. Some fish in ponds froze solid in the ice.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "evelyn",
+      "to:6,12,0"
+     ]
+    ],
+    "text": "ANIMALS LOST"
+   },
+   {
+    "who": "you",
+    "say": "So it's a party for some people, and a nightmare for everybody else.",
+    "cam": "two:you,tom",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "TWO LONDONS"
+   },
+   {
+    "who": "narr",
+    "say": "Exactly. Evelyn saw both. A carnival on the ice, and suffering just a few streets away.",
+    "cam": "prop:coach",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "ONE RIVER, TWO STORIES"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter eight. What happens when the ice starts to melt?",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "booth",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "tom",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "8. THE THAW"
+   },
+   {
+    "who": "you",
+    "say": "Tom, the ice is wet. I can hear it creaking under my feet.",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "eyes_big"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "DRIPPING"
+   },
+   {
+    "who": "tom",
+    "say": "Then get off it. Now. When the river wakes up, it wakes up fast.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "tom",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "GET OFF"
+   },
+   {
+    "who": "narr",
+    "say": "On the morning of February 6, a coach and six horses still drove across the ice. By three in the afternoon, the ice near Southwark was gone.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "FEBRUARY 6, 1684"
+   },
+   {
+    "who": "narr",
+    "say": "Boats were rowing back and forth again by that same afternoon. By the next day, the whole frost had melted away.",
+    "cam": "prop:coach",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "croom",
+      "to:-5,12,0"
+     ]
+    ],
+    "text": "BOATS AGAIN"
+   },
+   {
+    "who": "you",
+    "say": "So the street is just gone? The booths, the printers, all of it?",
+    "cam": "two:you,tom",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "BACK TO WORK"
+   },
+   {
+    "who": "tom",
+    "say": "All of it. Grab your oars, kid. We've got passengers again.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "tom",
+      "happy"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "tom",
+      "to:1,12.5,0"
+     ]
+    ],
+    "text": "GRAB YOUR OARS"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter nine. When was the last time this ever happened?",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:2,12,2.2"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "9. THE LAST FROST FAIR"
+   },
+   {
+    "who": "narr",
+    "say": "The river froze hard enough for more fairs in 1716, 1740 and 1789. Then came one last time, in the winter of 1814.",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "evelyn",
+      "to:5,13,0"
+     ]
+    ],
+    "text": "MORE FROST FAIRS"
+   },
+   {
+    "who": "narr",
+    "say": "In February 1814, the fair lasted just four days. But it had one wild moment. An elephant was led across the frozen river near Blackfriars Bridge.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "AN ELEPHANT"
+   },
+   {
+    "who": "you",
+    "say": "Hold on. They walked an elephant on the ice? On purpose?",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "eyes_big"
+     ],
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "AN ELEPHANT?"
+   },
+   {
+    "who": "narr",
+    "say": "And a printer named George Davis printed a whole book on the ice. It was 124 pages long, all about the frozen river.",
+    "cam": "prop:card",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "tom",
+      "to:3,10.5,0"
+     ]
+    ],
+    "text": "A BOOK ON ICE"
+   },
+   {
+    "who": "narr",
+    "say": "Then the ice broke up suddenly. Booths and people were caught on drifting chunks, and some people died. After that, the Thames never froze over like that again.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "IT BROKE"
+   },
+   {
+    "who": "narr",
+    "say": "Chapter ten. Why can't the Thames freeze anymore?",
+    "cam": "prop:coach",
+    "do": [
+     [
+      "coach",
+      "bounce"
+     ],
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "croom",
+      "to:-3,13,0"
+     ]
+    ],
+    "text": "10. THE RIVER PUZZLE"
+   },
+   {
+    "who": "you",
+    "say": "London still gets cold. So why doesn't the river freeze like that anymore?",
+    "cam": "close:you",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "WHY NOT NOW?"
+   },
+   {
+    "who": "narr",
+    "say": "Part of the answer is the climate. The Little Ice Age ended in the 1800s, and winters got milder. But that's not the whole story.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "IT'S NOT JUST WEATHER"
+   },
+   {
+    "who": "tom",
+    "say": "It's the bridge, kid. Look at old London Bridge. It's practically a wall.",
+    "cam": "close:tom",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "tom",
+      "to:2,11,0"
+     ]
+    ],
+    "text": "THE BRIDGE"
+   },
+   {
+    "who": "narr",
+    "say": "Old London Bridge stood on 19 narrow arches with thick stone bases. Ice and junk got stuck between them, and the bridge acted like a dam.",
+    "cam": "prop:booth",
+    "do": [
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "evelyn",
+      "to:3,13.5,0"
+     ]
+    ],
+    "text": "19 TINY ARCHES"
+   },
+   {
+    "who": "narr",
+    "say": "Above the bridge, the water slowed way down. Slow water freezes much more easily than fast water. So the river turned into a pond.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "you",
+      "to:-4,10,0"
+     ]
+    ],
+    "text": "A SLOW RIVER"
+   },
+   {
+    "who": "you",
+    "say": "So if they built a different bridge, the river would flow faster?",
+    "cam": "two:you,tom",
+    "do": [
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-1,11,0"
+     ]
+    ],
+    "text": "SO THEY CHANGED IT"
+   },
+   {
+    "who": "narr",
+    "say": "Exactly. In 1831, a new London Bridge opened with just five wide arches. The old one was torn down. The tide could rush in and out freely.",
+    "cam": "prop:coach",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "tom",
+      "to:4,12,0"
+     ]
+    ],
+    "text": "THE NEW BRIDGE"
+   },
+   {
+    "who": "narr",
+    "say": "Later, engineers built stone walls along the banks, called embankments. That made the river narrower, deeper and faster. Salty tide water also reaches farther in.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:2,10,1.8"
+     ],
+     [
+      "you",
+      "to:-3,12,0"
+     ]
+    ],
+    "text": "WALLS ON THE BANKS"
+   },
+   {
+    "who": "croom",
+    "say": "So no more ice, no more fairs, and no more printing names on the river.",
+    "cam": "close:croom",
+    "do": [
+     [
+      "croom",
+      "sad"
+     ],
+     [
+      "lamp",
+      "drift:0,11.5,1.8"
+     ],
+     [
+      "croom",
+      "to:-6,11,0"
+     ]
+    ],
+    "text": "NO MORE CARDS"
+   },
+   {
+    "who": "narr",
+    "say": "That's right. The last true frost fair was in 1814. Today, the only way to stand on Freezeland Street is to look at the old pictures and the little printed cards.",
+    "cam": "prop:card",
+    "do": [
+     [
+      "lamp",
+      "drift:-3,10,1.8"
+     ],
+     [
+      "croom",
+      "to:-5,12,0"
+     ]
+    ],
+    "text": "A LOST WORLD"
+   },
+   {
+    "who": "you",
+    "say": "I'd have walked out there. Just once. To get my name printed on the river.",
+    "cam": "close:you",
+    "do": [
+     [
+      "you",
+      "happy"
+     ],
+     [
+      "lamp",
+      "drift:3,11,1.8"
+     ],
+     [
+      "you",
+      "to:-5,9.5,0"
+     ]
+    ],
+    "text": "WOULD YOU?"
+   },
+   {
+    "who": "narr",
+    "say": "So tell me honestly. Eleven inches of ice, a street of booths, a roasting ox, and a printer calling your name. Would you have walked out onto the frozen Thames? Tell me in the comments, and subscribe for more true history.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lamp",
+      "drift:-2,12,1.8"
+     ],
+     [
+      "you",
+      "to:-2,10.5,0"
+     ]
+    ],
+    "text": "WOULD YOU STEP ON?"
+   }
+  ]
+ },
+ "long": {
+  "title": "Why Londoners Partied on a Frozen River in 1684 ❄️",
+  "description": "Would you have walked out onto the frozen Thames? Tell me in the comments.\n\nIn the Great Frost of 1683-84, London's river froze about 11 inches thick for two months, and people built a whole street of booths on it. Live it as an apprentice boatman: no rowing work, the toll to step on the ice, the roasted ox, the printer who printed the king's name, the hunger on land, the sudden thaw, the 1814 elephant, and why the Thames can't freeze like that anymore.\n\nSources:\nhttps://en.wikipedia.org/wiki/River_Thames_frost_fairs\nhttps://www.londonmuseum.org.uk/collections/london-stories/frost-fairs-festivities-frozen-river-thames\nhttps://specialcollections-blog.lib.cam.ac.uk/?p=4660\nhttps://www.grubstreetproject.net/essays/frost-fairs\nhttps://www.bbc.com/news/magazine-25862141\n\n#frostfair #londonhistory #littleiceage",
+  "tags": [
+   "thames frost fair",
+   "great frost 1683",
+   "frost fair 1684",
+   "freezeland street",
+   "river thames frozen",
+   "little ice age",
+   "john evelyn diary",
+   "charles ii frost fair card",
+   "old london bridge arches",
+   "1814 frost fair elephant",
+   "frostiana",
+   "london watermen",
+   "17th century london life",
+   "history of winter",
+   "Hollowmere Tales",
+   "3D animation"
+  ],
+  "thumb_text": "A CITY ON ICE",
+  "thumb_beat": 1,
+  "localizations": {
+   "es": {
+    "title": "Por qué Londres hizo una fiesta sobre un río helado en 1684 ❄️",
+    "description": "¿Habrías caminado sobre el Támesis congelado? Cuéntamelo en los comentarios.\n\nEn la Gran Helada de 1683-84, el río de Londres se congeló durante dos meses y la gente construyó una calle entera de puestos encima. Así era la vida allí, y por qué el río ya no se congela así."
+   },
+   "pt": {
+    "title": "Por que Londres festejou sobre um rio congelado em 1684 ❄️",
+    "description": "Você teria andado sobre o Tâmisa congelado? Conte nos comentários.\n\nNa Grande Geada de 1683-84, o rio de Londres congelou por dois meses e as pessoas montaram uma rua inteira de barracas sobre ele. Veja como era a vida ali e por que o rio não congela mais assim."
+   },
+   "ar": {
+    "title": "لماذا احتفل أهل لندن فوق نهر متجمد عام 1684؟ ❄️",
+    "description": "هل كنت ستمشي على نهر التايمز المتجمد؟ أخبرني في التعليقات.\n\nفي الصقيع الكبير 1683-84 تجمد نهر لندن شهرين، وبنى الناس شارعًا كاملًا من الأكشاك فوقه. هكذا كانت الحياة هناك، ولماذا لم يعد النهر يتجمد هكذا."
+   },
+   "fr": {
+    "title": "Pourquoi Londres a fait la fête sur un fleuve gelé en 1684 ❄️",
+    "description": "Aurais-tu marché sur la Tamise gelée ? Dis-le-moi en commentaire.\n\nPendant le Grand Gel de 1683-84, le fleuve de Londres est resté gelé deux mois et on y a bâti une rue entière de stands. Voici la vie là-bas, et pourquoi le fleuve ne gèle plus ainsi."
+   },
+   "ja": {
+    "title": "1684年、ロンドンの人々はなぜ凍った川で祭りをしたのか ❄️",
+    "description": "凍ったテムズ川の上を歩いてみたいですか?コメントで教えてください。\n\n1683〜84年の大寒波で、ロンドンの川は2か月間凍り、人々は氷の上に屋台の通りを作りました。当時の暮らしと、川がもう凍らない理由を紹介します。"
+   },
+   "ko": {
+    "title": "1684년, 런던 사람들은 왜 얼어붙은 강 위에서 축제를 했을까 ❄️",
+    "description": "얼어붙은 템스강 위를 걸어 보셨을까요? 댓글로 알려주세요.\n\n1683~84년 대혹한 때 런던의 강이 두 달 동안 얼어, 사람들은 그 위에 노점 거리를 세웠습니다. 그곳의 삶과 강이 더는 그렇게 얼지 않는 이유를 알아봅니다."
+   },
+   "de": {
+    "title": "Warum London 1684 auf einem gefrorenen Fluss feierte ❄️",
+    "description": "Wärst du auf die gefrorene Themse gegangen? Sag es mir in den Kommentaren.\n\nIm Großen Frost 1683-84 war Londons Fluss zwei Monate lang zugefroren, und die Menschen bauten eine ganze Budenstraße darauf. So war das Leben dort, und darum friert der Fluss heute nicht mehr so zu."
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 23,
+   "top": "SIX HORSES ON A RIVER",
+   "title": "Six Horses Raced Across a River 🐎 #shorts",
+   "description": "London, January 1684: a coach and six horses drove straight across the Thames. Not over a bridge. Full story: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "frost fair",
+    "thames",
+    "history",
+    "little ice age"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Seis caballos cruzaron un río 🐎 #shorts",
+     "description": "Londres, enero de 1684: un carruaje con seis caballos cruzó el Támesis. No por un puente. Historia completa: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Seis cavalos atravessaram um rio 🐎 #shorts",
+     "description": "Londres, janeiro de 1684: uma carruagem com seis cavalos atravessou o Tâmisa. Não pela ponte. História completa: {LONG_URL}"
+    },
+    "ar": {
+     "title": "ستة خيول عبرت نهرًا 🐎 #shorts",
+     "description": "لندن، يناير 1684: عربة تجرها ستة خيول عبرت نهر التايمز مباشرة، لا فوق جسر. القصة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Six chevaux ont traversé un fleuve 🐎 #shorts",
+     "description": "Londres, janvier 1684 : un carrosse à six chevaux a traversé la Tamise. Pas sur un pont. Histoire complète : {LONG_URL}"
+    },
+    "ja": {
+     "title": "6頭の馬が川を渡った 🐎 #shorts",
+     "description": "1684年1月のロンドン。6頭立ての馬車がテムズ川を横切った。橋の上ではなく。全編はこちら: {LONG_URL}"
+    },
+    "ko": {
+     "title": "말 여섯 마리가 강을 건넜다 🐎 #shorts",
+     "description": "1684년 1월 런던, 말 여섯 마리가 끄는 마차가 템스강을 그대로 건넜다. 다리 위가 아니었다. 전체 이야기: {LONG_URL}"
+    },
+    "de": {
+     "title": "Sechs Pferde rasten über einen Fluss 🐎 #shorts",
+     "description": "London, Januar 1684: Eine Kutsche mit sechs Pferden fuhr quer über die Themse. Nicht über eine Brücke. Ganze Geschichte: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 40,
+   "dur": 27,
+   "top": "PROOF YOU WERE THERE",
+   "title": "The King Paid for This Tiny Card 🃏 #shorts",
+   "description": "1684: printers on the frozen Thames printed your name for a few pennies. Even the king bought one. Full story: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "frost fair 1684",
+    "charles ii",
+    "souvenir",
+    "history"
+   ],
+   "localizations": {
+    "es": {
+     "title": "El rey pagó por esta tarjetita 🃏 #shorts",
+     "description": "1684: impresores sobre el Támesis congelado imprimían tu nombre por unos centavos. Hasta el rey compró una. Historia completa: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O rei pagou por este cartãozinho 🃏 #shorts",
+     "description": "1684: gráficos no Tâmisa congelado imprimiam seu nome por alguns centavos. Até o rei comprou um. História completa: {LONG_URL}"
+    },
+    "ar": {
+     "title": "الملك دفع ثمن هذه البطاقة الصغيرة 🃏 #shorts",
+     "description": "1684: طابعون على نهر التايمز المتجمد طبعوا الأسماء مقابل قروش قليلة، وحتى الملك اشترى واحدة. القصة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Le roi a payé pour cette petite carte 🃏 #shorts",
+     "description": "1684 : sur la Tamise gelée, des imprimeurs imprimaient ton nom pour quelques sous. Même le roi en a acheté une. Histoire complète : {LONG_URL}"
+    },
+    "ja": {
+     "title": "王様も買った小さなカード 🃏 #shorts",
+     "description": "1684年、凍ったテムズ川の上で印刷屋が名前を刷ってくれた。王様まで買った。全編はこちら: {LONG_URL}"
+    },
+    "ko": {
+     "title": "왕도 돈을 낸 작은 카드 🃏 #shorts",
+     "description": "1684년, 얼어붙은 템스강 위 인쇄업자들이 몇 푼에 이름을 찍어 줬다. 왕도 한 장 샀다. 전체 이야기: {LONG_URL}"
+    },
+    "de": {
+     "title": "Der König zahlte für diese kleine Karte 🃏 #shorts",
+     "description": "1684: Drucker auf der gefrorenen Themse druckten deinen Namen für ein paar Pfennige. Sogar der König kaufte eine. Ganze Geschichte: {LONG_URL}"
+    }
+   }
+  }
+ ],
+ "variation": {
+  "music": "bright baroque harpsichord and recorder jig in a minor key over ice-creak and crowd murmur, slowing to a lone cello at the thaw (not ragtime piano, celesta/brass, harmonica/banjo, flute/lute or snare/fife)",
+  "palette": "silver-white ice and pale lilac sky with festive red booth cloth and warm firelight",
+  "opening_shot": "the coach wheel prop gliding across the ice in close-up with You walking in behind it",
+  "camera_set": "prop cuts on the coach wheel, booth and printed card, overhead for the frozen river, close-ups on faces, two-shots for teaching moments, no wide",
+  "transitions": "hard cuts, quick bounce on the card at the printer chapter, slow hold on the card at the end",
+  "caption_style": "deep red serif-style caps with a white frost outline, chapter number first"
+ }
+}
