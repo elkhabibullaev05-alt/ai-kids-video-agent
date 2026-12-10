@@ -1,0 +1,940 @@
+{
+ "id": "20261211-1-thousand-rolls-one-oven",
+ "plot": "Friday evening in the kitchen, the church now wants 1,000 rolls: Mom's math shows nine hours in one oven, Zeek's 'hotter oven' plan sets off the smoke alarm and Mom sits on the floor ready to give up; Bup, remembering Saturday mornings at the window, realises Walter never baked alone — the whole street baked his dough in their own ovens; Pim slips onto Mom's phone in the street group chat, Mom asks for help, eleven neighbours answer with trays — then the doorbell rings late at night and an old man in a white apron whistles Walter's tune.",
+ "script": {
+  "title": "Can One Little Oven Bake 1,000 Rolls?",
+  "set": {
+   "place": "kitchen",
+   "time": "night"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "roll",
+    "type": "ball",
+    "color": [
+     0.45,
+     0.28,
+     0.12
+    ],
+    "on": null,
+    "at": [
+     0,
+     10,
+     0.4
+    ],
+    "visible": true,
+    "scale": 0.6
+   },
+   {
+    "id": "tray",
+    "type": "box",
+    "color": [
+     0.55,
+     0.55,
+     0.58
+    ],
+    "on": null,
+    "at": [
+     3,
+     11,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.1
+   },
+   {
+    "id": "phone",
+    "type": "box",
+    "color": [
+     0.1,
+     0.1,
+     0.12
+    ],
+    "on": null,
+    "at": [
+     -3,
+     12,
+     0.1
+    ],
+    "visible": false,
+    "scale": 0.6
+   }
+  ],
+  "beats": [
+   {
+    "who": "zeek",
+    "say": "A thousand rolls. One oven. Mom, sit down before you fall down.",
+    "cam": "two:zeek,bup",
+    "do": [
+     [
+      "zeek",
+      "to:0,7"
+     ],
+     [
+      "tray",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "A th-thousand? I can only count to twelve!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "text": "1,000 ROLLS. ONE OVEN.",
+    "cam": "prop:tray",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "lolly",
+      "to:3,7"
+     ],
+     [
+      "bup",
+      "to:-2,7"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "wide",
+    "do": [
+     [
+      "crispy",
+      "to:6,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Friday evening. Mom writes numbers on the back of an envelope.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "appear"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Two trays. Twenty-four rolls each. Twenty-five minutes a batch.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "look:phone"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "That's twenty-one batches. Nine hours of baking. Plus rising.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "So she sleeps on Tuesday. Bold plan.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Walter baked a thousand every Saturday. Alone. How?",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "text": "HOW DID WALTER DO IT?",
+    "cam": "close:bup",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Easy. Turn the oven hotter. Hotter oven, faster rolls. Science.",
+    "cam": "two:zeek,pim",
+    "do": [
+     [
+      "zeek",
+      "to:1,8"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Is that real science or Zeek science?",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "look:zeek"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom tries it. Two hundred and sixty degrees. Twelve minutes.",
+    "cam": "prop:tray",
+    "do": [
+     [
+      "tray",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The kitchen fills with smoke. The alarm screams.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "BEEP! BEEP! BEEP!",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "pim",
+      "spin"
+     ],
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Black, hard, smoking. Welcome to the family, little cousins.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Zeek! Mom is waving a towel at the ceiling!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Okay. Zeek science needs more testing.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom opens the window. Cold air. She sits on the floor.",
+    "cam": "wide",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "She's crying. Quietly. Like Walter did when the shop closed.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Then we don't joke now. We think.",
+    "cam": "two:lolly,bup",
+    "do": [
+     [
+      "lolly",
+      "to:-1,8"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "What if she just says no to the church?",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-3,8"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "No. Walter never said no to the church. Never once.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup closes his small eye. The window. Saturday mornings.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-6,10"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "The door was always open. Somebody always came in.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Mrs. Lane with her trays. The mailman with flour on his hat.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "WALTER HAD HELP?",
+    "cam": "close:bup",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "bup",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Wait. The whole street baked with him?",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:-3,8"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Every oven on the street. He made the dough. They baked it.",
+    "cam": "two:bup,zeek",
+    "do": [
+     [
+      "bup",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "A thousand rolls. Ten ovens. That's only a hundred each.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "look:tray"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I can't count to a hundred either. But it sounds better!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "But Mom doesn't know the street. She's new here.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "On the counter, Mom's phone lights up. The street's group chat.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Someone wrote: 'Does anyone have a cake tin to borrow?'",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:-1,11"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "People ask for help there. So Mom can ask too.",
+    "cam": "two:zeek,lolly",
+    "do": [
+     [
+      "zeek",
+      "to:0,11"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "How do we tell her? We're bread!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim slips. He lands on the phone. Right on the chat.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "pim",
+      "to:-1,12"
+     ],
+     [
+      "pim",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "text": "PIM ON THE PHONE!",
+    "cam": "close:pim",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom picks it up. She reads the cake tin message. She stops.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She types slowly. 'Walter's old order. 1,000 rolls. Can anyone bake a tray?'",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "She sent it! She actually sent it!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Nothing. One minute. Two. Mom puts the phone face down.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Streets are quiet at night. Like burnt toast. Nobody wants it.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then. Buzz. Buzz-buzz. Buzz-buzz-buzz.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "text": "BUZZ BUZZ BUZZ!",
+    "cam": "prop:phone",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Mrs. Lane: two trays. The mailman: three. The twins next door: one!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Eleven ovens! Mom is laughing and crying at the same time!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Just like the old Saturdays. The street remembers too.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom makes the dough tonight. Trays go to every door at dawn.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "happy"
+     ],
+     [
+      "tray",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "So we did it? We're done? I can sleep?",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then the doorbell rings. Late. Nobody rings this late.",
+    "cam": "wide",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "An old man stands outside. A white apron under his coat.",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "That whistle. I know that whistle.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "text": "WALTER?!",
+    "cam": "overhead",
+    "hold": 1.2,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide"
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide"
+   }
+  ]
+ },
+ "long": {
+  "title": "Can One Little Oven Bake 1,000 Rolls? 🥖",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"Walter never said no to the church. Never once.\" — Bup\nThe church now wants 1,000 rolls, Mom has one oven and one night — until Bup remembers who really baked Walter's Saturdays.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "baking",
+   "bread rolls",
+   "neighbours",
+   "kitchen",
+   "bup",
+   "pim",
+   "zeek",
+   "helping each other",
+   "cartoon series"
+  ],
+  "thumb_text": "1,000 ROLLS?!",
+  "thumb_beat": 19,
+  "localizations": {
+   "es": {
+    "title": "¿Puede un horno pequeño hacer 1.000 panecillos? 🥖",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Walter nunca le dijo que no a la iglesia. Nunca.\" — Bup\nLa iglesia ahora quiere 1.000 panecillos y mamá tiene un solo horno y una noche… hasta que Bup recuerda quién horneaba de verdad los sábados de Walter.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "Um forninho consegue assar 1.000 pãezinhos? 🥖",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"O Walter nunca disse não à igreja. Nunca.\" — Bup\nA igreja agora quer 1.000 pãezinhos e a mamãe tem um forno e uma noite… até o Bup lembrar quem realmente assava os sábados do Walter.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "هل يخبز فرن صغير واحد 1000 خبزة؟ 🥖",
+    "description": "ماذا تظن سيحدث في الجزء القادم؟ أخبرني في التعليقات.\n\"والتر لم يرفض طلب الكنيسة أبدًا. ولا مرة.\" — باب\nالكنيسة تريد الآن 1000 خبزة، ولدى أمي فرن واحد وليلة واحدة… حتى يتذكر باب من كان يخبز فعلًا في سبوت والتر.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Un petit four peut-il cuire 1 000 petits pains ? 🥖",
+    "description": "À ton avis, que se passe-t-il dans la suite ? Dis-le-moi en commentaire.\n\"Walter n'a jamais dit non à l'église. Jamais.\" — Bup\nL'église veut maintenant 1 000 petits pains, maman a un seul four et une seule nuit… jusqu'à ce que Bup se souvienne de qui cuisait vraiment les samedis de Walter.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "小さなオーブン1台でロールパン1000個焼ける？🥖",
+    "description": "次のパートはどうなると思う？コメントで教えてね。\n「ウォルターは教会の頼みを一度も断らなかった」— バップ\n教会の注文は1000個に。ママのオーブンは1台、時間は一晩だけ…バップがウォルターの土曜日の本当の秘密を思い出すまでは。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "작은 오븐 하나로 롤빵 1,000개를 구울 수 있을까? 🥖",
+    "description": "다음 편에서 무슨 일이 일어날까요? 댓글로 알려 주세요.\n\"월터는 교회 부탁을 한 번도 거절한 적 없어.\" — 법\n교회는 이제 롤빵 1,000개를 원하고, 엄마에겐 오븐 하나와 하룻밤뿐… 법이 월터의 토요일을 진짜로 누가 구웠는지 기억해 내기 전까지는.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Schafft ein kleiner Ofen 1.000 Brötchen? 🥖",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es in die Kommentare.\n\"Walter hat der Kirche nie Nein gesagt. Nie.\" — Bup\nDie Kirche will jetzt 1.000 Brötchen, Mama hat einen Ofen und eine Nacht … bis Bup sich erinnert, wer Walters Samstage wirklich gebacken hat.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 10,
+   "dur": 24,
+   "top": "HOTTER = FASTER?",
+   "title": "Zeek's Baking Science Set Off the Smoke Alarm 😂 #shorts",
+   "description": "Hotter oven, faster rolls… right? Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "baking",
+    "funny",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "La ciencia de Zeek hizo sonar la alarma de humo 😂 #shorts",
+     "description": "Horno más caliente, panecillos más rápidos… ¿no? Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "A ciência do Zeek fez o alarme de fumaça tocar 😂 #shorts",
+     "description": "Forno mais quente, pão mais rápido… né? Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "علم زيك في الخَبز شغّل إنذار الدخان 😂 #shorts",
+     "description": "فرن أسخن يعني خبز أسرع… صحيح؟ الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "La science de Zeek a déclenché l'alarme incendie 😂 #shorts",
+     "description": "Four plus chaud, pains plus rapides… non ? Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ジークのパン科学で火災報知器が鳴った 😂 #shorts",
+     "description": "オーブンを熱くすれば早く焼ける…よね？フルエピソード：{LONG_URL}"
+    },
+    "ko": {
+     "title": "지크의 제빵 과학이 화재경보기를 울렸다 😂 #shorts",
+     "description": "오븐이 뜨거우면 빵도 빨리… 맞지? 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Zeeks Back-Wissenschaft löste den Rauchmelder aus 😂 #shorts",
+     "description": "Heißerer Ofen, schnellere Brötchen … oder? Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 36,
+   "dur": 26,
+   "top": "PIM PRESSED SEND?",
+   "title": "Pim Fell on Mom's Phone and Saved the Day 📱 #shorts",
+   "description": "One slip, one message, a whole street answers. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "pim",
+    "neighbours",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Pim cayó sobre el teléfono de mamá y salvó el día 📱 #shorts",
+     "description": "Un resbalón, un mensaje y toda la calle responde. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Pim caiu no celular da mamãe e salvou o dia 📱 #shorts",
+     "description": "Um escorregão, uma mensagem, a rua inteira responde. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "بيم سقط على هاتف أمي وأنقذ الموقف 📱 #shorts",
+     "description": "زلّة واحدة، رسالة واحدة، والشارع كله يرد. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Pim est tombé sur le téléphone de maman et a tout sauvé 📱 #shorts",
+     "description": "Une glissade, un message, toute la rue répond. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ピムがママのスマホに落ちて大逆転 📱 #shorts",
+     "description": "ひと滑り、ひとつのメッセージ、通り中が答えた。フルエピソード：{LONG_URL}"
+    },
+    "ko": {
+     "title": "핌이 엄마 폰 위로 넘어져서 하루를 구했다 📱 #shorts",
+     "description": "한 번 미끄러졌을 뿐인데, 온 동네가 답했다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Pim fiel auf Mamas Handy und rettete den Tag 📱 #shorts",
+     "description": "Ein Ausrutscher, eine Nachricht, die ganze Straße antwortet. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}

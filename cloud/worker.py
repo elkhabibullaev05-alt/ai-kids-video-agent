@@ -324,7 +324,9 @@ def free_slot(st, kind, after=None):
     # 2026-11-14 owner (Hollowmere): weekly plan, e.g. "slot_weekdays": {"short": [0, 2, 4, 6], "long": [1, 5]}
     # (Python weekday, 0 = Monday). A kind without a list keeps every day.
     wd = CFG.get("slot_weekdays", {}).get(kind)
-    for _ in range(30):
+    # 2026-12-11 watchdog: Calm Rain (weekly plan Mon/Thu longs) had 30 days fully booked and a finished video waiting —
+    # worker showed stage "error: no free slot in 30 days" every run. Look 60 days ahead before giving up.
+    for _ in range(60):
         if wd is not None and day.weekday() not in wd:
             day += dt.timedelta(days=1)
             continue
@@ -335,7 +337,7 @@ def free_slot(st, kind, after=None):
             if t >= after and iso not in used:
                 return iso
         day += dt.timedelta(days=1)
-    raise RuntimeError("no free slot in 30 days")
+    raise RuntimeError("no free slot in 60 days")
 
 
 def longs_ahead(st):
