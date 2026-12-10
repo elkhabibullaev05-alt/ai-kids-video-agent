@@ -7,6 +7,7 @@ Claude only **writes the stories** into the queue and **reviews** the results (`
 1. `git pull`. Read `cloud/channels.json → CH` (`per_day`, `seconds`, `kids`), the channel's story bible (`<dir>/story/bible.md`, or the top of `<dir>/AGENT.md`), `bolt/story/SCRIPT_FORMAT.md`, `tools/ANIM3D.md`, and the cast `<dir>/scripts3d/cast.json` (Bolt: `bolt/scripts/ep001.json` chars).
 2. Server state: `cloud/results/CH/status.json`. If it is missing or older than 24 h, the server is not running — write at most what is needed to fill the queue to **2 jobs** and say so in the final message.
 3. Fill the queue: jobs waiting in `cloud/queue/CH/` must be ≥ `per_day.long × 2`. Write the missing ones (at most `per_day.long × 2` per run).
+   - 2026-12-11 watchdog: channels whose `per_day.long` is 0 but `per_day.short` > 0 (maxcat: 0 long + 3 Shorts) got a target of 0 jobs, so the queue ran dry and Max published nothing 6–10 Dec. For such channels keep **≥ 2 jobs** waiting (write at most 2 per run). Never let any active channel's queue sit at 0.
 4. Read `cloud/rejected/CH/*.reason.json` from the last 3 days and `cloud/AVOID.md` (section CH) — never repeat what got a job rejected or flagged.
 5. Commit only `cloud/queue/CH/`, push (`git pull --rebase` and retry on conflict). Stop.
 
