@@ -1,0 +1,1019 @@
+{
+ "id": "20261210-2-rolls-hard-as-rocks",
+ "plot": "On Thursday afternoon in the kitchen, two days before Walter's 500 rolls are due, Mom's test rolls come out hard as rocks and she starts ordering store rolls to pour into bakery bags; 'window loaf' Bup sits on the sunny sill and remembers only 'clatter, then a hiss' every morning, Zeek's one wrong idea (more water) turns the dough into a puddle with Pim stuck in it as a bean bun, and then — the twist, planted by the ice maker that scared Pim at the start — Mom tosses leftover ice into a hot empty tray and it hisses: Walter threw ice into the oven for steam; Crispy keeps the tray hot, Lolly and Pim tip the ice bucket onto it, Mom sees the steam and bakes tall golden crackling rolls — then the church calls: they now want a thousand.",
+ "script": {
+  "title": "Mom's Rolls Came Out Hard as Rocks",
+  "set": {
+   "place": "kitchen",
+   "time": "day"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "roll",
+    "type": "ball",
+    "color": [
+     0.45,
+     0.28,
+     0.12
+    ],
+    "on": null,
+    "at": [
+     0,
+     10,
+     0.4
+    ],
+    "visible": true,
+    "scale": 0.6
+   },
+   {
+    "id": "tray",
+    "type": "box",
+    "color": [
+     0.55,
+     0.55,
+     0.58
+    ],
+    "on": null,
+    "at": [
+     3,
+     11,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.1
+   },
+   {
+    "id": "phone",
+    "type": "box",
+    "color": [
+     0.1,
+     0.1,
+     0.12
+    ],
+    "on": null,
+    "at": [
+     -3,
+     12,
+     0.1
+    ],
+    "visible": false,
+    "scale": 0.6
+   },
+   {
+    "id": "cup",
+    "type": "box",
+    "color": [
+     0.9,
+     0.9,
+     0.95
+    ],
+    "on": null,
+    "at": [
+     1,
+     12,
+     0.2
+    ],
+    "visible": false,
+    "scale": 0.5
+   },
+   {
+    "id": "ice",
+    "type": "box",
+    "color": [
+     0.75,
+     0.9,
+     1.0
+    ],
+    "on": null,
+    "at": [
+     2,
+     12,
+     0.3
+    ],
+    "visible": false,
+    "scale": 0.5
+   }
+  ],
+  "beats": [
+   {
+    "who": "bup",
+    "say": "Mom's test rolls are hard as rocks! What did Walter do?",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "bup",
+      "to:-2,7"
+     ],
+     [
+      "roll",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Duck! One's bouncing! It's coming right at m-me!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-4,8"
+     ],
+     [
+      "roll",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "ROLLS HARD AS ROCKS?!",
+    "cam": "prop:roll",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "zeek",
+      "to:1,7"
+     ],
+     [
+      "lolly",
+      "to:3,7"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "wide",
+    "do": [
+     [
+      "crispy",
+      "to:6,8"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Hard, black, heavy. Finally, bread that looks like family.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Thursday afternoon. Two days until five hundred rolls.",
+    "cam": "prop:tray",
+    "do": [
+     [
+      "tray",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "In the freezer door, the ice maker drops its cubes. Clatter-clatter.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Wh-what was that? Who's in the freezer?",
+    "cam": "two:pim,zeek",
+    "do": [
+     [
+      "pim",
+      "to:-3,9"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Ice, Pim. It drops ice every hour. Like a tiny avalanche.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:0,8"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "An avalanche? In our kitchen? I'm moving to the pantry.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom taps a roll with a spoon. Knock, knock. Like a door.",
+    "cam": "prop:roll",
+    "do": [
+     [
+      "roll",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She picks up her phone. Store rolls. Poured into bakery bags.",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "phone",
+      "appear"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Store rolls in Walter's bags? That's not finishing his order!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:2,8"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "A store roll in a baker's bag is a crusty lie.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:5,9"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Walter said ask the window loaf. He trusted me. And I've nothing.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "text": "BUP FORGOT?",
+    "cam": "close:bup",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Then go back to the window. Like the old days. Remember.",
+    "cam": "two:lolly,bup",
+    "do": [
+     [
+      "lolly",
+      "to:-1,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup climbs onto the sunny windowsill. Big eye open. Small eye shut.",
+    "cam": "wide",
+    "do": [
+     [
+      "bup",
+      "to:-6,10"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Morning. Snow outside. Walter whistling. And then a sound.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Clatter. Then a hiss. Every morning. Clatter, then hiss.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "A hiss? Steam! More water in the dough. Simple chemistry.",
+    "cam": "two:zeek,lolly",
+    "do": [
+     [
+      "zeek",
+      "to:0,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "While Mom talks, Lolly tips a whole cup into the dough.",
+    "cam": "wide",
+    "do": [
+     [
+      "lolly",
+      "to:1,10"
+     ],
+     [
+      "cup",
+      "appear"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The dough slumps. It spreads. It swallows one red bean.",
+    "cam": "two:pim,lolly",
+    "do": [
+     [
+      "pim",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I'm stuck! I'm a bean bun! A sad, sticky bean bun!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom frowns. A red bean in her rolls? She flicks him out.",
+    "cam": "wide",
+    "do": [
+     [
+      "pim",
+      "to:-3,8"
+     ],
+     [
+      "cup",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Sorry, sweetie. That was my fault. And the dough is a puddle.",
+    "cam": "two:lolly,pim",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Two days left. If Mom buys store rolls, Walter's order dies again.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-4,9"
+     ]
+    ]
+   },
+   {
+    "text": "TWO DAYS LEFT",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "look:bup"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Wet dough isn't it. The hiss was short. Like a sneeze.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:4,9"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Then what sneezes inside an oven? Think, Bup. Think.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom hangs up. She pulls the hot empty tray from the oven.",
+    "cam": "prop:tray",
+    "do": [
+     [
+      "tray",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She gets a glass of water. The ice maker drops cubes. Clatter-clatter.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She tosses the leftover ice in the hot tray. Hissss. Steam!",
+    "cam": "wide",
+    "do": [
+     [
+      "ice",
+      "appear"
+     ],
+     [
+      "tray",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "text": "CLATTER… THEN HISS!",
+    "cam": "close:bup",
+    "hold": 1.1,
+    "sfx": "alarm",
+    "do": [
+     [
+      "bup",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "That's it! Clatter, then hiss! Walter threw ice into the oven!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-2,9"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Of course! Steam keeps the crust soft. The rolls can grow.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Then the steam leaves, and the crust turns gold and crackly.",
+    "cam": "two:zeek,bup",
+    "do": [
+     [
+      "zeek",
+      "to:0,9"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "But Mom doesn't see it. She's drinking her water!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Then I keep that tray hot. Leave the rest to me.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:2,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Crispy rolls into the tray. His ember eyes glow. It sizzles.",
+    "cam": "two:crispy,bup",
+    "do": [
+     [
+      "crispy",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly and Pim push the ice bucket to the counter's edge.",
+    "cam": "wide",
+    "do": [
+     [
+      "lolly",
+      "to:1,10"
+     ],
+     [
+      "pim",
+      "to:0,10"
+     ],
+     [
+      "ice",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The ice tips. Right onto the tray. Right onto Crispy. Hissssss!",
+    "cam": "prop:tray",
+    "do": [
+     [
+      "ice",
+      "vanish"
+     ],
+     [
+      "tray",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "I have been steamed. I feel… fifty years younger.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom turns around. Steam everywhere. She stares at the tray.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:crispy"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Look at her face. The baker part of her just woke up.",
+    "cam": "two:lolly,zeek",
+    "do": [
+     [
+      "lolly",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New dough. Hot tray below. A handful of ice. Hiss. Door shut.",
+    "cam": "prop:tray",
+    "do": [
+     [
+      "tray",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Twenty minutes later, the rolls come out tall, golden, and crackling.",
+    "cam": "prop:roll",
+    "do": [
+     [
+      "roll",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "PERFECT ROLLS!",
+    "cam": "two:bup,lolly",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "bup",
+      "jump"
+     ],
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Five hundred of these. Walter would cry. In a good way.",
+    "cam": "two:zeek,lolly",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Listen! They're crackling! Like tiny applause!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Walter, I remembered. The window loaf remembered.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom deletes the store order. She hugs the oven mitt. Twice.",
+    "cam": "wide",
+    "do": [
+     [
+      "phone",
+      "vanish"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Welcome back, baker. The kitchen missed you.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then her phone rings. The church hall. Mom listens. Her smile freezes.",
+    "cam": "two:zeek,bup",
+    "do": [
+     [
+      "zeek",
+      "to:0,8"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "They heard Walter's bakery is back. Now they want a thousand.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "1,000 ROLLS?!",
+    "cam": "overhead",
+    "hold": 1.2,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide"
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide"
+   }
+  ]
+ },
+ "long": {
+  "title": "Mom's Rolls Came Out Hard as Rocks 🪨",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"He trusted me. And I've nothing.\" — Bup\nTwo days before 500 rolls are due, Mom's test batch could break a window — and only Bup once watched Walter's secret.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "baking",
+   "bread rolls",
+   "bakery",
+   "kitchen",
+   "bup",
+   "lolly",
+   "crispy",
+   "secret recipe",
+   "cartoon series"
+  ],
+  "thumb_text": "WALTER'S SECRET?",
+  "thumb_beat": 14,
+  "localizations": {
+   "es": {
+    "title": "Los panecillos de mamá salieron duros como piedras 🪨",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Walter confió en mí, y no recuerdo nada.\" — Bup\nA dos días de entregar 500 panecillos, la prueba de mamá podría romper una ventana… y solo Bup vio una vez el secreto de Walter.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "Os pãezinhos da mamãe saíram duros como pedra 🪨",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"O Walter confiou em mim, e eu não lembro de nada.\" — Bup\nA dois dias da entrega de 500 pãezinhos, o teste da mamãe poderia quebrar uma janela… e só o Bup já viu o segredo do Walter.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "خبز أمي خرج قاسيًا كالحجارة 🪨",
+    "description": "ماذا تظن سيحدث في الجزء القادم؟ أخبرني في التعليقات.\n\"والتر وثق بي، ولا أتذكر شيئًا.\" — باب\nقبل يومين من تسليم 500 خبزة، دفعة أمي التجريبية قد تكسر نافذة… وباب وحده رأى سرّ والتر يومًا.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Les petits pains de maman sont durs comme des pierres 🪨",
+    "description": "À ton avis, que se passe-t-il dans la suite ? Dis-le-moi en commentaire.\n\"Walter m'a fait confiance, et je n'ai rien.\" — Bup\nÀ deux jours des 500 petits pains, la fournée d'essai de maman pourrait casser une vitre… et seul Bup a déjà vu le secret de Walter.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "ママのロールパンが石みたいにカチカチ 🪨",
+    "description": "次のパートはどうなると思う？コメントで教えてね。\n「ウォルターは僕を信じてた。なのに何も思い出せない」— バップ\nロールパン500個の締め切りまであと2日。ママの試作は窓も割れそうな硬さ…ウォルターの秘密を見たことがあるのはバップだけ。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "엄마의 롤빵이 돌처럼 딱딱하게 나왔다 🪨",
+    "description": "다음 편에서 무슨 일이 일어날까요? 댓글로 알려 주세요.\n\"월터는 날 믿었는데, 난 아무것도 기억 안 나.\" — 법\n롤빵 500개 납품까지 이틀, 엄마의 시험 반죽은 창문도 깰 만큼 딱딱하다… 월터의 비밀을 본 건 법뿐이다.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Mamas Brötchen sind hart wie Steine 🪨",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es in die Kommentare.\n\"Walter hat mir vertraut, und ich weiß nichts mehr.\" — Bup\nZwei Tage vor 500 Brötchen könnte Mamas Probebackblech ein Fenster einschlagen … und nur Bup hat Walters Geheimnis je gesehen.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 22,
+   "top": "HARD AS ROCKS?",
+   "title": "Mom's Rolls Bounce Like Rubber Balls 😂 #shorts",
+   "description": "Two days before 500 rolls are due, the test batch bounces. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "baking",
+    "funny",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Los panecillos de mamá rebotan como pelotas 😂 #shorts",
+     "description": "A dos días de los 500 panecillos, la prueba rebota. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Os pãezinhos da mamãe quicam como bolas de borracha 😂 #shorts",
+     "description": "A dois dias dos 500 pãezinhos, o teste quica. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "خبز أمي يرتدّ مثل كرات المطاط 😂 #shorts",
+     "description": "قبل يومين من تسليم 500 خبزة، الدفعة التجريبية ترتدّ. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Les petits pains de maman rebondissent comme des balles 😂 #shorts",
+     "description": "À deux jours des 500 petits pains, la fournée d'essai rebondit. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ママのロールパンがゴムボールみたいに跳ねる 😂 #shorts",
+     "description": "500個の締め切りまであと2日、試作パンが跳ねる。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "엄마의 롤빵이 고무공처럼 튄다 😂 #shorts",
+     "description": "롤빵 500개 납품 이틀 전, 시험 빵이 튀어 오른다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Mamas Brötchen springen wie Gummibälle 😂 #shorts",
+     "description": "Zwei Tage vor 500 Brötchen hüpft das Probeblech. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 21,
+   "dur": 22,
+   "top": "ONE CUP TOO MANY",
+   "title": "One Cup of Water Turned Pim Into a Bean Bun 😂 #shorts",
+   "description": "Zeek said more water. The dough had other plans. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "pim",
+    "lolly",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Un vaso de agua convirtió a Pim en un bollo de frijol 😂 #shorts",
+     "description": "Zeek dijo más agua. La masa tenía otros planes. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Um copo de água transformou o Pim num pão de feijão 😂 #shorts",
+     "description": "O Zeek disse mais água. A massa tinha outros planos. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "كوب ماء واحد حوّل بيم إلى كعكة فاصولياء 😂 #shorts",
+     "description": "قال زيك المزيد من الماء. لكن العجين كان له رأي آخر. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Un verre d'eau a changé Pim en brioche au haricot 😂 #shorts",
+     "description": "Zeek a dit plus d'eau. La pâte avait d'autres projets. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "コップ一杯の水でピムが豆パンに 😂 #shorts",
+     "description": "ジークは「水を増やせ」と言った。でも生地には別の考えが。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "물 한 컵에 핌이 콩빵이 됐다 😂 #shorts",
+     "description": "지크는 물을 더 넣으라고 했다. 반죽의 생각은 달랐다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Ein Becher Wasser machte Pim zum Bohnenbrötchen 😂 #shorts",
+     "description": "Zeek sagte: mehr Wasser. Der Teig hatte andere Pläne. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}

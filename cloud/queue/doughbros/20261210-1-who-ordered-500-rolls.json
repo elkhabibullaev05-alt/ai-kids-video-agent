@@ -1,0 +1,1014 @@
+{
+ "id": "20261210-1-who-ordered-500-rolls",
+ "plot": "On Wednesday night at the dinner table a folded order for five hundred rolls by Saturday 7 a.m., signed only with a curly pig-tail W, has been slid under Mom's not-yet-open bakery door; overwhelmed Mom types 'Sorry, we can't' to the church and leaves it to send at breakfast, the bros' one wrong guess (Grandma Rosie testing her) fails on Rosie's pointy W's, and then scared Pim, hiding behind Mr. Pot drying upside down, sees the same pig-tail W scratched on the pot's bottom — the twist: Walter placed the order to finish the 500 Christmas-Eve rolls he never delivered on the night of the 1976 fire; Pim jumps on the delete key until the 'sorry' is gone, Mom sees the matching W's and replies yes — and the back of the order says 'Ask the window loaf', but Bup remembers no recipe.",
+ "script": {
+  "title": "Who Ordered 500 Rolls?",
+  "set": {
+   "place": "table",
+   "time": "night"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "pot": {
+    "name": "Mr. Pot",
+    "voice": "am_fenrir",
+    "speed": 0.85,
+    "pitch": -4,
+    "color": [
+     0.15,
+     0.15,
+     0.17
+    ],
+    "kind": "pot",
+    "size": 1.1,
+    "home": [
+     2,
+     14
+    ],
+    "brows": 18
+   }
+  },
+  "props": [
+   {
+    "id": "slip",
+    "type": "box",
+    "color": [
+     0.98,
+     0.96,
+     0.88
+    ],
+    "on": null,
+    "at": [
+     0,
+     12,
+     0.2
+    ],
+    "visible": true,
+    "scale": 0.45
+   },
+   {
+    "id": "towel",
+    "type": "box",
+    "color": [
+     0.85,
+     0.2,
+     0.2
+    ],
+    "on": null,
+    "at": [
+     2,
+     14,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.9
+   },
+   {
+    "id": "phone",
+    "type": "box",
+    "color": [
+     0.1,
+     0.1,
+     0.12
+    ],
+    "on": null,
+    "at": [
+     -1,
+     13,
+     0.1
+    ],
+    "visible": false,
+    "scale": 0.6
+   },
+   {
+    "id": "box",
+    "type": "gift",
+    "color": [
+     0.65,
+     0.45,
+     0.3
+    ],
+    "on": null,
+    "at": [
+     -6,
+     14,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.8
+   }
+  ],
+  "beats": [
+   {
+    "who": "zeek",
+    "say": "Five hundred rolls! The bakery isn't even open! Who ordered them?",
+    "cam": "two:zeek,pim",
+    "do": [
+     [
+      "zeek",
+      "to:-1,10"
+     ],
+     [
+      "pim",
+      "to:-3,9"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "No name. J-just a W. A W with a curly pig tail!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-2,11"
+     ],
+     [
+      "zeek",
+      "to:0,11"
+     ]
+    ]
+   },
+   {
+    "text": "WHO ORDERED 500 ROLLS?",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "bup",
+      "to:-5,10"
+     ],
+     [
+      "lolly",
+      "to:5,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "wide",
+    "do": [
+     [
+      "crispy",
+      "to:7,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Wednesday night. The dinner table. Mom's bakery bills in a tall pile.",
+    "cam": "prop:slip",
+    "do": [
+     [
+      "slip",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "On top, one folded paper. Somebody slid it under the bakery door.",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "bup",
+      "to:-3,10"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Five hundred rolls. Saturday, seven a.m. Church hall supper.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Saturday? Mom opens Monday. Her oven bakes fifty at a time!",
+    "cam": "two:lolly,zeek",
+    "do": [
+     [
+      "lolly",
+      "to:3,11"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Fifty, ten times. In one night. That's not baking. That's a war.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-2,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Next to the bills, Mr. Pot dries upside down on a towel.",
+    "cam": "prop:towel",
+    "do": [
+     [
+      "towel",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Don't look at me. I only boil water now. Clean water.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom comes in with her phone. She reads the paper. She sighs.",
+    "cam": "wide",
+    "do": [
+     [
+      "phone",
+      "appear"
+     ],
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She types to the church: Sorry. We can't do it.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She doesn't press send. Not tonight. Lamp off. Bed.",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "text": "SORRY. WE CAN'T.",
+    "cam": "close:lolly",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "lolly",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "No, no, no. Her very first order, and she says sorry?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:2,12"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "She's scared. A first order is heavy. I know heavy.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:5,12"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Then we find who sent it. If it's real, she'll say yes.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-1,12"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "W-what if it's a prank? Kids ordering rolls to be funny?",
+    "cam": "two:pim,bup",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Kids don't use fountain pens. This ink is old blue ink.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:1,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Zeek lifts it to the moonlight. Floury fingerprints. A tiny burn.",
+    "cam": "prop:slip",
+    "do": [
+     [
+      "slip",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Flour and a burn? Grandma Rosie! She's testing Mom!",
+    "cam": "two:lolly,zeek",
+    "do": [
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "If that message goes out at breakfast, the order is gone.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:0,12"
+     ]
+    ]
+   },
+   {
+    "text": "ONE NIGHT TO FIND HIM",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "all",
+      "look:bup"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma's recipe box sits at the table's end. Lolly runs.",
+    "cam": "wide",
+    "do": [
+     [
+      "lolly",
+      "to:-5,13"
+     ],
+     [
+      "zeek",
+      "to:-4,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Card after card. Rosie writes every W pointy. Like a little crown.",
+    "cam": "prop:box",
+    "do": [
+     [
+      "box",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "No pig tail. Not one. Grandma didn't write this.",
+    "cam": "two:zeek,lolly",
+    "do": [
+     [
+      "zeek",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Then who bakes, burns things, and writes like a pig?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:-3,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim doesn't answer. He's hiding. Behind the scariest thing here.",
+    "cam": "two:pim,pot",
+    "do": [
+     [
+      "pim",
+      "to:1,13"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Mr. Pot, p-please don't move. I'm just a bean. A small bean.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Then stop shaking on my towel, little bean. You tickle.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim looks up. At the pot's bottom. At the old scratches.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Old friend. My fault, not yours. And a pig tail W!",
+    "cam": "two:pim,pot",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "text": "SAME PIG TAIL W!",
+    "cam": "close:pim",
+    "hold": 1.1,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Walter. Walter ordered five hundred rolls. From Mom.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:0,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mr. Pot is quiet. Then he speaks, low and slow.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Christmas Eve, 1976. Walter baked five hundred rolls for the church supper.",
+    "cam": "close:pot"
+   },
+   {
+    "who": "pot",
+    "say": "That was the night of the fire. The rolls never came.",
+    "cam": "two:pot,crispy",
+    "do": [
+     [
+      "crispy",
+      "to:3,13"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "The night I burned. He never finished the order.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Fifty years later, he asks again. He wants Mom to finish it.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "turn:crispy"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "And Mom wrote sorry. She'll press send at breakfast!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:1,12"
+     ]
+    ]
+   },
+   {
+    "text": "DELETE THE SORRY!",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "bup",
+      "to:-1,11"
+     ],
+     [
+      "pim",
+      "to:0,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The phone glows on the table. One sad message, waiting.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Pim, you're the lightest. Jump on the delete key. Again and again.",
+    "cam": "two:bup,pim",
+    "do": [
+     [
+      "bup",
+      "to:-1,12"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "J-jump on a phone? At night? Fine. For Walter.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:0,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Boing. One letter gone. Boing. Another. Boing. Another.",
+    "cam": "wide",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ],
+     [
+      "phone",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Twelve jumps later, the sorry is gone. Pim lies flat. Very flat.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly slides the paper next to Mr. Pot. Pig tail, pig tail.",
+    "cam": "two:lolly,pot",
+    "do": [
+     [
+      "lolly",
+      "to:2,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Morning. Mom picks up her phone. The message is empty.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "appear"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then she sees both pig tail W's. Side by side. A gasp.",
+    "cam": "two:bup,zeek",
+    "do": [
+     [
+      "all",
+      "look:pot"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom types one word to the church. Yes. And she presses send.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "text": "SHE SAID YES!",
+    "cam": "two:bup,lolly",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "bup",
+      "jump"
+     ],
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Five hundred rolls! We did it! Well, Pim's feet did it.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Mom turns the paper over. One more line. In blue ink.",
+    "cam": "prop:slip",
+    "do": [
+     [
+      "slip",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Bake them the way I did. Ask the window loaf.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "The window loaf? That's me. But I don't remember any recipe!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "text": "ASK THE WINDOW LOAF?!",
+    "cam": "overhead",
+    "hold": 1.2,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "look:bup"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide"
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide"
+   }
+  ]
+ },
+ "long": {
+  "title": "Who Ordered 500 Rolls From a Closed Bakery? 🥖",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"A first order is heavy. I know heavy.\" — Crispy\nA mystery order for 500 rolls lands on Mom's table, signed with one strange W — and Mom has already typed 'sorry'.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "bakery",
+   "mystery order",
+   "500 rolls",
+   "mr pot",
+   "pim",
+   "zeek",
+   "crispy",
+   "christmas eve",
+   "cartoon series"
+  ],
+  "thumb_text": "500 BY SATURDAY?",
+  "thumb_beat": 6,
+  "localizations": {
+   "es": {
+    "title": "¿Quién pidió 500 panecillos a una panadería cerrada? 🥖",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Un primer pedido pesa. Yo sé de pesos.\" — Crispy\nUn pedido misterioso de 500 panecillos llega a la mesa de mamá, firmado con una W muy rara… y mamá ya escribió 'lo siento'.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "Quem pediu 500 pãezinhos a uma padaria fechada? 🥖",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Um primeiro pedido pesa. Eu entendo de peso.\" — Crispy\nUm pedido misterioso de 500 pãezinhos chega à mesa da mamãe, assinado com um W estranho… e a mamãe já digitou 'desculpe'.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "من طلب 500 خبزة من مخبز مغلق؟ 🥖",
+    "description": "ماذا تظن سيحدث في الجزء القادم؟ أخبرني في التعليقات.\n\"الطلب الأول ثقيل. أنا أعرف الثِّقل.\" — كريسبي\nطلب غامض لـ500 خبزة يصل إلى طاولة أمي، موقّع بحرف W غريب… وأمي كتبت بالفعل 'آسفة'.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Qui a commandé 500 petits pains à une boulangerie fermée ? 🥖",
+    "description": "À ton avis, que se passe-t-il dans la suite ? Dis-le-moi en commentaire.\n\"Une première commande, c'est lourd. Je connais le lourd.\" — Crispy\nUne mystérieuse commande de 500 petits pains arrive sur la table de maman, signée d'un W bizarre… et maman a déjà tapé « désolée ».\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "閉まったパン屋にロールパン500個を注文したのは誰？ 🥖",
+    "description": "次のパートはどうなると思う？コメントで教えてね。\n「最初の注文は重い。重さなら知ってる」— クリスピー\nママのテーブルに届いたロールパン500個の謎の注文。サインは不思議なWだけ…そしてママはもう「ごめんなさい」と打っていた。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "문 닫은 빵집에 롤빵 500개를 주문한 건 누구? 🥖",
+    "description": "다음 편에서 무슨 일이 일어날까요? 댓글로 알려 주세요.\n\"첫 주문은 무거워. 무거운 건 내가 잘 알지.\" — 크리스피\n엄마의 식탁에 롤빵 500개의 수상한 주문서가 도착한다. 서명은 이상한 W 하나뿐… 그리고 엄마는 이미 '죄송합니다'를 써 두었다.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Wer bestellt 500 Brötchen bei einer geschlossenen Bäckerei? 🥖",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es in die Kommentare.\n\"Ein erster Auftrag ist schwer. Ich kenne schwer.\" — Crispy\nEine geheimnisvolle Bestellung über 500 Brötchen landet auf Mamas Tisch, unterschrieben mit einem seltsamen W … und Mama hat schon „Tut mir leid“ getippt.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 4,
+   "dur": 24,
+   "top": "WOULD YOU BAKE THEM?",
+   "title": "Would YOU Bake 500 Rolls for a Stranger? 🥖 #shorts",
+   "description": "No name, just a strange W, and the bakery isn't even open. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "bakery",
+    "mystery",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿TÚ hornearías 500 panecillos para un desconocido? 🥖 #shorts",
+     "description": "Sin nombre, solo una W extraña, y la panadería ni siquiera abrió. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "VOCÊ assaria 500 pãezinhos para um estranho? 🥖 #shorts",
+     "description": "Sem nome, só um W estranho, e a padaria nem abriu ainda. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "هل كنت ستخبز 500 خبزة لشخص غريب؟ 🥖 #shorts",
+     "description": "بلا اسم، فقط حرف W غريب، والمخبز لم يفتح بعد. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "TU cuirais 500 petits pains pour un inconnu ? 🥖 #shorts",
+     "description": "Pas de nom, juste un W étrange, et la boulangerie n'est même pas ouverte. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "キミは知らない人のためにロールパン500個を焼く？ 🥖 #shorts",
+     "description": "名前はなく、変なWだけ。しかもパン屋はまだ開いていない。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "너라면 모르는 사람을 위해 롤빵 500개를 구울래? 🥖 #shorts",
+     "description": "이름은 없고 이상한 W 하나뿐, 빵집은 아직 문도 안 열었다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Würdest DU 500 Brötchen für einen Fremden backen? 🥖 #shorts",
+     "description": "Kein Name, nur ein seltsames W – und die Bäckerei hat noch nicht mal offen. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 28,
+   "dur": 25,
+   "top": "WHAT'S UNDER THE POT?",
+   "title": "Pim Hid Behind Mr. Pot and Saw THIS 😳 #shorts",
+   "description": "The scaredest bean hides behind the scariest pot… and finds the clue. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "pim",
+    "mr pot",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Pim se escondió detrás de Mr. Pot y vio ESTO 😳 #shorts",
+     "description": "El frijol más miedoso se esconde tras la olla más temible… y encuentra la pista. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Pim se escondeu atrás do Mr. Pot e viu ISTO 😳 #shorts",
+     "description": "O feijão mais medroso se esconde atrás da panela mais assustadora… e acha a pista. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "اختبأ بيم خلف مستر بوت ورأى هذا 😳 #shorts",
+     "description": "أكثر حبة فاصولياء خوفًا تختبئ خلف أكثر قِدر رعبًا… وتجد الدليل. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Pim s'est caché derrière Mr. Pot et a vu ÇA 😳 #shorts",
+     "description": "Le haricot le plus peureux se cache derrière la marmite la plus effrayante… et trouve l'indice. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ピムがミスター・ポットの後ろに隠れて見たものは… 😳 #shorts",
+     "description": "いちばん怖がりな豆が、いちばん怖い鍋の後ろに隠れて…手がかりを見つける。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "핌이 미스터 팟 뒤에 숨었다가 본 것 😳 #shorts",
+     "description": "가장 겁 많은 콩이 가장 무서운 냄비 뒤에 숨었다가… 단서를 찾는다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Pim versteckte sich hinter Mr. Pot und sah DAS 😳 #shorts",
+     "description": "Die ängstlichste Bohne versteckt sich hinter dem gruseligsten Topf … und findet den Hinweis. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
