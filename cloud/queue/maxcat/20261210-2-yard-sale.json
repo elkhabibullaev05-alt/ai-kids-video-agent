@@ -1,0 +1,1303 @@
+{
+ "id": "20261210-2-yard-sale",
+ "plot": "At Grandma's Saturday yard sale Max sells her reading chair for one dollar and must raise five to buy it back by sunset; Dog sells and re-buys his own ball, Mouse haggles over a cracked teacup, Bird tries to sell Max his own scarf, Dog's sleepy trick show finally earns the money — but Max spends it all on the neighbor's giant empty box he'd been saving for, and the neighbor returns the chair anyway because his own cat won't leave it.",
+ "script": {
+  "title": "Max Sold Grandma's Chair",
+  "set": {
+   "place": "garden",
+   "time": "sunset"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     7
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     4,
+     8
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     3,
+     11
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "chair",
+    "type": "box",
+    "color": [
+     0.55,
+     0.3,
+     0.65
+    ],
+    "at": [
+     -4.0,
+     9.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.9
+   },
+   {
+    "id": "coin",
+    "type": "star",
+    "color": "gold",
+    "at": [
+     0.0,
+     6.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.35
+   },
+   {
+    "id": "ball",
+    "type": "ball",
+    "color": "red",
+    "at": [
+     3.0,
+     7.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.4
+   },
+   {
+    "id": "bigbox",
+    "type": "box",
+    "color": [
+     0.65,
+     0.48,
+     0.3
+    ],
+    "at": [
+     4.0,
+     9.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 1.6
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Sold! One chair! One dollar! No refunds, sir!",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "enter:right"
+     ],
+     [
+      "max",
+      "to:-1,7"
+     ],
+     [
+      "chair",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max! That is my reading chair! It is NOT for sale!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-5,8"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Too late, Grandma. He already paid. I'm a businessman now.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Not for sale.",
+    "cam": "prop:chair",
+    "do": [
+     [
+      "chair",
+      "spin"
+     ]
+    ],
+    "text": "NOT FOR SALE",
+    "hold": 1.2,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "Saturday. Grandma's yard sale. Max was put in charge of exactly nothing.",
+    "cam": "two:max,grandma",
+    "do": [
+     [
+      "max",
+      "to:-2,7"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "The neighbor collects the chair at sunset. Get it back!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Relax. He offered two dollars. I talked him down to one.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "You talked him DOWN? Max, that's the wrong direction!",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'm saving up for something big. Every coin counts.",
+    "cam": "close:max",
+    "do": [
+     [
+      "coin",
+      "show"
+     ],
+     [
+      "coin",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "What could a cat possibly want that costs money?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "You'll see. It's a surprise. It's big. That's all.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max! Max! I opened my own shop! Look!",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2,7"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog's shop had one item. His ball.",
+    "cam": "prop:ball",
+    "do": [
+     [
+      "ball",
+      "show"
+     ],
+     [
+      "ball",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "One ball. Very used. Very wet. One treat, please.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mouse bought the ball for one treat.",
+    "cam": "two:dog,mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:1,6"
+     ],
+     [
+      "ball",
+      "to:mouse"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Wait. That was my ball. I want it back. Three treats!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ],
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Deal. Pleasure doing business with you.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "ball",
+      "to:dog"
+     ],
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I sold it for one and bought it for three. Business!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog, you just lost two treats.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "But I have my ball AND a story. That's profit.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, I'd like to buy this teacup. As a bathtub.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:0,6"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That teacup is an antique. Ten dollars.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "It has a crack. And a spider living in it.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "The spider is included. That's a bonus feature.",
+    "cam": "two:max,mouse",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Five cents, and the spider moves out.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Seven cents, and the spider stays one more week.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:right"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "They shook on six cents. The spider was not consulted.",
+    "cam": "wide",
+    "do": [
+     [
+      "mouse",
+      "to:1,6"
+     ],
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The sun was already getting low.",
+    "cam": "wide",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:3,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "The chair leaves at sunset! I need five dollars to buy it!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I'm here to shop. What can I get for a shiny button?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "For a button? Nothing. Not even a sock.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "turn:right"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "A button and a compliment. Your scarf is gorgeous.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It is gorgeous. Okay. You can have the lamp.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max, a compliment is not money!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-3,8"
+     ],
+     [
+      "grandma",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Grandma, I accept compliments as payment. It's modern.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Special offer! One orange scarf! Barely worn! Two dollars!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:2,9"
+     ],
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Bird, that's MY scarf. I'm wearing it right now.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Then you know it's good quality. Two dollars.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Grandma! Bird is trying to sell me my own scarf!",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Welcome to yard sales, sweetie. Everybody gets a little greedy.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Money so far.",
+    "cam": "prop:coin",
+    "do": [
+     [
+      "coin",
+      "spin"
+     ]
+    ],
+    "text": "TOTAL: $1 + 1 BUTTON",
+    "hold": 1.2
+   },
+   {
+    "who": "mouse",
+    "say": "I counted. You have one dollar, one button, zero chairs.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:0,6"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Why does the toaster have a price and I don't?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Because you're not for sale, Dog. You're family.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:1,7"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "But I want a sticker. A sticker that says priceless.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Done. Priceless. Now please stop licking the sticker.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog! You do tricks! People pay for tricks!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog's show had three tricks. Sit. Roll over. Fall asleep.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:2,6"
+     ],
+     [
+      "dog",
+      "spin"
+     ],
+     [
+      "dog",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Somehow, people loved it. The coins started falling in.",
+    "cam": "prop:coin",
+    "do": [
+     [
+      "coin",
+      "bounce"
+     ],
+     [
+      "coin",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'm a star! I've been asleep for half of it!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Who pays money to watch a dog sleep?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Everyone, apparently. He's very good at it.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Four more dollars. Max, that's five. You can buy the chair!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Five dollars. Hold on. Let me check one more stall first.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:right"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max! The sun is almost down! Go now!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max ran across the yard with five dollars.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:4,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max came back with zero dollars.",
+    "cam": "two:max,grandma",
+    "do": [
+     [
+      "max",
+      "to:-1,7"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "I counted again. Still zero. I counted twice.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max. Where is my chair?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Funny story. The neighbor was selling something too.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Something big.",
+    "cam": "prop:bigbox",
+    "do": [
+     [
+      "bigbox",
+      "show"
+     ],
+     [
+      "bigbox",
+      "bounce"
+     ]
+    ],
+    "text": "SOMETHING BIG",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "grandma",
+    "say": "You spent five dollars on an EMPTY BOX?",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's not empty, Grandma. It's a box. A BOX!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "This is what Max had been saving for all day.",
+    "cam": "prop:bigbox",
+    "do": [
+     [
+      "max",
+      "to:4,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "He sold the chair to buy a box. Iconic.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Can I come in the box? I'm priceless now.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:3,8"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Priceless guests only. Wipe your paws.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Can I rent a corner of the box? I pay in buttons.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:4,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Buttons accepted. Compliments preferred.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then a knock. The neighbor was at the gate.",
+    "cam": "wide",
+    "do": [
+     [
+      "grandma",
+      "to:-4,9"
+     ],
+     [
+      "all",
+      "look:grandma"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "He says thank you for the dollar. Here's my chair back.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "chair",
+      "bounce"
+     ],
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "He's giving it back? Why?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "His cat won't leave it. He needs a new box now.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Smart cat. I like him already.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "So, nobody has a chair, and everybody has a box.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Today's lesson: you can't sell what a cat already loves.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Grandma, I'll need the chair too. For the box.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ],
+     [
+      "max",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Next Saturday, Grandma hid the price stickers.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max had already found them.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Max Sold Grandma's Chair for One Dollar 💀",
+  "description": "\"I'm saving up for something big. Every coin counts.\" 🐱\nGrandma's yard sale, one rule: don't sell the reading chair. Max sold it in the first minute. Now he needs five dollars before sunset — and Dog's business ideas are not helping.\nWhat's the weirdest thing you ever bought at a yard sale? 👇\n#MaxTheCuriousCat #FunnyCat #YardSale",
+  "tags": [
+   "funny cat",
+   "yard sale",
+   "garage sale",
+   "cat and dog",
+   "cat loves boxes",
+   "funny animals",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "pet comedy",
+   "funny pets"
+  ],
+  "thumb_text": "NOT FOR SALE",
+  "thumb_beat": 59,
+  "localizations": {
+   "es": {
+    "title": "Max vendió la silla de la abuela por un dólar 💀",
+    "description": "\"Estoy ahorrando para algo grande. Cada moneda cuenta.\" 🐱\nVenta de garaje de la abuela, una sola regla: no vender el sillón de lectura. Max lo vendió en el primer minuto. Ahora necesita cinco dólares antes del atardecer… y las ideas de negocio de Dog no ayudan.\n¿Qué es lo más raro que compraste en una venta de garaje? 👇\n#MaxTheCuriousCat #GatoGracioso #VentaDeGaraje"
+   },
+   "pt": {
+    "title": "Max vendeu a cadeira da vovó por um dólar 💀",
+    "description": "\"Estou juntando para algo grande. Cada moeda conta.\" 🐱\nBazar de garagem da vovó, uma regra: não vender a poltrona de leitura. Max vendeu no primeiro minuto. Agora ele precisa de cinco dólares antes do pôr do sol… e as ideias de negócio do Dog não ajudam.\nQual foi a coisa mais estranha que você já comprou num bazar? 👇\n#MaxTheCuriousCat #GatoEngraçado #Bazar"
+   },
+   "ar": {
+    "title": "ماكس باع كرسي الجدة بدولار واحد 💀",
+    "description": "\"أنا أدّخر لشيء كبير. كل عملة مهمة.\" 🐱\nسوق الجدة في الحديقة، وقاعدة واحدة: لا تبيعوا كرسي القراءة. ماكس باعه في أول دقيقة. الآن يحتاج خمسة دولارات قبل الغروب… وأفكار الكلب التجارية لا تساعد.\nما أغرب شيء اشتريته من سوق مستعمل؟ 👇\n#MaxTheCuriousCat #قطط_مضحكة #سوق_المستعمل"
+   },
+   "fr": {
+    "title": "Max a vendu le fauteuil de Mamie pour un dollar 💀",
+    "description": "« J'économise pour un truc énorme. Chaque pièce compte. » 🐱\nVide-grenier de Mamie, une seule règle : ne pas vendre le fauteuil de lecture. Max l'a vendu en une minute. Il lui faut cinq dollars avant le coucher du soleil… et les idées business de Dog n'aident pas.\nQuelle est la chose la plus bizarre que vous ayez achetée dans un vide-grenier ? 👇\n#MaxTheCuriousCat #ChatDrôle #VideGrenier"
+   },
+   "ja": {
+    "title": "マックス、おばあちゃんの椅子を1ドルで売った💀",
+    "description": "「大きいもののために貯金してるんだ。1枚も無駄にできない」🐱\nおばあちゃんのガレージセール。ルールはひとつ、読書椅子は売らないこと。マックスは1分で売った。日が沈むまでに5ドル必要…なのにドッグの商売アイデアは役に立たない。\nガレージセールで買った一番変なものは？👇\n#MaxTheCuriousCat #面白い猫 #ガレージセール"
+   },
+   "ko": {
+    "title": "맥스가 할머니 의자를 1달러에 팔았다 💀",
+    "description": "\"큰 걸 사려고 모으는 중이야. 동전 하나도 소중해.\" 🐱\n할머니의 마당 세일, 규칙은 하나: 독서 의자는 팔지 말 것. 맥스는 1분 만에 팔았다. 해 지기 전에 5달러가 필요한데… 도그의 사업 아이디어는 도움이 안 된다.\n중고 장터에서 산 가장 이상한 물건은? 👇\n#MaxTheCuriousCat #웃긴고양이 #마당세일"
+   },
+   "de": {
+    "title": "Max hat Omas Sessel für einen Dollar verkauft 💀",
+    "description": "„Ich spare auf etwas Großes. Jede Münze zählt.“ 🐱\nOmas Flohmarkt im Garten, eine Regel: den Lesesessel nicht verkaufen. Max hat ihn in der ersten Minute verkauft. Jetzt braucht er fünf Dollar bis Sonnenuntergang … und Dogs Geschäftsideen helfen nicht.\nWas ist das Seltsamste, das du je auf einem Flohmarkt gekauft hast? 👇\n#MaxTheCuriousCat #LustigeKatze #Flohmarkt"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 11,
+   "dur": 20,
+   "top": "WORST DEAL EVER",
+   "title": "Dog Sold His Ball, Then Paid 3x to Get It Back 🐶 #shorts",
+   "description": "Sold for one treat. Bought back for three. Business! Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny dog",
+    "yard sale",
+    "cat and dog"
+   ],
+   "localizations": {
+    "es": {
+     "title": "El perro vendió su pelota y pagó el triple por recuperarla 🐶 #shorts",
+     "description": "Vendida por un premio. Recomprada por tres. ¡Negocios! Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O cachorro vendeu a bola e pagou o triplo para ter de volta 🐶 #shorts",
+     "description": "Vendeu por um petisco. Comprou de volta por três. Negócios! Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "الكلب باع كرته ثم دفع ثلاثة أضعاف ليستعيدها 🐶 #shorts",
+     "description": "باعها بقطعة حلوى واشتراها بثلاث. تجارة! الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Le chien a vendu sa balle, puis l'a rachetée 3 fois plus cher 🐶 #shorts",
+     "description": "Vendue une friandise. Rachetée trois. Le business ! Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ボールを売った犬、3倍払って買い戻す 🐶 #shorts",
+     "description": "おやつ1個で売って、3個で買い戻す。これがビジネス！本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "공을 판 강아지, 3배 주고 다시 사다 🐶 #shorts",
+     "description": "간식 하나에 팔고 세 개에 되샀다. 이게 장사! 풀버전: {LONG_URL}"
+    },
+    "de": {
+     "title": "Hund verkauft seinen Ball und kauft ihn zum Dreifachen zurück 🐶 #shorts",
+     "description": "Für ein Leckerli verkauft, für drei zurückgekauft. Business! Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 35,
+   "dur": 16,
+   "top": "THAT'S MY SCARF",
+   "title": "Bird Tried to Sell Max His Own Scarf 🧣 #shorts",
+   "description": "Barely worn. He's wearing it right now. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "yard sale",
+    "funny bird"
+   ],
+   "localizations": {
+    "es": {
+     "title": "El pájaro intentó venderle a Max su propia bufanda 🧣 #shorts",
+     "description": "Casi sin usar. La lleva puesta ahora mismo. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O pássaro tentou vender ao Max o próprio cachecol dele 🧣 #shorts",
+     "description": "Quase sem uso. Ele está usando agora mesmo. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "العصفور حاول أن يبيع ماكس وشاحه نفسه 🧣 #shorts",
+     "description": "شبه جديد… وماكس يلبسه الآن. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "L'oiseau a voulu vendre à Max sa propre écharpe 🧣 #shorts",
+     "description": "À peine portée. Il la porte en ce moment même. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "鳥がマックスに本人のマフラーを売りつける 🧣 #shorts",
+     "description": "ほぼ新品。今まさに本人が巻いてる。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "새가 맥스에게 맥스 목도리를 팔려고 했다 🧣 #shorts",
+     "description": "거의 새것. 지금 맥스가 하고 있음. 풀버전: {LONG_URL}"
+    },
+    "de": {
+     "title": "Vogel wollte Max seinen eigenen Schal verkaufen 🧣 #shorts",
+     "description": "Kaum getragen. Er trägt ihn gerade. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}

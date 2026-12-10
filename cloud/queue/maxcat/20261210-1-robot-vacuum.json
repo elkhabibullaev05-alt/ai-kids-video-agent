@@ -1,0 +1,1361 @@
+{
+ "id": "20261210-1-robot-vacuum",
+ "plot": "Grandma buys a robot vacuum; Max panics, Dog thinks its bumps mean friendship, Max's karate and treat trap fail, it swallows Dog's beloved sock and Max wants revenge, but when it gets stuck beeping on the rug fringe Max frees it, and Grandma opens its drawer: the sock, Mouse's seeds, her lost glasses and Max's toy lost since summer are all inside, so Max ends up napping on its warm dock — until Grandma announces the robot lawn mower.",
+ "script": {
+  "title": "Grandma Bought a Robot Vacuum",
+  "set": {
+   "place": "house",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     3,
+     11
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "vac",
+    "type": "box",
+    "color": [
+     0.18,
+     0.18,
+     0.2
+    ],
+    "at": [
+     2.0,
+     8.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.7
+   },
+   {
+    "id": "treat",
+    "type": "star",
+    "color": "gold",
+    "at": [
+     0.0,
+     6.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.4
+   },
+   {
+    "id": "sock",
+    "type": "gift",
+    "color": "red",
+    "at": [
+     2.5,
+     7.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.4
+   },
+   {
+    "id": "toy",
+    "type": "ball",
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "at": [
+     3.0,
+     7.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.35
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Grandma! The floor is moving! The floor is coming for me!",
+    "cam": "overhead",
+    "do": [
+     [
+      "max",
+      "enter:right"
+     ],
+     [
+      "max",
+      "to:-2,6"
+     ],
+     [
+      "vac",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max? Why are you standing on top of the sofa?",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "dog",
+      "enter:left"
+     ],
+     [
+      "dog",
+      "to:1,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Because the floor has a robot in it, Dog!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It's alive.",
+    "cam": "prop:vac",
+    "do": [
+     [
+      "vac",
+      "spin"
+     ]
+    ],
+    "text": "IT'S ALIVE",
+    "hold": 1.2,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "grandma",
+    "say": "Relax, Max. It's a robot vacuum. It cleans by itself.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-5,8"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Everything it picks up goes into a little drawer.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Boring. Is it dangerous? Does it eat cats?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "It eats crumbs, sweetie. And about a pound of your fur.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Hi, little guy! I'm Dog! Do you like balls?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:2,7.5"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The vacuum bumped into Dog. Gently. Then again.",
+    "cam": "prop:vac",
+    "do": [
+     [
+      "vac",
+      "to:dog"
+     ],
+     [
+      "dog",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Oh, sorry! My fault. Sorry! Also my fault.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It bumped him four more times. Dog apologized every time.",
+    "cam": "wide",
+    "do": [
+     [
+      "vac",
+      "bounce"
+     ],
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I think we're best friends now. He keeps coming back.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog, that's not friendship. He just can't see you.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:-1,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Stand back, everyone. I know karate. I watched one video.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max took his most serious fighting pose.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "spin"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The vacuum looked at him. Then it turned and left.",
+    "cam": "prop:vac",
+    "do": [
+     [
+      "vac",
+      "spin"
+     ],
+     [
+      "vac",
+      "home"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Yes! It fears me! Everybody saw that, right?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "It didn't fear you. It found a crumb behind you.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:right"
+     ],
+     [
+      "mouse",
+      "to:1,5"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Mouse, a win is a win. Please write it down.",
+    "cam": "two:max,mouse",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Written. Max, one. Crumb, zero.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "I'm off to the shops. Be nice to the new guy.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "exit"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma left. Ten seconds later, it found Dog's favorite sock.",
+    "cam": "prop:vac",
+    "do": [
+     [
+      "vac",
+      "to:dog"
+     ],
+     [
+      "vac",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "No! Not Sock! Sock has been with me since puppy school!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ],
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Sock went into the machine. The machine kept driving.",
+    "cam": "wide",
+    "do": [
+     [
+      "vac",
+      "spin"
+     ],
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "It didn't even chew. It just took him.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "If it eats one more thing, your bed is next, Dog!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:0,6"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "It took my whole seed collection on Tuesday. All forty seeds.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Then we fight back. Smart. With a trap.",
+    "cam": "two:max,mouse",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Trap.",
+    "cam": "prop:treat",
+    "do": [
+     [
+      "treat",
+      "show"
+     ],
+     [
+      "treat",
+      "bounce"
+     ]
+    ],
+    "text": "THE TREAT TRAP",
+    "hold": 1.2
+   },
+   {
+    "who": "max",
+    "say": "A line of treats. It follows them. We grab it. Easy.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-1,6"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The vacuum followed the treats perfectly.",
+    "cam": "prop:treat",
+    "do": [
+     [
+      "vac",
+      "to:max"
+     ],
+     [
+      "treat",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It also ate the treats. All of them.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It ate the bait. And the plan. And my lunch.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max, I have a better plan. I'll bark at it.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:1,7"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog barked his biggest bark. The vacuum did not care at all.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ],
+     [
+      "vac",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "He's very calm. I respect that, honestly.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fine. If it cleans, I clean too. Watch this.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:0,6"
+     ],
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max rolled across the rug for a full minute.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "spin"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, the rug has more fur on it now.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That's not fur. That's a gift. For the robot.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Wait. It's warm. It's moving. It's a heated taxi!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:2,8"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Driver! To the kitchen, please. And step on it.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It took Max to the kitchen. By way of every corner.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "spin"
+     ],
+     [
+      "vac",
+      "spin"
+     ],
+     [
+      "max",
+      "to:4,9"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Ooh, a ride! Is this a taxi? How much?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:3,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Two treats. Exact change. No singing in my taxi.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Too late. I already started. La la la la!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ],
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bird sang the whole way. Max pretended to be asleep.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "sleep"
+     ],
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then the taxi drove onto the rug. And stopped.",
+    "cam": "prop:vac",
+    "do": [
+     [
+      "vac",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Beep.",
+    "cam": "prop:vac",
+    "do": [
+     [
+      "vac",
+      "bounce"
+     ]
+    ],
+    "text": "BEEP BEEP BEEP",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "mouse",
+    "say": "It's stuck on the fringe! It's beeping for help!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:2,6"
+     ],
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Good. Let it beep. This is justice for Sock.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:1,8"
+     ],
+     [
+      "max",
+      "turn:left"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It beeped again. Smaller. Sadder.",
+    "cam": "prop:vac",
+    "do": [
+     [
+      "vac",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max, he sounds lonely. Like me when you're asleep.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Grandma's home in one minute! If it's stuck, we're in trouble!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fine. Fine! Everybody pull the rug. On three.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:2,7"
+     ],
+     [
+      "dog",
+      "to:3,7"
+     ],
+     [
+      "mouse",
+      "to:1,7"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "One. Two. Dog pulled on one.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "squash"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "But it worked. The robot rolled free.",
+    "cam": "prop:vac",
+    "do": [
+     [
+      "vac",
+      "spin"
+     ],
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "You're welcome. Don't make it weird. We're not friends.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The vacuum gently bumped Max's paw. Twice.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "vac",
+      "to:max"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "He's saying thank you! That's how he talks!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "I'm home! Did everyone behave with the new guy?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-3,8"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Grandma, it ate Sock. And forty seeds. And the treats.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "max",
+      "to:-1,7"
+     ],
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Oh, Max. I told you. It keeps everything in its drawer.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma opened the little drawer.",
+    "cam": "prop:sock",
+    "do": [
+     [
+      "sock",
+      "show"
+     ],
+     [
+      "sock",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "SOCK! You're alive! You're dusty, but you're alive!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "sock",
+      "to:dog"
+     ],
+     [
+      "dog",
+      "spin"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "My seeds! All forty! Plus two I don't even remember!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ],
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "And my reading glasses. I looked for them for a month.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And one small toy mouse, lost under the sofa since summer.",
+    "cam": "prop:toy",
+    "do": [
+     [
+      "toy",
+      "show"
+     ],
+     [
+      "toy",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Mister Squeaks! I thought you ran away from home!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "So the robot isn't a monster. It's the lost and found.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Sometimes the scary new thing is just tidying up.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "At noon the vacuum drove home to its little dock.",
+    "cam": "wide",
+    "do": [
+     [
+      "vac",
+      "home"
+     ],
+     [
+      "max",
+      "to:3,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max followed. Because it was warm.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Don't tell anyone. I'm only here for the heat.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Good. Because tomorrow the robot lawn mower arrives.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "The what? Grandma, the WHAT?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Grandma Bought a Robot Vacuum. Max Is Not Okay 😭",
+  "description": "\"Is it dangerous? Does it eat cats?\" 🐱\nA robot vacuum moves in. Dog thinks it's his new best friend, Max tries karate, a treat trap and a taxi ride… and then it swallows Dog's favorite sock.\nHave you ever seen a pet meet a robot vacuum? 👇\n#MaxTheCuriousCat #FunnyCat #CatAndDog",
+  "tags": [
+   "funny cat",
+   "cat vs robot vacuum",
+   "robot vacuum",
+   "cat and dog",
+   "funny animals",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "pet comedy",
+   "funny pets",
+   "cat reaction"
+  ],
+  "thumb_text": "IT'S ALIVE!",
+  "thumb_beat": 6,
+  "localizations": {
+   "es": {
+    "title": "La abuela compró una aspiradora robot. Max no está bien 😭",
+    "description": "\"¿Es peligrosa? ¿Come gatos?\" 🐱\nLlega una aspiradora robot. Dog cree que es su nuevo mejor amigo, Max prueba kárate, una trampa de premios y un viaje en taxi… y entonces se traga el calcetín favorito de Dog.\n¿Alguna vez viste a una mascota conocer una aspiradora robot? 👇\n#MaxTheCuriousCat #GatoGracioso #GatoYPerro"
+   },
+   "pt": {
+    "title": "A vovó comprou um aspirador robô. Max não está bem 😭",
+    "description": "\"Ele é perigoso? Ele come gatos?\" 🐱\nUm aspirador robô chega em casa. Dog acha que é seu novo melhor amigo, Max tenta caratê, uma armadilha de petiscos e uma corrida de táxi… e aí ele engole a meia favorita do Dog.\nVocê já viu um pet conhecer um aspirador robô? 👇\n#MaxTheCuriousCat #GatoEngraçado #GatoECachorro"
+   },
+   "ar": {
+    "title": "الجدة اشترت مكنسة روبوت… وماكس ليس بخير 😭",
+    "description": "\"هل هي خطيرة؟ هل تأكل القطط؟\" 🐱\nمكنسة روبوت جديدة في البيت. الكلب يظنها صديقه المفضل، وماكس يجرب الكاراتيه وفخ الحلوى وركوب التاكسي… ثم تبتلع جورب الكلب المفضل.\nهل رأيت حيوانًا أليفًا يقابل مكنسة روبوت؟ 👇\n#MaxTheCuriousCat #قطط_مضحكة #قط_وكلب"
+   },
+   "fr": {
+    "title": "Mamie a acheté un aspirateur robot. Max ne va pas bien 😭",
+    "description": "« Il est dangereux ? Il mange les chats ? » 🐱\nUn aspirateur robot débarque. Dog croit que c'est son nouveau meilleur ami, Max tente le karaté, un piège à friandises et une balade en taxi… puis il avale la chaussette préférée de Dog.\nVous avez déjà vu un animal rencontrer un aspirateur robot ? 👇\n#MaxTheCuriousCat #ChatDrôle #ChatEtChien"
+   },
+   "ja": {
+    "title": "おばあちゃんがロボット掃除機を買った。マックスは大混乱😭",
+    "description": "「それ危ない？猫を食べる？」🐱\nロボット掃除機がやってきた。ドッグは親友だと思い込み、マックスは空手、おやつの罠、タクシーごっこを試す…そしてドッグのお気に入りの靴下が吸い込まれた。\nペットとロボット掃除機の初対面、見たことある？👇\n#MaxTheCuriousCat #面白い猫 #猫と犬"
+   },
+   "ko": {
+    "title": "할머니가 로봇청소기를 샀다. 맥스는 멘붕 😭",
+    "description": "\"위험한 거예요? 고양이도 먹어요?\" 🐱\n로봇청소기가 집에 왔다. 도그는 새 절친이라고 믿고, 맥스는 가라테, 간식 함정, 택시 놀이까지… 그런데 도그가 제일 아끼는 양말을 삼켜 버렸다.\n반려동물이 로봇청소기를 처음 만나는 거 본 적 있나요? 👇\n#MaxTheCuriousCat #웃긴고양이 #고양이와강아지"
+   },
+   "de": {
+    "title": "Oma hat einen Saugroboter gekauft. Max geht's nicht gut 😭",
+    "description": "„Ist der gefährlich? Frisst der Katzen?“ 🐱\nEin Saugroboter zieht ein. Dog hält ihn für seinen neuen besten Freund, Max versucht Karate, eine Leckerli-Falle und eine Taxifahrt … und dann verschluckt er Dogs Lieblingssocke.\nHast du schon mal ein Haustier einen Saugroboter treffen sehen? 👇\n#MaxTheCuriousCat #LustigeKatze #KatzeUndHund"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 8,
+   "dur": 18,
+   "top": "HE THINKS IT'S HIS FRIEND",
+   "title": "He Thinks the Robot Vacuum Is His Best Friend 🤖 #shorts",
+   "description": "It keeps bumping into him. He keeps saying sorry. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "robot vacuum",
+    "funny dog",
+    "cat and dog"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Cree que la aspiradora robot es su mejor amigo 🤖 #shorts",
+     "description": "Lo choca una y otra vez. Él sigue pidiendo perdón. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Ele acha que o aspirador robô é seu melhor amigo 🤖 #shorts",
+     "description": "Ele bate nele sem parar. Ele só pede desculpas. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "يظن أن المكنسة الروبوت صديقه المفضل 🤖 #shorts",
+     "description": "تصطدم به مرارًا، وهو يعتذر في كل مرة. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Il croit que l'aspirateur robot est son meilleur ami 🤖 #shorts",
+     "description": "Il lui fonce dedans encore et encore. Il s'excuse à chaque fois. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ロボット掃除機を親友だと思っている犬 🤖 #shorts",
+     "description": "何度ぶつかられても、毎回あやまる。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "로봇청소기를 절친이라고 믿는 강아지 🤖 #shorts",
+     "description": "계속 부딪혀도 계속 사과한다. 풀버전: {LONG_URL}"
+    },
+    "de": {
+     "title": "Er hält den Saugroboter für seinen besten Freund 🤖 #shorts",
+     "description": "Er rammt ihn immer wieder. Er entschuldigt sich jedes Mal. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 41,
+   "dur": 18,
+   "top": "THIS IS MY TAXI NOW",
+   "title": "Cat Finds Out the Robot Vacuum Is a Heated Taxi 🚕 #shorts",
+   "description": "Driver, to the kitchen. By way of every corner. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat riding robot vacuum",
+    "funny cat",
+    "robot vacuum"
+   ],
+   "localizations": {
+    "es": {
+     "title": "El gato descubre que la aspiradora robot es un taxi con calefacción 🚕 #shorts",
+     "description": "Chofer, a la cocina. Pasando por cada rincón. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Gato descobre que o aspirador robô é um táxi aquecido 🚕 #shorts",
+     "description": "Motorista, para a cozinha. Passando por todos os cantos. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "قط يكتشف أن المكنسة الروبوت تاكسي دافئ 🚕 #shorts",
+     "description": "إلى المطبخ يا سائق… مرورًا بكل زاوية. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Le chat découvre que l'aspirateur robot est un taxi chauffé 🚕 #shorts",
+     "description": "Chauffeur, à la cuisine. En passant par tous les coins. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ロボット掃除機は暖かいタクシーだと気づいた猫 🚕 #shorts",
+     "description": "運転手さん、キッチンまで。部屋の隅を全部まわって。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "로봇청소기가 따뜻한 택시라는 걸 알게 된 고양이 🚕 #shorts",
+     "description": "기사님, 부엌으로요. 구석구석 다 들러서. 풀버전: {LONG_URL}"
+    },
+    "de": {
+     "title": "Katze merkt: Der Saugroboter ist ein beheiztes Taxi 🚕 #shorts",
+     "description": "Fahrer, in die Küche. Über jede Ecke. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
