@@ -1,0 +1,1260 @@
+{
+ "id": "20261210-3-bench-cat",
+ "plot": "In the park Max needs 100 likes before dinner to win pizza night, so he films five planned videos (a leaf jump that lands on a bench, a 'cooking show' where he eats everything, a sunset stare ruined by Dog's nose, Bird's pointing tip aimed at a trash can, a dance Dog does better) and gets 4 likes; then Mouse reveals she never stopped recording and posted the bloopers, which hit 412 likes, Max becomes 'Bench Cat', and his attempt to fall on purpose for the sequel lands perfectly.",
+ "script": {
+  "title": "Bench Cat",
+  "set": {
+   "place": "park",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     7
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1,
+     5.5
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     3,
+     11
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "leaves",
+    "type": "box",
+    "color": [
+     0.85,
+     0.45,
+     0.12
+    ],
+    "at": [
+     2.0,
+     8.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.1
+   },
+   {
+    "id": "phone",
+    "type": "box",
+    "color": [
+     0.1,
+     0.1,
+     0.12
+    ],
+    "at": [
+     0.0,
+     5.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.35
+   },
+   {
+    "id": "sandwich",
+    "type": "cake",
+    "color": [
+     0.95,
+     0.8,
+     0.45
+    ],
+    "at": [
+     -1.0,
+     6.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.4
+   },
+   {
+    "id": "pizza",
+    "type": "cake",
+    "color": "red",
+    "at": [
+     -4.0,
+     8.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.5
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Mouse, roll the camera! This jump goes straight to the internet!",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:1,7"
+     ],
+     [
+      "leaves",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max aimed for the leaf pile. Max landed on the bench.",
+    "cam": "prop:leaves",
+    "do": [
+     [
+      "max",
+      "to:3,8"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Cut! Mouse, tell me you got that. Actually, don't.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Take one.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "show"
+     ],
+     [
+      "phone",
+      "bounce"
+     ]
+    ],
+    "text": "TAKE 1: BENCH",
+    "hold": 1.2,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "mouse",
+    "say": "Got it. Also, the red light is always on. I never stop.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:right"
+     ],
+     [
+      "mouse",
+      "to:0,6"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Great. Delete the bench part. Keep the flying part.",
+    "cam": "two:max,mouse",
+    "do": [
+     [
+      "max",
+      "to:0,7"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "There was no flying part, Max. It was mostly bench.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max had one goal today. One hundred likes before dinner.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Grandma promised. One hundred likes, and we get pizza night.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Pizza? I'm in! What do we do? Do I jump too?",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No. You stay out of the shot. I'm the star.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:right"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Take two. A cooking show. In the park. With no kitchen.",
+    "cam": "prop:sandwich",
+    "do": [
+     [
+      "sandwich",
+      "show"
+     ],
+     [
+      "sandwich",
+      "bounce"
+     ]
+    ],
+    "text": "TAKE 2: COOKING",
+    "hold": 1.2
+   },
+   {
+    "who": "max",
+    "say": "Today I'm making a fancy picnic sandwich. Step one: bread.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Step two: taste the ham. Step three: taste it again.",
+    "cam": "close:max",
+    "do": [
+     [
+      "sandwich",
+      "to:max"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "By step four, there was no sandwich left to show.",
+    "cam": "wide",
+    "do": [
+     [
+      "sandwich",
+      "vanish"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "That was a cooking show where you only did the eating.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's called a tasting show, Mouse. It's very popular.",
+    "cam": "two:max,mouse",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Can I be on the tasting show? I'm very good at tasting.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:2,7"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No. The tasting show has one taster. Me.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:right"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Take three.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "spin"
+     ]
+    ],
+    "text": "TAKE 3: THE STARE",
+    "hold": 1.2
+   },
+   {
+    "who": "max",
+    "say": "Now a calm, beautiful video. Me, looking at the sunset.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:0,7"
+     ],
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog's nose entered the shot. Then the rest of Dog.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:0.6,6.5"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Hi, internet! I'm not in this one! Bye, internet!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog! Every take, your nose! It's like a big brown moon!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Sorry. My nose goes where the camera is. It loves cameras.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Darlings, stop. You need a professional. I post every day.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:3,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "How many likes do you get, Bird?",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Two. But they're very loyal likes. Rule one: look surprised.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Like this? Is this surprised?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "That's scared. Surprised is higher. Rule two: point at something.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max pointed at something very dramatically.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "turn:left"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Max, that's a trash can. You're pointing at a trash can.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's a mysterious trash can. That's the content.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Rule three: never blink. Blinking loses followers.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Got it. Not blinking. My eyes are drying. Is this good?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Likes so far.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "bounce"
+     ]
+    ],
+    "text": "LIKES: 3",
+    "hold": 1.2
+   },
+   {
+    "who": "mouse",
+    "say": "Three likes. Grandma, Grandma again, and Grandma's other account.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:1,6"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Three? We need one hundred! Pizza night is slipping away!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max, let's do a dance. Dances always work. I saw it.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:2,7"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fine. One dance. Follow my steps exactly.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Take four. The dance.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "spin"
+     ],
+     [
+      "dog",
+      "spin"
+     ]
+    ],
+    "text": "TAKE 4: THE DANCE",
+    "hold": 1.2
+   },
+   {
+    "who": "narr",
+    "say": "Max spun once. Dog spun, jumped, and did a little wiggle.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog. Why is your dancing better than my dancing?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I don't know. I just think about snacks and move.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Cut him out. Make it just me. Spinning alone.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:right"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Then it's just a cat spinning for no reason, Max.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Exactly. Art.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Take five. The big finish. Max on the swing, phone in paw.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:-3,8"
+     ],
+     [
+      "phone",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Hello, everyone. Watch me do the coolest swing in history.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max dropped the phone. The phone recorded the sky for a while.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "drop:max"
+     ],
+     [
+      "phone",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Oh, that's nice. That's actually my house up there.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dinner is in ten minutes! We have four likes!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Four is good. Four is how many legs I have.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:-1,7"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's over. No pizza. No fans. Just a bench cat.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ],
+     [
+      "max",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max. Don't be mad. I posted the other video.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:-2,6"
+     ],
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "What other video? We only made five.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:left"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "The one I never stopped recording. Everything in between.",
+    "cam": "two:max,mouse",
+    "do": [
+     [
+      "phone",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The bench. The tasting show. The trash can. The moon nose.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "spin"
+     ],
+     [
+      "phone",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Likes now.",
+    "cam": "prop:phone",
+    "do": [
+     [
+      "phone",
+      "bounce"
+     ]
+    ],
+    "text": "LIKES: 412",
+    "hold": 1.4,
+    "sfx": "alarm"
+   },
+   {
+    "who": "max",
+    "say": "Four hundred? For the BAD parts? Who are these people?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "That's more likes than I got in my whole life.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Look! A comment! It says, 'more of the big nose dog!'",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Wait. The nose is famous? The nose is more famous than me?",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Pizza night, everyone! Max, you're famous! They call you Bench Cat!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-5,8"
+     ],
+     [
+      "pizza",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Bench Cat? Grandma, my art is being misunderstood.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Your art is very funny, sweetie. Funny is better.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Lesson of the day: you can't plan the funny part.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "And always bring a nose. Noses are good for business.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ],
+     [
+      "pizza",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Okay. For the sequel, I'll fall on the bench. On purpose.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:2,7"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max jumped. Max missed the bench. Max landed perfectly in the leaves.",
+    "cam": "prop:leaves",
+    "do": [
+     [
+      "max",
+      "to:1,7"
+     ],
+     [
+      "leaves",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Ruined. That was way too good. Nobody likes good.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Next week: Bench Cat goes to the beach. Bring the nose.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Can Max Get 100 Likes Before Dinner? 📱",
+  "description": "\"Delete the bench part. Keep the flying part.\" 🐱\nMax needs 100 likes before dinner or there's no pizza night. Five takes, one tasting show, a trash can and Dog's nose in every single shot…\nWhat's the funniest video you never meant to post? 👇\n#MaxTheCuriousCat #FunnyCat #CatAndDog",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "going viral",
+   "funny animals",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "pet comedy",
+   "funny pets",
+   "bloopers",
+   "cat video"
+  ],
+  "thumb_text": "ONLY 3 LIKES?!",
+  "thumb_beat": 2,
+  "localizations": {
+   "es": {
+    "title": "¿Podrá Max conseguir 100 likes antes de la cena? 📱",
+    "description": "\"Borra lo del banco. Deja la parte en la que vuelo.\" 🐱\nMax necesita 100 likes antes de la cena o no hay noche de pizza. Cinco tomas, un programa de cocina donde solo come, un bote de basura y la nariz de Dog en cada plano…\n¿Cuál es el video más gracioso que nunca quisiste publicar? 👇\n#MaxTheCuriousCat #GatoGracioso #GatoYPerro"
+   },
+   "pt": {
+    "title": "Max consegue 100 curtidas antes do jantar? 📱",
+    "description": "\"Apaga a parte do banco. Deixa a parte em que eu voo.\" 🐱\nMax precisa de 100 curtidas antes do jantar ou não tem noite da pizza. Cinco tomadas, um programa de culinária em que ele só come, uma lixeira e o nariz do Dog em todas as cenas…\nQual é o vídeo mais engraçado que você nunca quis postar? 👇\n#MaxTheCuriousCat #GatoEngraçado #GatoECachorro"
+   },
+   "ar": {
+    "title": "هل يحصل ماكس على 100 إعجاب قبل العشاء؟ 📱",
+    "description": "\"احذف جزء المقعد. اترك الجزء الذي أطير فيه.\" 🐱\nماكس يحتاج 100 إعجاب قبل العشاء وإلا فلا ليلة بيتزا. خمس محاولات، وبرنامج طبخ يأكل فيه كل شيء، وسلة مهملات، وأنف الكلب في كل لقطة…\nما أطرف فيديو لم تكن تنوي نشره؟ 👇\n#MaxTheCuriousCat #قطط_مضحكة #قط_وكلب"
+   },
+   "fr": {
+    "title": "Max aura-t-il 100 likes avant le dîner ? 📱",
+    "description": "« Coupe le passage du banc. Garde celui où je vole. » 🐱\nMax doit avoir 100 likes avant le dîner, sinon pas de soirée pizza. Cinq prises, une émission de cuisine où il mange tout, une poubelle et le nez de Dog dans chaque plan…\nQuelle est la vidéo la plus drôle que vous n'avez jamais voulu publier ? 👇\n#MaxTheCuriousCat #ChatDrôle #ChatEtChien"
+   },
+   "ja": {
+    "title": "マックスは夕食までに100いいねを取れる？📱",
+    "description": "「ベンチのとこは消して。飛んでるとこだけ残して」🐱\n夕食までに100いいね取れなきゃピザナイトはなし。5回の撮影、食べるだけの料理番組、ゴミ箱、そして毎回映り込むドッグの鼻…\n投稿するつもりじゃなかったのに一番面白かった動画は？👇\n#MaxTheCuriousCat #面白い猫 #猫と犬"
+   },
+   "ko": {
+    "title": "맥스는 저녁 전까지 좋아요 100개를 받을 수 있을까? 📱",
+    "description": "\"벤치 부분은 지워. 날아가는 부분만 남겨.\" 🐱\n저녁 전까지 좋아요 100개를 못 받으면 피자 파티는 없다. 다섯 번의 촬영, 먹기만 하는 요리 방송, 쓰레기통, 그리고 모든 장면에 들어오는 도그의 코…\n올릴 생각이 없었는데 제일 웃겼던 영상은? 👇\n#MaxTheCuriousCat #웃긴고양이 #고양이와강아지"
+   },
+   "de": {
+    "title": "Schafft Max 100 Likes vor dem Abendessen? 📱",
+    "description": "„Schneid die Bank raus. Lass den Teil, wo ich fliege.“ 🐱\nMax braucht 100 Likes vor dem Abendessen, sonst gibt's keinen Pizzaabend. Fünf Takes, eine Kochshow, in der er nur isst, ein Mülleimer und Dogs Nase in jeder Einstellung …\nWas ist das lustigste Video, das du nie posten wolltest? 👇\n#MaxTheCuriousCat #LustigeKatze #KatzeUndHund"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 12,
+   "dur": 15,
+   "top": "A COOKING SHOW?",
+   "title": "Cat Starts a Cooking Show… Eats the Whole Thing 🥪 #shorts",
+   "description": "Step two: taste the ham. Step three: taste it again. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "cooking show",
+    "cat and dog"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Un gato hace un programa de cocina… y se lo come todo 🥪 #shorts",
+     "description": "Paso dos: probar el jamón. Paso tres: probarlo otra vez. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Gato faz um programa de culinária… e come tudo 🥪 #shorts",
+     "description": "Passo dois: provar o presunto. Passo três: provar de novo. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "قط يبدأ برنامج طبخ… ويأكل كل شيء 🥪 #shorts",
+     "description": "الخطوة الثانية: تذوّق اللحم. الثالثة: تذوّقه مرة أخرى. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Un chat lance une émission de cuisine… et mange tout 🥪 #shorts",
+     "description": "Étape deux : goûter le jambon. Étape trois : le regoûter. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "猫が料理番組を始めた…全部食べた 🥪 #shorts",
+     "description": "手順2：ハムを味見。手順3：もう一回味見。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "요리 방송을 시작한 고양이… 다 먹어버림 🥪 #shorts",
+     "description": "2단계: 햄 맛보기. 3단계: 또 맛보기. 풀버전: {LONG_URL}"
+    },
+    "de": {
+     "title": "Katze startet eine Kochshow… und isst alles auf 🥪 #shorts",
+     "description": "Schritt zwei: Schinken probieren. Schritt drei: nochmal probieren. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 25,
+   "dur": 18,
+   "top": "INFLUENCER TIPS",
+   "title": "Rule Two: Point at Something Dramatic 🗑️ #shorts",
+   "description": "He pointed. It was a trash can. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "influencer",
+    "funny bird"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Regla dos: señala algo con mucho drama 🗑️ #shorts",
+     "description": "Señaló. Era un bote de basura. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Regra dois: aponte para algo com drama 🗑️ #shorts",
+     "description": "Ele apontou. Era uma lixeira. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "القاعدة الثانية: أشر إلى شيء بدراما 🗑️ #shorts",
+     "description": "أشار… وكانت سلة مهملات. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Règle deux : pointe quelque chose avec drame 🗑️ #shorts",
+     "description": "Il a pointé. C'était une poubelle. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ルール2：ドラマチックに何かを指さす 🗑️ #shorts",
+     "description": "指さした先は…ゴミ箱だった。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "규칙 2: 뭔가를 극적으로 가리켜라 🗑️ #shorts",
+     "description": "가리킨 곳은… 쓰레기통이었다. 풀버전: {LONG_URL}"
+    },
+    "de": {
+     "title": "Regel zwei: Zeig dramatisch auf etwas 🗑️ #shorts",
+     "description": "Er zeigte. Es war ein Mülleimer. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
