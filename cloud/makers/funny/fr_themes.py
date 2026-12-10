@@ -376,7 +376,16 @@ def make_title(name, titles, rng=random):
         a, _, b = p.partition("{n}")
         a, b = _norm(a), _norm(b)
         return sum(1 for t in recent if (not a or t.startswith(a)) and (not b or t.endswith(b)))
-    pats.sort(key=_uses)
+    # 2026-12-10 review: 'Worst Day Ever?' and 'That Went Horribly Wrong' twice within 24 h again (12-10/11) — ties in
+    # _uses let a template from yesterday win. A template seen in the newest ~8 titles (≈ one day; titles are newest
+    # first, titles made in this run are appended at the end) now always sorts after every unused one.
+    day = [_norm(t) for t in titles[:8] + titles[-3:]]
+
+    def _in_day(p):
+        a, _, b = p.partition("{n}")
+        a, b = _norm(a), _norm(b)
+        return any((not a or t.startswith(a)) and (not b or t.endswith(b)) for t in day)
+    pats.sort(key=lambda p: (_in_day(p), _uses(p)))
     for p in pats:
         t = p.format(n=name)
         if len(t) <= 50 and _norm(t) not in used:
