@@ -241,6 +241,20 @@ PHYSICS_THEMES = [
     ("Pole Vault Fails", "pole vault fail funny", ["pole vault", "vault"]),
     ("Long Jump Fails", "long jump fail funny", ["long jump", "jump"]),
     ("Motorcycle Fails", "motorcycle fail funny", ["motorcycle", "motorbike", "moto"]),
+    # 2026-12-10 watchdog: Physics Rank made 0 Shorts since 12-09 ("searches 0" = every theme marked dry). Fresh,
+    # physics-explainable themes Funny Rank does not use (winter ones fit December).
+    ("Snowball Fails", "snowball fail funny", ["snowball"]),
+    ("Snow Roof Slide Fails", "snow sliding off roof fail", ["roof", "snow", "avalanche"]),
+    ("Frozen Lake Fails", "frozen lake ice fail funny", ["frozen", "lake", "ice"]),
+    ("Sled Ramp Fails", "sled ramp jump fail", ["sled", "ramp"]),
+    ("Leaf Blower Fails", "leaf blower fail funny", ["leaf blower", "blower"]),
+    ("Fire Extinguisher Fails", "fire extinguisher fail funny", ["extinguisher"]),
+    ("Pressure Washer Fails", "pressure washer fail funny", ["pressure washer", "washer"]),
+    ("Fountain Fails", "fountain fail funny", ["fountain"]),
+    ("Bridge Jump Fails", "bridge jump water fail", ["bridge", "jump"]),
+    ("Go Kart Fails", "go kart crash funny", ["go kart", "kart", "karting"]),
+    ("Water Balloon Fails", "water balloon fail funny", ["water balloon"]),
+    ("Kite Fails", "kite flying fail funny", ["kite"]),
 ]
 if os.environ.get("FR_THEMES") == "physics":
     THEMES = PHYSICS_THEMES
@@ -306,6 +320,11 @@ def pick_themes(titles, home, n, rng=random, skip=()):
         rest = [t for t in THEMES if t not in ok and t[0] not in skip]
         rest.sort(key=lambda t: (_norm(t[0]) in recent, hist.get(t[0], "")))
         ok += rest
+    if len(ok) < n:  # 2026-12-10 watchdog: every theme was marked dry -> 0 searches, 0 Shorts for a day. Retry the
+        # themes that went dry longest ago instead of stopping (a dry theme can have new CC BY uploads by now).
+        stale = [t for t in THEMES if t not in ok]
+        stale.sort(key=lambda t: (dry.get(t[0], ""), hist.get(t[0], "")))
+        ok += stale[:max(0, n - len(ok))]
     # 2026-11-15 review: Physics Rank ran Ramp Jump, Bike Jump, RC Car Jump, Ski Jump in 3 days (one look).
     # Keep the order above, but move a theme that shares a key word ("jump", "car", "water"...) with the
     # newest titles or with a theme already picked in this run behind the others. Nothing is dropped.
