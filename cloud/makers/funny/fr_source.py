@@ -67,10 +67,40 @@ class Finder:
 
     def _search(self, q, order):
         self.searches += 1
-        r = self.yt.search().list(part="snippet", q=q, type="video", videoLicense="creativeCommon",
-                                  videoDuration="short", maxResults=50, safeSearch="moderate", order=order,
-                                  relevanceLanguage="en").execute()
+        if getattr(self, "api_search_dead", False):
+            return self._search_web(q, order)
+        try:
+            r = self.yt.search().list(part="snippet", q=q, type="video", videoLicense="creativeCommon",
+                                      videoDuration="short", maxResults=50, safeSearch="moderate", order=order,
+                                      relevanceLanguage="en").execute()
+        except Exception as e:
+            # 2026-12-12 watchdog: search.list has its own 100 calls/day limit per Cloud project; when it is spent
+            # YouTube answers HTTP 429 / quota errors and funny+money made nothing for hours. Fall back to the
+            # public search page (yt-dlp, no API quota). License is still double-checked with videos.list.
+            s = str(e)
+            if "429" in s or "quota" in s.lower() or "rateLimit" in s:
+                self.log("API search limit hit -> yt-dlp web search fallback:", s[:120])
+                self.api_search_dead = True
+                return self._search_web(q, order)
+            raise
         return [it["id"]["videoId"] for it in r.get("items", []) if it.get("id", {}).get("videoId")]
+
+    def _search_web(self, q, order):
+        """Public YouTube search with the Creative Commons filter (sp), via yt-dlp --flat-playlist."""
+        from urllib.parse import quote_plus
+        sp = "CAMSAjAB" if order == "viewCount" else "EgIwAQ%3D%3D"  # CC filter (+ sort by views)
+        url = "https://www.youtube.com/results?search_query=%s&sp=%s" % (quote_plus(q), sp)
+        cmd = ytdlp_cmd() + _js_runtime_args() + ["--flat-playlist", "--playlist-end", "50", "--print", "id",
+                                                  "-q", "--no-warnings", "--socket-timeout", "30", url]
+        try:
+            p = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
+        except subprocess.TimeoutExpired:
+            raise RuntimeError("web search timeout")
+        ids = [x.strip() for x in (p.stdout or "").splitlines() if re.fullmatch(r"[\w-]{11}", x.strip())]
+        if not ids:
+            raise RuntimeError("web search found nothing: " + (p.stderr or "")[-200:])
+        self.log(f"web search: {len(ids)} ids for {q!r}")
+        return ids
 
     def _details(self, ids):
         out = []
