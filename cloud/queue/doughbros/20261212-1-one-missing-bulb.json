@@ -1,0 +1,1053 @@
+{
+ "id": "20261212-1-one-missing-bulb",
+ "plot": "Two hours before the whole street switches on its holiday lights, Mia's 200 tree lights are dead and Dad gives up; checking bulb by bulb finds nothing until Pim's fall reveals an empty socket, and the twist is that scared Pim took the bulb weeks ago as a 'brave' night light — he confesses, the bros put it back, the tree lights up for Mia, and then every light on the street goes out.",
+ "script": {
+  "title": "One Missing Bulb Killed 200 Lights",
+  "set": {
+   "place": "garden",
+   "time": "sunset"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "star",
+    "type": "star",
+    "color": "gold",
+    "on": null,
+    "at": [
+     1,
+     13,
+     1.6
+    ],
+    "visible": true,
+    "scale": 0.8
+   },
+   {
+    "id": "plug",
+    "type": "box",
+    "color": [
+     0.15,
+     0.55,
+     0.2
+    ],
+    "on": null,
+    "at": [
+     -3,
+     10,
+     0.1
+    ],
+    "visible": true,
+    "scale": 0.5
+   },
+   {
+    "id": "bulb",
+    "type": "ball",
+    "color": [
+     1.0,
+     0.85,
+     0.2
+    ],
+    "on": null,
+    "at": [
+     -1,
+     9,
+     0.3
+    ],
+    "visible": false,
+    "scale": 0.35
+   }
+  ],
+  "beats": [
+   {
+    "who": "pim",
+    "say": "Two hundred lights, and not one of them works!",
+    "cam": "two:pim,lolly",
+    "do": [
+     [
+      "pim",
+      "to:-2,9"
+     ],
+     [
+      "lolly",
+      "to:1,9"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Dad's been on that ladder for an hour. He's giving up.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:3,10"
+     ],
+     [
+      "star",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "200 LIGHTS. ALL DARK.",
+    "cam": "prop:star",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "bup",
+      "to:-5,9"
+     ],
+     [
+      "zeek",
+      "to:5,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "wide",
+    "do": [
+     [
+      "crispy",
+      "to:7,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Sunday, four o'clock. At six, the whole street lights up together.",
+    "cam": "prop:plug",
+    "do": [
+     [
+      "plug",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Mia waited all year for tonight. She made that paper star herself.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "look:star"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dad climbs down. 'Sorry, kiddo. One bad bulb somewhere. Maybe next year.'",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ],
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Next year? No. Not on my watch.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Facts first. These are old lights. One long chain. One circle.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:3,9"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "If one bulb fails, the circle breaks. All two hundred go dark.",
+    "cam": "two:zeek,crispy",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "So one tiny thing ruins everything. I know the feeling.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "C-can we go inside? It's freezing. And it's getting dark.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "You hate the dark. Since when do you go out at sunset?",
+    "cam": "two:lolly,pim",
+    "do": [
+     [
+      "lolly",
+      "to:-1,9"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I'm not scared of the dark any more. I've got a thing.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "What thing?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "look:pim"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Nothing! No thing! A normal amount of things! Let's go!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-4,8"
+     ]
+    ]
+   },
+   {
+    "text": "WHICH BULB IS IT?",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "all",
+      "look:star"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Okay. Two hundred bulbs, five of us. Forty each. Climb!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-3,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "They climb the branches. Bulb by bulb. They check every single one.",
+    "cam": "wide",
+    "do": [
+     [
+      "zeek",
+      "to:2,12"
+     ],
+     [
+      "lolly",
+      "to:4,12"
+     ],
+     [
+      "crispy",
+      "to:6,11"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Forty bulbs. Not one crack. Not one black spot.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "All of mine are perfect too. That's impossible!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Mine are fine. And the sun is going down. Fast.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "look:star"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "If we don't find it, Mia's house is the only dark one!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "THE ONLY DARK HOUSE?",
+    "cam": "prop:star",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "star",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim wants to help. He reaches for a high branch. He sneezes.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-1,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He falls. Straight down. Into the pile of wet leaves.",
+    "cam": "overhead",
+    "do": [
+     [
+      "pim",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I'm okay! I'm a bean! Beans bounce! Mostly!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Wait. Pim, don't move. Look next to your head.",
+    "cam": "two:zeek,pim",
+    "do": [
+     [
+      "zeek",
+      "to:-1,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "By the kitchen door, at the very end of the chain.",
+    "cam": "prop:plug",
+    "do": [
+     [
+      "plug",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "An empty socket. There's no broken bulb. There's no bulb at all!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "text": "A BULB IS MISSING!",
+    "cam": "close:zeek",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Missing? Bulbs don't walk away. Somebody took it.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-3,9"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Crispy. You love things that glow. Empty your pockets.",
+    "cam": "two:lolly,crispy",
+    "do": [
+     [
+      "lolly",
+      "to:5,9"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "I'm a rock. No pockets. And I glow by myself.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "turn:lolly"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Maybe a squirrel? Squirrels take shiny things. I read that once.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "look:star"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Five thirty. Next door, the neighbours carry out a big glowing reindeer.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:plug"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Thirty minutes. No bulb. And every shop in town is closed.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Then Mia sits at the window and watches everyone else shine.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim is very quiet. His hand stays behind his back.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "It's me. I took it.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "PIM TOOK IT?!",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "all",
+      "look:pim"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim opens his hand. One small yellow bulb.",
+    "cam": "prop:bulb",
+    "do": [
+     [
+      "bulb",
+      "appear"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Our first night in this house, the pantry was so dark.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I found it by the light box. I took it to bed.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "It never glowed. Not once. But holding it felt brave.",
+    "cam": "two:pim,lolly",
+    "do": [
+     [
+      "bulb",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Everyone looks at Lolly. When Lolly gets angry, the walls shake.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:-1,9"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "You were scared every night, and you never told us?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I didn't want to be the scared one. Again.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Then new rule. Nobody sleeps alone in the dark. Ever.",
+    "cam": "two:bup,pim",
+    "do": [
+     [
+      "bup",
+      "to:-2,9"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "I glow all night. I'll sleep next to you. Free light.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:-2,10"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Now hurry! But first: unplug it. Never touch a plugged-in socket!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:2,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup and Lolly pull the plug. Pim climbs to the socket.",
+    "cam": "prop:plug",
+    "do": [
+     [
+      "plug",
+      "bounce"
+     ],
+     [
+      "pim",
+      "to:-1,12"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Goodbye, brave bulb. Go shine for Mia.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "bulb",
+      "to:pim"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Click. It's in. Bup pushes the plug back. Nothing happens.",
+    "cam": "prop:star",
+    "do": [
+     [
+      "bulb",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "It's six! Why isn't it working?!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The door opens. Dad and Mia. 'One more try, kiddo.'",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:plug"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He flips the switch on the cord.",
+    "cam": "prop:plug",
+    "do": [
+     [
+      "plug",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "text": "CLICK!",
+    "cam": "prop:star",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "star",
+      "spin"
+     ],
+     [
+      "bulb",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Two hundred lights. Red, gold, green. And Mia's paper star on top.",
+    "cam": "prop:star",
+    "do": [
+     [
+      "star",
+      "bounce"
+     ],
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Two hundred lights. And the brave one is mine.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Tonight the scary pantry gets a night light. A real one.",
+    "cam": "two:bup,crispy",
+    "do": [
+     [
+      "bup",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then every light on the street goes out. Every house. At once.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "WHO TURNED OFF THE STREET?",
+    "cam": "overhead",
+    "hold": 1.2,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "One Missing Bulb Killed 200 Lights 🎄",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"It never glowed. Not once. But holding it felt brave.\" — Pim\nTwo hours before the whole street lights up, Mia's 200 holiday lights are dead — and the Dough Bros find out one bulb didn't break. Someone took it.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "christmas lights",
+   "holiday lights",
+   "winter",
+   "pim",
+   "lolly",
+   "zeek",
+   "bup",
+   "crispy",
+   "cartoon series"
+  ],
+  "thumb_text": "WHO TOOK IT?",
+  "thumb_beat": 39,
+  "localizations": {
+   "es": {
+    "title": "Una bombilla perdida apagó 200 luces 🎄",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Nunca brilló. Ni una vez. Pero tenerla me hacía sentir valiente.\" — Pim\nDos horas antes de que toda la calle se ilumine, las 200 luces de Mia no funcionan… y los Dough Bros descubren que una bombilla no se rompió. Alguien se la llevó.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "Uma lâmpada sumida apagou 200 luzes 🎄",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Ela nunca acendeu. Nem uma vez. Mas segurar ela me deixava corajoso.\" — Pim\nDuas horas antes de a rua inteira acender, as 200 luzinhas da Mia estão apagadas… e os Dough Bros descobrem que uma lâmpada não quebrou. Alguém pegou.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "مصباح واحد مفقود أطفأ 200 ضوء 🎄",
+    "description": "ماذا تتوقع أن يحدث في الجزء القادم؟ أخبرني في التعليقات.\n\"لم يضئ أبدًا. ولا مرة. لكن حمله جعلني أشعر بالشجاعة.\" — بيم\nقبل ساعتين من إضاءة الشارع كله، أضواء ميا المئتان مطفأة… ويكتشف أبطال العجين أن مصباحًا واحدًا لم ينكسر. أحدهم أخذه.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Une ampoule disparue a éteint 200 lumières 🎄",
+    "description": "À ton avis, que se passe-t-il dans la prochaine partie ? Dis-le-moi en commentaire.\n« Elle n'a jamais brillé. Pas une fois. Mais la tenir me rendait courageux. » — Pim\nDeux heures avant que toute la rue s'illumine, les 200 lumières de Mia sont éteintes… et les Dough Bros découvrent qu'une ampoule n'est pas cassée. Quelqu'un l'a prise.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "電球ひとつで200個のライトが消えた🎄",
+    "description": "次のパートで何が起こると思う？コメントで教えてね。\n「一度も光らなかった。でも握ってると勇気が出たんだ。」— ピム\n通り中のライトが点くまであと2時間。ミアの200個のライトは真っ暗…ドウ・ブロスは、電球が壊れたんじゃないと気づく。誰かが持っていったんだ。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "전구 하나가 사라져 200개 불빛이 꺼졌다 🎄",
+    "description": "다음 편에서 무슨 일이 일어날 것 같나요? 댓글로 알려주세요.\n\"한 번도 빛난 적 없어. 그래도 쥐고 있으면 용감해졌어.\" — 핌\n온 동네가 불을 켜기 두 시간 전, 미아의 전구 200개가 모두 꺼져 있다… 도우 브로스는 전구 하나가 깨진 게 아니라는 걸 알게 된다. 누군가 가져갔다.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Eine fehlende Birne – 200 Lichter aus 🎄",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es in die Kommentare.\n„Sie hat nie geleuchtet. Kein einziges Mal. Aber sie zu halten hat mich mutig gemacht.\" — Pim\nZwei Stunden bevor die ganze Straße leuchtet, sind Mias 200 Lichter dunkel … und die Dough Bros merken: Keine Birne ist kaputt. Jemand hat eine genommen.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 22,
+   "top": "WOULD YOU CLIMB IT?",
+   "title": "Would YOU Climb This Dead Christmas Tree? 🎄 #shorts",
+   "description": "200 lights, all dark, two hours to go. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "christmas lights",
+    "funny",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿TÚ treparías este árbol apagado? 🎄 #shorts",
+     "description": "200 luces, todas apagadas, faltan dos horas. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "VOCÊ subiria nessa árvore apagada? 🎄 #shorts",
+     "description": "200 luzes, todas apagadas, faltam duas horas. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "هل كنت ستتسلق هذه الشجرة المطفأة؟ 🎄 #shorts",
+     "description": "200 ضوء، كلها مطفأة، وبقيت ساعتان. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Tu grimperais dans ce sapin éteint ? 🎄 #shorts",
+     "description": "200 lumières, toutes éteintes, plus que deux heures. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "真っ暗なツリー、キミは登れる？🎄 #shorts",
+     "description": "ライト200個、全部消えてる。残り2時間。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "불 꺼진 이 트리, 당신은 올라갈래? 🎄 #shorts",
+     "description": "전구 200개가 모두 꺼졌고, 남은 시간은 두 시간. 본편: {LONG_URL}"
+    },
+    "de": {
+     "title": "Würdest DU auf diesen dunklen Baum klettern? 🎄 #shorts",
+     "description": "200 Lichter, alle aus, noch zwei Stunden. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 24,
+   "dur": 28,
+   "top": "ONE BULB IS GONE",
+   "title": "One Bulb Is Missing. Somebody Took It 😳 #shorts",
+   "description": "No broken bulb… just an empty socket. Who took it? Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "mystery",
+    "funny",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Falta una bombilla. Alguien se la llevó 😳 #shorts",
+     "description": "Ninguna bombilla rota… solo un casquillo vacío. ¿Quién fue? Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Falta uma lâmpada. Alguém pegou 😳 #shorts",
+     "description": "Nenhuma lâmpada quebrada… só um bocal vazio. Quem pegou? Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "مصباح مفقود. أحدهم أخذه 😳 #shorts",
+     "description": "لا مصباح مكسور… فقط مقبس فارغ. من أخذه؟ الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Il manque une ampoule. Quelqu'un l'a prise 😳 #shorts",
+     "description": "Aucune ampoule cassée… juste une douille vide. Qui l'a prise ? Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "電球がひとつ無い。誰かが持っていった😳 #shorts",
+     "description": "壊れた電球じゃない…空っぽのソケット。誰が？本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "전구 하나가 없다. 누군가 가져갔다 😳 #shorts",
+     "description": "깨진 전구가 아니라… 빈 소켓뿐. 누가 가져갔을까? 본편: {LONG_URL}"
+    },
+    "de": {
+     "title": "Eine Birne fehlt. Jemand hat sie genommen 😳 #shorts",
+     "description": "Keine kaputte Birne … nur eine leere Fassung. Wer war's? Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
