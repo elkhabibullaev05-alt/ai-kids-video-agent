@@ -1,4 +1,4 @@
-=== kanal holati 2026-12-11 14:09 UTC, host KOMPUTER ===
+=== kanal holati 2026-12-11 15:09 UTC, host KOMPUTER ===
 warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 branch: ## main...origin/main
 local commits not on GitHub: 0
@@ -6,17 +6,17 @@ pull: warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 pull: warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 pull: warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 PUSH: OK
-disk free: 855G
+disk free: 854G
 --- maxcat: 2026-12-10T21:30:48+00:00 voices 
     12-10 21:30:57 $ git diff --cached --quiet
     12-10 21:30:57 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [maxcat] 20261210-3-bench-cat started
     12-10 21:30:57 $ git push -q origin HEAD:main
     12-10 21:31:02 $ /usr/bin/python3 /opt/kanal/repo/maxcat/engine3d/voices.py /root/kanal/maxcat/work/20261210-3-bench-cat/script.json /root/kanal/maxcat/work/20261210-3-bench-cat 12
---- doughbros: 2026-12-11T13:13:43+00:00 render 
-    12-11 13:10:14 $ git push -q origin HEAD:main
-    12-11 13:10:20 $ /usr/bin/python3 /opt/kanal/repo/doughbros/engine3d/voices.py /root/kanal/doughbros/work/20261211-1-thousand-rolls-one-oven/script.json /root/kanal/doughbros/work/20261211-1-thousand-rolls-one-oven 12
-    12-11 13:13:43 TOTAL 201.2 s
-    12-11 13:13:43 $ /opt/bl/blender-4.2.3-linux-x64/blender -b --factory-startup --python-exit-code 1 -P /opt/kanal/repo/doughbros/engine3d/story.py -- --tl /root/kanal/doughbros/work/20261211-1-thousand-rolls-one-oven/time
+--- doughbros: 2026-12-11T15:04:15+00:00 upload 
+    12-11 15:04:15 $ git add -A -- /opt/kanal/repo/cloud/results/doughbros
+    12-11 15:04:15 $ git diff --cached --quiet
+    12-11 15:04:15 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [doughbros] 20261211-1-thousand-rolls-one-oven rendered
+    12-11 15:04:15 $ git push -q origin HEAD:main
 --- hollow: 2026-12-10T21:10:35+00:00 idle 
     12-10 21:10:37 $ git add -A -- /opt/kanal/repo/cloud/results/hollow
     12-10 21:10:37 $ git diff --cached --quiet
@@ -27,33 +27,33 @@ disk free: 855G
     12-11 12:53:04 $ git diff --cached --quiet
     12-11 12:53:04 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [bolt] idle
     12-11 12:53:04 $ git push -q origin HEAD:main
---- roblox: 2026-12-11T14:02:12+00:00 ok 
-    12-11 14:02:12 $ git add -A -- /opt/kanal/repo/cloud/results/roblox
-    12-11 14:02:12 $ git diff --cached --quiet
-    12-11 14:02:12 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [roblox] done
-    12-11 14:02:12 $ git push -q origin HEAD:main
---- funny: 2026-12-11T14:07:12+00:00 quota_wait 
-    12-11 14:07:12 $ git add -A -- /opt/kanal/repo/cloud/results/funny
-    12-11 14:07:12 $ git diff --cached --quiet
-    12-11 14:07:12 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [funny] quota wait
-    12-11 14:07:12 $ git push -q origin HEAD:main
+--- roblox: 2026-12-11T14:50:45+00:00 idle 
+    12-11 14:50:45 $ git add -A -- /opt/kanal/repo/cloud/results/roblox
+    12-11 14:50:45 $ git diff --cached --quiet
+    12-11 14:50:45 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [roblox] idle
+    12-11 14:50:46 $ git push -q origin HEAD:main
+--- funny: 2026-12-11T14:50:46+00:00 quota_wait 
+    12-11 14:50:52 $ git add -A -- /opt/kanal/repo/cloud/results/funny
+    12-11 14:50:52 $ git diff --cached --quiet
+    12-11 14:50:52 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [funny] quota wait
+    12-11 14:50:52 $ git push -q origin HEAD:main
     maker: 12-11 16:25:01 5 CC BY candidates (searches so far 4)
     maker: 12-11 16:33:40 timeline 19.5s in 7 shots, voice am_puck
     maker: 12-11 16:36:04 rendered /root/kanal/funny/made/funny-20261211-diy-fails-5975.mp4 in 155s
     maker: 12-11 16:36:06 rek-ball 96 {'hook': 30, 'temp': 25, 'uzunlik': 10, 'loop': 6, 'texnik': 15, 'nom': 10} []
     maker: 12-11 16:36:06 made funny-20261211-diy-fails-5975 | Ranking The Silliest DIY Fails 🤯 | {'duration': 19.5, 'voice': 'am_puck', 'shots': 7, 'render_s': 155, 'rek': 96}
     maker: 12-11 16:36:06 done: 3 Short(s); API calls: search 4, list 5
---- money: 2026-12-11T13:26:28+00:00 error maker failed: no Short made (no CC BY clips found / downloads failed / quota) | searches 8; themes with <5 CC clips 4; yt-dlp download failures 0; ren
-    12-11 13:26:28 $ git add -A -- /opt/kanal/repo/cloud/results/money
-    12-11 13:26:28 $ git diff --cached --quiet
-    12-11 13:26:28 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [money] error
-    12-11 13:26:28 $ git push -q origin HEAD:main
-    maker: 12-11 16:14:18 2 CC BY candidates (searches so far 4)
-    maker: 12-11 16:14:18 theme: Pole Vault Fails
-    maker: 12-11 16:14:20 1 CC BY candidates (searches so far 6)
-    maker: 12-11 16:14:20 theme: Science Experiment Fails
-    maker: 12-11 16:14:21 3 CC BY candidates (searches so far 8)
-    maker: 12-11 16:14:21 done: 0 Short(s); API calls: search 8, list 7
+--- money: 2026-12-11T14:54:48+00:00 error maker failed: no Short made (no CC BY clips found / downloads failed / quota) | searches 8; themes with <5 CC clips 4; yt-dlp download failures 0; ren
+    12-11 14:54:48 $ git add -A -- /opt/kanal/repo/cloud/results/money
+    12-11 14:54:48 $ git diff --cached --quiet
+    12-11 14:54:48 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [money] error
+    12-11 14:54:48 $ git push -q origin HEAD:main
+    maker: 12-11 17:51:39 4 CC BY candidates (searches so far 4)
+    maker: 12-11 17:51:39 theme: Ice Driving Fails
+    maker: 12-11 17:51:46 1 CC BY candidates (searches so far 6)
+    maker: 12-11 17:51:46 theme: Tire Swing Fails
+    maker: 12-11 17:51:50 3 CC BY candidates (searches so far 8)
+    maker: 12-11 17:51:50 done: 0 Short(s); API calls: search 8, list 8
 --- ufc: 2026-12-11T12:50:46+00:00 idle 
     12-11 12:50:48 $ git add -A -- /opt/kanal/repo/cloud/results/ufc
     12-11 12:50:48 $ git diff --cached --quiet
@@ -69,19 +69,19 @@ disk free: 855G
     12-11 13:56:49 $ git diff --cached --quiet
     12-11 13:56:49 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [doodle] done
     12-11 13:56:49 $ git push -q origin HEAD:main
---- milo: 2026-12-10T21:30:40+00:00 idle 
-    12-10 21:30:47 $ git add -A -- /opt/kanal/repo/cloud/results/milo
-    12-10 21:30:47 $ git diff --cached --quiet
-    12-10 21:30:47 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [milo] idle
-    12-10 21:30:47 $ git push -q origin HEAD:main
+--- milo: 2026-12-11T14:10:03+00:00 idle 
+    12-11 14:10:03 $ git add -A -- /opt/kanal/repo/cloud/results/milo
+    12-11 14:10:03 $ git diff --cached --quiet
+    12-11 14:10:03 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [milo] idle
+    12-11 14:10:03 $ git push -q origin HEAD:main
 --- stale locks (run_all.sh unstick_locks):
 --- running workers (pid, seconds, cmd):
-        892    4436 flock -n /tmp/kanal-sleep.lock timeout -k 60 5h python3 cloud/worker.py sleep
-        894    4436 timeout -k 60 5h python3 cloud/worker.py sleep
-        895    4436 python3 cloud/worker.py sleep
-     421223    3342 flock -n /tmp/kanal-doughbros.lock timeout -k 60 5h python3 cloud/worker.py doughbros
-     421232    3342 timeout -k 60 5h python3 cloud/worker.py doughbros
-     421237    3342 python3 cloud/worker.py doughbros
+        892    7764 flock -n /tmp/kanal-sleep.lock timeout -k 60 5h python3 cloud/worker.py sleep
+        894    7764 timeout -k 60 5h python3 cloud/worker.py sleep
+        895    7764 python3 cloud/worker.py sleep
+     421223    6671 flock -n /tmp/kanal-doughbros.lock timeout -k 60 5h python3 cloud/worker.py doughbros
+     421232    6671 timeout -k 60 5h python3 cloud/worker.py doughbros
+     421237    6671 python3 cloud/worker.py doughbros
 --- held channel locks:
     /tmp/kanal-auto.lock free
     /tmp/kanal-bolt.lock free
