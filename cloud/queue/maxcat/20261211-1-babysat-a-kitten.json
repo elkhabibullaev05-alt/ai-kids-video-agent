@@ -1,0 +1,1251 @@
+{
+ "id": "20261211-1-babysat-a-kitten",
+ "plot": "Grandma leaves tiny kitten Bean with Max for one hour with three rules (no climbing, no flowers, no pot naps); Bean copies Max, so Max breaks every rule himself while 'showing' her, falls asleep in the flower pot mid-story, and the twist is that Grandma had secretly asked Bean to keep an eye on Max, so Bean reports all three broken rules and is invited back for a whole day.",
+ "script": {
+  "title": "Babysitting Bean",
+  "set": {
+   "place": "garden",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     7
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1,
+     5.5
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     3,
+     11
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "bean": {
+    "name": "Bean",
+    "voice": "af_nicole",
+    "speed": 1.15,
+    "pitch": 6,
+    "color": [
+     0.95,
+     0.92,
+     0.85
+    ],
+    "kind": "cat",
+    "size": 0.55,
+    "home": [
+     -1,
+     13
+    ]
+   }
+  },
+  "props": [
+   {
+    "id": "ball",
+    "type": "ball",
+    "color": "red",
+    "at": [
+     1.5,
+     9.5,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.6
+   },
+   {
+    "id": "pot",
+    "type": "cone",
+    "color": [
+     0.78,
+     0.38,
+     0.2
+    ],
+    "at": [
+     -1.0,
+     10.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.7
+   },
+   {
+    "id": "flower",
+    "type": "star",
+    "color": "red",
+    "at": [
+     -0.6,
+     10.2,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.35
+   },
+   {
+    "id": "leaf",
+    "type": "star",
+    "color": "green",
+    "at": [
+     -1.4,
+     10.6,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.3
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Bean, stop! That ball is bigger than you are!",
+    "cam": "two:max,bean",
+    "do": [
+     [
+      "bean",
+      "enter:right"
+     ],
+     [
+      "max",
+      "to:0,9"
+     ],
+     [
+      "ball",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Minute one of babysitting. The ball was winning.",
+    "cam": "prop:ball",
+    "do": [
+     [
+      "bean",
+      "to:1,10"
+     ],
+     [
+      "ball",
+      "to:bean"
+     ],
+     [
+      "bean",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Okay. She's fine. She's bouncing. Bouncing is fine, right?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-1,9"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "One hour of babysitting. Fifty-nine minutes to go.",
+    "cam": "wide",
+    "do": [
+     [
+      "ball",
+      "spin"
+     ]
+    ],
+    "text": "59 MINUTES LEFT",
+    "hold": 1.2,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "grandma",
+    "say": "It's one hour, Max. Bean is tiny. Just keep her happy.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-4,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Relax, Grandma. I'm basically a professional. I watched a kitten video.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Three rules. No climbing, no eating flowers, no naps in pots.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "And Bean, sweetie... keep an eye on him for me.",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "turn:front"
+     ],
+     [
+      "bean",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Ha! Good one, Grandma. Cute joke. Bye, Grandma!",
+    "cam": "close:max",
+    "do": [
+     [
+      "grandma",
+      "exit"
+     ],
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "And I'm the fun uncle. Fun uncles have no rules.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:3,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "There's no fun uncle, Dog. There's one babysitter. Me.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "max",
+      "turn:dog"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Rule one. No climbing.",
+    "cam": "wide",
+    "do": [
+     [
+      "bean",
+      "to:-3,10"
+     ]
+    ],
+    "text": "RULE 1: NO CLIMBING",
+    "hold": 1.2
+   },
+   {
+    "who": "max",
+    "say": "Bean, look at me. Grown-up cats keep four paws on the ground.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bean looked at Max. Then Bean looked at the apple tree.",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No. Don't even think it. I'll show you why. Watch.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-4,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max climbed the tree to show why climbing is bad.",
+    "cam": "two:max,bean",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "max",
+      "to:-4,12"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "See? Up here it's scary. And windy. And honestly... very nice.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bean climbed up right behind him.",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "to:-3.5,12"
+     ],
+     [
+      "bean",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bean",
+    "say": "Nice up here, Max!",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No! Not nice! Down! We both go down very slowly!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max came down quickly. Bean came down on Max.",
+    "cam": "two:max,bean",
+    "do": [
+     [
+      "max",
+      "to:-3,10"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Fun uncle says that was a ten out of ten.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fun uncle says nothing. Fun uncle isn't real.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Rule two. No eating flowers.",
+    "cam": "prop:flower",
+    "do": [
+     [
+      "flower",
+      "bounce"
+     ]
+    ],
+    "text": "RULE 2: NO FLOWERS",
+    "hold": 1.2
+   },
+   {
+    "who": "max",
+    "say": "Flowers taste terrible, Bean. I'll prove it. One tiny bite.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-1,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max took one tiny bite of Grandma's red flower.",
+    "cam": "prop:flower",
+    "do": [
+     [
+      "flower",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Hm. Wait. That's actually... not bad. Kind of peppery.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, you're supposed to be showing her it's bad.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:right"
+     ],
+     [
+      "mouse",
+      "to:1,8"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Right. Yuck. Terrible. Disgusting. Ah... achoo!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bean sneezed too. She didn't even eat a flower. She just copied.",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bean",
+    "say": "Achoo! Yuck! Terrible! Did I do it right, Max?",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "She copies everything you do, Max. Everything.",
+    "cam": "two:max,mouse",
+    "do": [
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Everything? Even the good stuff? I do lots of good stuff.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Name one good thing you did today.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I... woke up. Eventually. Around lunch.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Thirty minutes left. Two rules broken. By the babysitter.",
+    "cam": "wide",
+    "do": [
+     [
+      "bean",
+      "to:2,10"
+     ]
+    ],
+    "text": "30 MINUTES LEFT",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "dog",
+    "say": "Bean, want to see the fun uncle's best trick? Rolling!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:2,9"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog rolled in the mud. Bean rolled in the mud.",
+    "cam": "two:dog,bean",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ],
+     [
+      "bean",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No! Grandma's back at sunset! Bean has to be clean!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "She's a cat. Cats clean themselves. That's the whole deal.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Max showed Bean how to wash. Bean copied every lick.",
+    "cam": "two:max,bean",
+    "do": [
+     [
+      "max",
+      "to:1,9"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bean",
+    "say": "Lick, lick, lick. Max, your ear is dirty too.",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "My ear is fine. Focus on your own ear, please.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Rule three. No naps in the flower pots.",
+    "cam": "prop:pot",
+    "do": [
+     [
+      "pot",
+      "bounce"
+     ]
+    ],
+    "text": "RULE 3: NO POT NAPS",
+    "hold": 1.2
+   },
+   {
+    "who": "max",
+    "say": "Last rule. Easiest one. Who naps in a flower pot anyway?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "You do, Max. Every afternoon. I see it from the roof.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:3,11"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That was research, Bird. I was testing the pot.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "You tested it for three hours. With your mouth open.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Fifteen minutes left. And Bean was not tired at all.",
+    "cam": "wide",
+    "do": [
+     [
+      "bean",
+      "jump"
+     ],
+     [
+      "bean",
+      "spin"
+     ]
+    ],
+    "text": "15 MINUTES LEFT",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "max",
+    "say": "Plan B. A bedtime story. Kittens love a bedtime story.",
+    "cam": "two:max,bean",
+    "do": [
+     [
+      "max",
+      "to:-2,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Once upon a time, there was a very calm, sleepy cat.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max told the slowest story ever told.",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "And the cat... lay down... in a nice... warm...",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-1,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max lay down in the flower pot. Max fell asleep. Mid-sentence.",
+    "cam": "prop:pot",
+    "do": [
+     [
+      "max",
+      "sleep"
+     ],
+     [
+      "pot",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "He broke his own rule in under one minute.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "The fun uncle is in charge now! Bean, what do we do?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bean",
+    "say": "Shh. Max is sleeping. We do quiet things now.",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bean tucked a leaf over Max like a tiny blanket.",
+    "cam": "prop:pot",
+    "do": [
+     [
+      "leaf",
+      "show"
+     ],
+     [
+      "leaf",
+      "to:max"
+     ],
+     [
+      "bean",
+      "to:-0.5,10.5"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Wait. Is the baby babysitting the babysitter?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Remember what Grandma whispered? Bean, keep an eye on him.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "So Max wasn't watching Bean. Bean was watching Max!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Sunset. Grandma came home.",
+    "cam": "wide",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ]
+    ],
+    "text": "GRANDMA'S BACK",
+    "hold": 1.2,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "grandma",
+    "say": "I'm home! How did it go, everyone?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-4,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Perfect! Totally under control! I followed every single rule!",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "max",
+      "to:-2,9"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "A petal on his nose. A leaf on his head.",
+    "cam": "prop:leaf",
+    "do": [
+     [
+      "leaf",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Bean, sweetie, how was he? Did he behave?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "turn:bean"
+     ]
+    ]
+   },
+   {
+    "who": "bean",
+    "say": "He climbed. He ate a flower. He napped in the pot.",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Bean! Whose side are you on? I'm the babysitter!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bean",
+    "say": "Grandma said watch you. So I watched you. All of it.",
+    "cam": "close:bean",
+    "do": [
+     [
+      "bean",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Good girl. Max, that's three out of three rules.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "And the fun uncle broke zero rules. Fun uncles don't have any.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Moral of the story: tiny eyes see everything. Behave.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Bean's mom called. Can she come back tomorrow? All day?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "All day? Tomorrow I'm hiding in the flower pot. Again.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-1,10"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Max Babysat a Kitten for ONE Hour… 💀",
+  "description": "\"Grown-up cats keep four paws on the ground. Watch.\" 🐱\nGrandma leaves tiny Bean with Max for one hour and three easy rules. Bean copies everything Max does… and Max breaks every rule himself.\nWho really got babysat? 👇\n#MaxTheCuriousCat #FunnyCat #CatAndDog",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "babysitting",
+   "kitten",
+   "funny animals",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "pet comedy",
+   "funny pets",
+   "cat video"
+  ],
+  "thumb_text": "THE KITTEN SNITCHED",
+  "thumb_beat": 67,
+  "localizations": {
+   "es": {
+    "title": "Max cuidó a una gatita UNA hora… 💀",
+    "description": "\"Los gatos adultos tienen las cuatro patas en el suelo. Mira.\" 🐱\nLa abuela deja a la pequeña Bean con Max una hora y tres reglas fáciles. Bean copia todo lo que hace Max… y Max rompe todas las reglas él solito.\n¿Quién cuidó a quién en realidad? 👇\n#MaxTheCuriousCat #GatoGracioso #GatoYPerro"
+   },
+   "pt": {
+    "title": "Max cuidou de uma gatinha por UMA hora… 💀",
+    "description": "\"Gatos adultos ficam com as quatro patas no chão. Olha.\" 🐱\nA vovó deixa a pequena Bean com o Max por uma hora e três regras fáceis. Bean copia tudo o que o Max faz… e o Max quebra todas as regras sozinho.\nQuem cuidou de quem, afinal? 👇\n#MaxTheCuriousCat #GatoEngraçado #GatoECachorro"
+   },
+   "ar": {
+    "title": "ماكس جالس قطة صغيرة لساعة واحدة… 💀",
+    "description": "\"القطط الكبيرة تُبقي أقدامها الأربع على الأرض. انظري.\" 🐱\nتترك الجدة القطة الصغيرة بين مع ماكس لساعة واحدة وثلاث قواعد سهلة. بين تقلّد كل ما يفعله ماكس… وماكس يكسر كل القواعد بنفسه.\nمن الذي كان يُجالس من حقًا؟ 👇\n#MaxTheCuriousCat #قطط_مضحكة #قط_وكلب"
+   },
+   "fr": {
+    "title": "Max a gardé un chaton UNE heure… 💀",
+    "description": "« Les grands chats gardent les quatre pattes au sol. Regarde. » 🐱\nMamie confie la petite Bean à Max pour une heure, avec trois règles faciles. Bean copie tout ce que fait Max… et Max enfreint toutes les règles lui-même.\nQui a vraiment gardé qui ? 👇\n#MaxTheCuriousCat #ChatDrôle #ChatEtChien"
+   },
+   "ja": {
+    "title": "マックス、子猫の子守を1時間だけ…💀",
+    "description": "「大人の猫は4本の足を地面につけておくんだ。見てて」🐱\nおばあちゃんは子猫のビーンを1時間だけマックスに預け、簡単なルールを3つ。ビーンはマックスのマネばかり…そしてルールを全部破るのはマックス自身。\n本当に子守されてたのは誰？👇\n#MaxTheCuriousCat #面白い猫 #猫と犬"
+   },
+   "ko": {
+    "title": "맥스, 아기 고양이를 딱 1시간 돌봤다… 💀",
+    "description": "\"다 큰 고양이는 네 발을 땅에 붙이고 있는 거야. 봐.\" 🐱\n할머니는 아기 고양이 빈을 한 시간 동안 맥스에게 맡기고 쉬운 규칙 세 개를 남긴다. 빈은 맥스를 그대로 따라 하고… 규칙을 다 어기는 건 맥스 자신.\n진짜로 돌봄을 받은 건 누구일까? 👇\n#MaxTheCuriousCat #웃긴고양이 #고양이와강아지"
+   },
+   "de": {
+    "title": "Max hat EINE Stunde auf ein Kätzchen aufgepasst… 💀",
+    "description": "„Große Katzen bleiben mit allen vier Pfoten am Boden. Pass auf.“ 🐱\nOma lässt die kleine Bean eine Stunde bei Max, mit drei einfachen Regeln. Bean macht Max alles nach… und Max bricht jede Regel selbst.\nWer hat hier eigentlich auf wen aufgepasst? 👇\n#MaxTheCuriousCat #LustigeKatze #KatzeUndHund"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 12,
+   "dur": 18,
+   "top": "DON'T CLIMB. WATCH ME.",
+   "title": "He Showed the Kitten Why Climbing Is Bad 💀 #shorts",
+   "description": "Grown-up cats keep four paws on the ground. Mostly. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "kitten",
+    "cat and dog"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Le mostró a la gatita por qué trepar es malo 💀 #shorts",
+     "description": "Los gatos adultos tienen las cuatro patas en el suelo. Casi siempre. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Ele mostrou à gatinha por que subir é ruim 💀 #shorts",
+     "description": "Gatos adultos ficam com as quatro patas no chão. Quase sempre. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "أراد أن يُري القطة الصغيرة أن التسلّق سيئ 💀 #shorts",
+     "description": "القطط الكبيرة تُبقي أقدامها على الأرض. غالبًا. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Il montre au chaton pourquoi grimper, c'est mal 💀 #shorts",
+     "description": "Les grands chats gardent les quatre pattes au sol. En général. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "木登りはダメだと子猫に見せたら…💀 #shorts",
+     "description": "大人の猫は4本の足を地面に。たいていは。フルエピソード：{LONG_URL}"
+    },
+    "ko": {
+     "title": "아기 고양이에게 나무 타기가 왜 나쁜지 보여주다 💀 #shorts",
+     "description": "다 큰 고양이는 네 발을 땅에. 대부분은. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Er zeigt dem Kätzchen, warum Klettern schlecht ist 💀 #shorts",
+     "description": "Große Katzen bleiben mit vier Pfoten am Boden. Meistens. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 24,
+   "dur": 16,
+   "top": "FLOWERS TASTE BAD. RIGHT?",
+   "title": "Cat Proves Flowers Taste Bad… They Don't 🌸 #shorts",
+   "description": "One tiny bite to prove a point. The kitten was watching. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "kitten",
+    "copycat"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Un gato demuestra que las flores saben mal… y no 🌸 #shorts",
+     "description": "Un mordisquito para demostrarlo. La gatita miraba. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Gato prova que flores têm gosto ruim… só que não 🌸 #shorts",
+     "description": "Uma mordidinha para provar. A gatinha estava olhando. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "قط يثبت أن طعم الزهور سيئ… لكنه ليس كذلك 🌸 #shorts",
+     "description": "قضمة صغيرة لإثبات الفكرة. والقطة الصغيرة كانت تراقب. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Un chat prouve que les fleurs, c'est mauvais… raté 🌸 #shorts",
+     "description": "Une toute petite bouchée pour prouver un point. Le chaton regardait. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "花はまずいと証明する猫…まずくなかった🌸 #shorts",
+     "description": "証明のためにひと口だけ。子猫は見ていた。フルエピソード：{LONG_URL}"
+    },
+    "ko": {
+     "title": "꽃은 맛없다고 증명하려던 고양이… 아니었다 🌸 #shorts",
+     "description": "증명하려고 딱 한 입. 아기 고양이가 보고 있었다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Katze beweist, dass Blumen eklig sind… sind sie nicht 🌸 #shorts",
+     "description": "Ein winziger Bissen als Beweis. Das Kätzchen hat zugeschaut. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}

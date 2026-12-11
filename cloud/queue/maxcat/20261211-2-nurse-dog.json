@@ -1,0 +1,1263 @@
+{
+ "id": "20261211-2-nurse-dog",
+ "plot": "Max catches a cold and Dog appoints himself Nurse Dog (a banana thermometer, nine blankets, biscuit soup) while Max abuses Grandma's little gold bell all evening; Mouse catches Max faking since lunch, then Dog sneezes and catches the cold, Max becomes Nurse Max, and Grandma hands the bell to Dog.",
+ "script": {
+  "title": "Nurse Dog",
+  "set": {
+   "place": "house",
+   "time": "sunset"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     7
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1,
+     5.5
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     3,
+     11
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "tissues",
+    "type": "box",
+    "color": [
+     0.95,
+     0.95,
+     0.97
+    ],
+    "at": [
+     3.5,
+     8.5,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.4
+   },
+   {
+    "id": "banana",
+    "type": "banana",
+    "color": "gold",
+    "at": [
+     1.0,
+     7.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.4
+   },
+   {
+    "id": "bell",
+    "type": "cone",
+    "color": "gold",
+    "at": [
+     -4.0,
+     8.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.3
+   },
+   {
+    "id": "blanket",
+    "type": "box",
+    "color": "blue",
+    "at": [
+     0.0,
+     9.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.9
+   },
+   {
+    "id": "snack",
+    "type": "cake",
+    "color": [
+     0.95,
+     0.6,
+     0.2
+    ],
+    "at": [
+     2.0,
+     9.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "soup",
+    "type": "cake",
+    "color": [
+     0.85,
+     0.75,
+     0.55
+    ],
+    "at": [
+     1.0,
+     7.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.35
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Ah... ah... ACHOO!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:3,8"
+     ],
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "tissues",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max sneezed so hard he slid across the whole living room.",
+    "cam": "prop:tissues",
+    "do": [
+     [
+      "max",
+      "to:4,9"
+     ],
+     [
+      "tissues",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog. I'm dying. Tell Grandma she can have my sunny spot.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:3,8"
+     ],
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "You have a cold, Max. Don't worry. Nurse Dog is here!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:1.5,8"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Nurse Dog. Day one.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ],
+    "text": "NURSE DOG: DAY 1",
+    "hold": 1.2,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "max",
+    "say": "Since when are you a nurse?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Since right now. I watched a hospital show with Grandma once.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "First, Nurse Dog checked Max's temperature.",
+    "cam": "prop:banana",
+    "do": [
+     [
+      "banana",
+      "show"
+     ],
+     [
+      "banana",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog, that's a banana.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Shh. It's reading. Ninety-nine bananas. That's very high.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Ninety-nine? Is that bad? Dog, is that bad?",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I don't know. I've never seen a banana go that high.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Poor baby. Just rest tonight, Max. And drink your water.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-4,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma gave Max a little gold bell.",
+    "cam": "prop:bell",
+    "do": [
+     [
+      "bell",
+      "show"
+     ],
+     [
+      "bell",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "If you need anything, just ring it. Dog will help you.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Anything? Anything at all? Grandma, this is the best day ever.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "One ring is plenty, sweetie. I'll be reading upstairs.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "exit"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max rang the bell.",
+    "cam": "prop:bell",
+    "do": [
+     [
+      "bell",
+      "spin"
+     ]
+    ],
+    "text": "RING!",
+    "hold": 1.0,
+    "sfx": "alarm"
+   },
+   {
+    "who": "dog",
+    "say": "I'm here! What's wrong? Is it the banana?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:2,7"
+     ],
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "My pillow is too pillowy. Can you make it less pillowy?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog fixed the pillow. Max rang the bell again.",
+    "cam": "prop:bell",
+    "do": [
+     [
+      "bell",
+      "bounce"
+     ],
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Now it's not pillowy enough. Also, I'm cold. So cold.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Nurse Dog brought one blanket. Then another. Then seven more.",
+    "cam": "wide",
+    "do": [
+     [
+      "blanket",
+      "show"
+     ],
+     [
+      "blanket",
+      "to:max"
+     ],
+     [
+      "dog",
+      "to:2.5,8"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Nine blankets! Doctor's orders! Well, nurse's orders. My orders.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog. I can't move my arms. I'm a burrito now.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "He's not a burrito. He's a very sad sandwich.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:right"
+     ],
+     [
+      "mouse",
+      "to:1,6"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "A paw came out of the burrito, grabbed a snack, went back.",
+    "cam": "prop:snack",
+    "do": [
+     [
+      "snack",
+      "show"
+     ],
+     [
+      "snack",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, I thought you couldn't move your arms.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Reflex. Sick cats have very strong reflexes. Look it up.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "By dinner, Max had rung the bell eleven times.",
+    "cam": "wide",
+    "do": [
+     [
+      "bell",
+      "spin"
+     ],
+     [
+      "dog",
+      "to:1,8"
+     ]
+    ],
+    "text": "11 RINGS",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "dog",
+    "say": "Eleven rings. My legs are tired. Nurses need a nurse.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Soup. A sick cat needs soup. Hot soup. Now, please.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Nurse Dog made soup. It was warm water with one dog biscuit.",
+    "cam": "prop:soup",
+    "do": [
+     [
+      "soup",
+      "show"
+     ],
+     [
+      "soup",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog, this isn't soup. This is a bath for a biscuit.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "It's my secret recipe. The secret is that I can't cook.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "A patient! I heard there's a patient! I brought a song!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:3,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No songs. Please. My head is already ringing.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bird sang a get-well song. It was very, very high.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Get well, get well, get WELL, Maaaax!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Every glass in the house rattled. Dog's ears flipped inside out.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ],
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I can't hear the bell now! Is he ringing? Is he ringing?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Yes! I've been ringing through the whole song!",
+    "cam": "close:max",
+    "do": [
+     [
+      "bell",
+      "spin"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Okay. Pharmacist Mouse is here. Rest, water, quiet. No more bell.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:2,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No more bell? But the bell is my best medicine.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mouse checked Max. Nose: cool. Ears: fine. Appetite: huge.",
+    "cam": "two:max,mouse",
+    "do": [
+     [
+      "mouse",
+      "to:2.5,7.5"
+     ],
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max. You've been better since lunch, haven't you?",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Me? Better? Achoo. See? A sneeze. A very weak sneeze.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "You said achoo. You didn't sneeze. You just said the word.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "The burrito is faking! The burrito is a big fibber!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fine! I felt better at lunch. But the bell was so nice.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max turned to say sorry. But Nurse Dog was very quiet.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "max",
+      "turn:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max... my nose feels funny. Ah... ah...",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog sneezed so hard he slid across the whole room.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:-2,9"
+     ],
+     [
+      "dog",
+      "squash"
+     ]
+    ],
+    "text": "ACHOO!",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "max",
+    "say": "Oh no. Dog caught my cold. I made him run all day.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Don't worry about me. Nurse Dog never gets sick. Achoo!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max wiggled out of all nine blankets.",
+    "cam": "prop:blanket",
+    "do": [
+     [
+      "max",
+      "to:-1,9"
+     ],
+     [
+      "blanket",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Lie down, Dog. Nurse Max is on duty now.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Nurse Max? Do you know anything about being a nurse?",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:0,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I know everything. I watched the best nurse do it all day.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max brought one blanket. Then another. Then seven more.",
+    "cam": "wide",
+    "do": [
+     [
+      "blanket",
+      "bounce"
+     ],
+     [
+      "max",
+      "to:-1.5,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max. I can't move my legs. I'm a burrito.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Correct. Doctor's orders. Well, nurse's orders. My orders.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Nurse Max took Dog's temperature.",
+    "cam": "prop:banana",
+    "do": [
+     [
+      "banana",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max, that's the banana. You're doing the banana.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Ninety-nine bananas. Very high. You'll need my special soup.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "max",
+      "turn:dog"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "How are my two patients? Wait. Who's the patient now?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-4,8"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Me before. Dog now. Grandma, I'm a nurse. I'm amazing.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Then the patient gets the bell. Here you go, Dog.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma gave the little gold bell to Dog.",
+    "cam": "prop:bell",
+    "do": [
+     [
+      "bell",
+      "to:dog"
+     ],
+     [
+      "bell",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Ooh. Anything I need? Anything at all?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Oh no.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog rang the bell. And rang it. And rang it.",
+    "cam": "prop:bell",
+    "do": [
+     [
+      "bell",
+      "spin"
+     ]
+    ],
+    "text": "RING RING RING",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "mouse",
+    "say": "Be nice to your nurse, Max. You might be next.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Tomorrow, I'm hiding the bell. And the banana.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Max Caught a Cold. Dog Is Now His Nurse 🤧",
+  "description": "\"Ninety-nine bananas. That's very high.\" 🐶\nMax has a cold, a little gold bell and a dog who thinks he's a nurse. Nine blankets, one banana thermometer and the worst soup in history later… somebody else starts sneezing.\nWho's the worst patient in your house? 👇\n#MaxTheCuriousCat #FunnyCat #CatAndDog",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "sick day",
+   "funny animals",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "pet comedy",
+   "funny pets",
+   "cat video",
+   "dog nurse"
+  ],
+  "thumb_text": "99 BANANAS?!",
+  "thumb_beat": 70,
+  "localizations": {
+   "es": {
+    "title": "Max se resfrió. Ahora Dog es su enfermero 🤧",
+    "description": "\"Noventa y nueve plátanos. Eso es muy alto.\" 🐶\nMax tiene un resfriado, una campanita dorada y un perro que se cree enfermero. Nueve mantas, un termómetro-plátano y la peor sopa de la historia después… alguien más empieza a estornudar.\n¿Quién es el peor paciente de tu casa? 👇\n#MaxTheCuriousCat #GatoGracioso #GatoYPerro"
+   },
+   "pt": {
+    "title": "Max pegou um resfriado. Agora o Dog é o enfermeiro 🤧",
+    "description": "\"Noventa e nove bananas. Isso é muito alto.\" 🐶\nMax está resfriado, tem um sininho dourado e um cachorro que se acha enfermeiro. Nove cobertores, um termômetro de banana e a pior sopa da história depois… outra pessoa começa a espirrar.\nQuem é o pior paciente da sua casa? 👇\n#MaxTheCuriousCat #GatoEngraçado #GatoECachorro"
+   },
+   "ar": {
+    "title": "ماكس أُصيب بالزكام… والكلب صار ممرّضه 🤧",
+    "description": "\"تسعة وتسعون موزة. هذا مرتفع جدًا.\" 🐶\nماكس مصاب بالزكام، ومعه جرس ذهبي صغير وكلب يظن أنه ممرّض. تسع بطانيات، وميزان حرارة من الموز، وأسوأ حساء في التاريخ… ثم يبدأ شخص آخر بالعطس.\nمن هو أسوأ مريض في بيتكم؟ 👇\n#MaxTheCuriousCat #قطط_مضحكة #قط_وكلب"
+   },
+   "fr": {
+    "title": "Max a un rhume. Dog est son infirmier 🤧",
+    "description": "« Quatre-vingt-dix-neuf bananes. C'est très haut. » 🐶\nMax a un rhume, une petite cloche dorée et un chien qui se prend pour un infirmier. Neuf couvertures, un thermomètre-banane et la pire soupe de l'histoire plus tard… quelqu'un d'autre se met à éternuer.\nQui est le pire malade chez vous ? 👇\n#MaxTheCuriousCat #ChatDrôle #ChatEtChien"
+   },
+   "ja": {
+    "title": "マックスが風邪…ドッグが看護師に🤧",
+    "description": "「バナナ99本。すごく高いよ」🐶\n風邪をひいたマックスと、金色の小さなベルと、自分を看護師だと思っている犬。毛布9枚、バナナ体温計、史上最悪のスープ…そして今度は別の誰かがくしゃみを始める。\nあなたの家で一番手のかかる病人は？👇\n#MaxTheCuriousCat #面白い猫 #猫と犬"
+   },
+   "ko": {
+    "title": "맥스가 감기에 걸렸다. 간호사는 도그 🤧",
+    "description": "\"바나나 아흔아홉 개. 아주 높아.\" 🐶\n감기 걸린 맥스, 작은 금색 종, 그리고 자기가 간호사인 줄 아는 강아지. 담요 아홉 장, 바나나 체온계, 역대 최악의 수프 끝에… 다른 누군가가 재채기를 시작한다.\n여러분 집 최악의 환자는 누구인가요? 👇\n#MaxTheCuriousCat #웃긴고양이 #고양이와강아지"
+   },
+   "de": {
+    "title": "Max ist erkältet. Dog ist jetzt sein Pfleger 🤧",
+    "description": "„Neunundneunzig Bananen. Das ist sehr hoch.“ 🐶\nMax hat eine Erkältung, eine kleine goldene Glocke und einen Hund, der sich für einen Pfleger hält. Neun Decken, ein Bananen-Thermometer und die schlimmste Suppe aller Zeiten später… fängt jemand anderes an zu niesen.\nWer ist bei euch der schlimmste Patient? 👇\n#MaxTheCuriousCat #LustigeKatze #KatzeUndHund"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 7,
+   "dur": 16,
+   "top": "IS THAT A BANANA?",
+   "title": "Dog Took My Temperature With a Banana 🍌 #shorts",
+   "description": "Ninety-nine bananas. Is that bad? Nobody knows. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny dog",
+    "funny cat",
+    "sick day"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Dog me tomó la temperatura con un plátano 🍌 #shorts",
+     "description": "Noventa y nueve plátanos. ¿Es malo? Nadie lo sabe. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Dog mediu minha febre com uma banana 🍌 #shorts",
+     "description": "Noventa e nove bananas. Isso é ruim? Ninguém sabe. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "الكلب قاس حرارتي بموزة 🍌 #shorts",
+     "description": "تسعة وتسعون موزة. هل هذا سيئ؟ لا أحد يعرف. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Dog a pris ma température avec une banane 🍌 #shorts",
+     "description": "Quatre-vingt-dix-neuf bananes. C'est grave ? Personne ne sait. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ドッグがバナナで熱を測ってきた🍌 #shorts",
+     "description": "バナナ99本。それって悪いの？誰も知らない。フルエピソード：{LONG_URL}"
+    },
+    "ko": {
+     "title": "도그가 바나나로 내 체온을 쟀다 🍌 #shorts",
+     "description": "바나나 아흔아홉 개. 나쁜 거야? 아무도 모른다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Dog hat mit einer Banane Fieber gemessen 🍌 #shorts",
+     "description": "Neunundneunzig Bananen. Ist das schlimm? Keiner weiß es. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 17,
+   "dur": 15,
+   "top": "RING IF YOU NEED ME",
+   "title": "Sick Cat Gets a Bell. Dog Regrets Everything 🔔 #shorts",
+   "description": "One ring is plenty, said Grandma. Max heard 'unlimited'. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "funny dog",
+    "cat and dog"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Gato enfermo recibe una campanita. Dog se arrepiente 🔔 #shorts",
+     "description": "Con un toque basta, dijo la abuela. Max entendió 'ilimitado'. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Gato doente ganha um sininho. O Dog se arrepende 🔔 #shorts",
+     "description": "Um toque já basta, disse a vovó. O Max ouviu 'ilimitado'. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "قط مريض يحصل على جرس… والكلب يندم على كل شيء 🔔 #shorts",
+     "description": "قالت الجدة: رنّة واحدة تكفي. ماكس سمع: بلا حدود. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Un chat malade reçoit une cloche. Dog regrette tout 🔔 #shorts",
+     "description": "Un coup suffit, a dit Mamie. Max a entendu « illimité ». Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "病気の猫がベルを手に入れた。ドッグは後悔中🔔 #shorts",
+     "description": "1回で十分よ、とおばあちゃん。マックスには「無制限」と聞こえた。フルエピソード：{LONG_URL}"
+    },
+    "ko": {
+     "title": "아픈 고양이가 종을 받았다. 도그는 후회 중 🔔 #shorts",
+     "description": "한 번이면 충분하단다, 할머니가 말했다. 맥스는 '무제한'으로 들었다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Kranke Katze kriegt eine Glocke. Dog bereut alles 🔔 #shorts",
+     "description": "Einmal läuten reicht, sagte Oma. Max hörte „unbegrenzt“. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
