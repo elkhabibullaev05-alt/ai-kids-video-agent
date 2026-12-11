@@ -1,4 +1,4 @@
-=== kanal holati 2026-12-11 12:49 UTC, host KOMPUTER ===
+=== kanal holati 2026-12-11 13:09 UTC, host KOMPUTER ===
 warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 branch: ## main...origin/main
 local commits not on GitHub: 0
@@ -6,7 +6,7 @@ pull: warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 pull: warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 pull: warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 PUSH: OK
-disk free: 861G
+disk free: 860G
 --- maxcat: 2026-12-10T21:30:48+00:00 voices 
     12-10 21:30:57 $ git diff --cached --quiet
     12-10 21:30:57 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [maxcat] 20261210-3-bench-cat started
@@ -22,27 +22,27 @@ disk free: 861G
     12-10 21:10:37 $ git diff --cached --quiet
     12-10 21:10:37 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [hollow] idle
     12-10 21:10:37 $ git push -q origin HEAD:main
---- bolt: 2026-12-10T20:10:36+00:00 idle 
-    12-10 20:10:36 $ git add -A -- /opt/kanal/repo/cloud/results/bolt
-    12-10 20:10:36 $ git diff --cached --quiet
-    12-10 20:10:36 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [bolt] idle
-    12-10 20:10:36 $ git push -q origin HEAD:main
+--- bolt: 2026-12-11T12:53:04+00:00 idle 
+    12-11 12:53:04 $ git add -A -- /opt/kanal/repo/cloud/results/bolt
+    12-11 12:53:04 $ git diff --cached --quiet
+    12-11 12:53:04 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [bolt] idle
+    12-11 12:53:04 $ git push -q origin HEAD:main
 --- roblox: 2026-12-10T21:30:39+00:00 idle 
     12-10 21:30:43 $ git add -A -- /opt/kanal/repo/cloud/results/roblox
     12-10 21:30:43 $ git diff --cached --quiet
     12-10 21:30:43 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [roblox] idle
     12-10 21:30:43 $ git push -q origin HEAD:main
---- funny: 2026-12-10T21:30:35+00:00 idle 
-    12-10 21:30:37 $ git add -A -- /opt/kanal/repo/cloud/results/funny
-    12-10 21:30:37 $ git diff --cached --quiet
-    12-10 21:30:37 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [funny] idle
-    12-10 21:30:37 $ git push -q origin HEAD:main
-    maker: 12-10 21:59:01 20 CC BY candidates (searches so far 5)
-    maker: 12-10 22:01:44 timeline 19.5s in 7 shots, voice am_puck
-    maker: 12-10 22:02:50 rendered /root/kanal/funny/made/funny-20261210-golf-fails-9278.mp4 in 71s
-    maker: 12-10 22:02:51 rek-ball 96 {'hook': 30, 'temp': 25, 'uzunlik': 10, 'loop': 6, 'texnik': 15, 'nom': 10} []
-    maker: 12-10 22:02:51 made funny-20261210-golf-fails-9278 | Worst Day Ever? Golf Fails 💀 | {'duration': 19.5, 'voice': 'am_puck', 'shots': 7, 'render_s': 71, 'rek': 96}
-    maker: 12-10 22:02:51 done: 3 Short(s); API calls: search 5, list 5
+--- funny: 2026-12-11T12:51:25+00:00 render 
+    12-11 12:52:33 $ git diff --cached --quiet
+    12-11 12:52:33 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [funny] making
+    12-11 12:52:33 $ git push -q origin HEAD:main
+    12-11 12:53:04 $ /usr/bin/python3 /opt/kanal/repo/cloud/makers/funny.py --out /root/kanal/funny/made --home /root/kanal/funny --repo /opt/kanal/repo --titles /root/kanal/funny/titles.json --need-long 0 --need-short 1
+    maker: 12-11 16:06:33 timeline 19.5s in 7 shots, voice am_eric
+    maker: 12-11 16:07:18 rendered /root/kanal/funny/made/funny-20261211-magic-trick-fails-4382.mp4 in 52s
+    maker: 12-11 16:07:19 rek-ball 96 {'hook': 30, 'temp': 25, 'uzunlik': 10, 'loop': 6, 'texnik': 15, 'nom': 10} []
+    maker: 12-11 16:07:19 made funny-20261211-magic-trick-fails-4382 | Magic Trick Fails Ranked From Bad to WORST 💀 | {'duration': 19.5, 'voice': 'am_eric', 'shots': 7, 'render_s': 52, 'rek': 96}
+    maker: 12-11 16:07:19 theme: Cooking Fails
+    maker: 12-11 16:07:23 31 CC BY candidates (searches so far 2)
 --- money: 2026-12-10T21:30:44+00:00 quota_wait 
     12-10 21:30:52 $ git add -A -- /opt/kanal/repo/cloud/results/money
     12-10 21:30:52 $ git diff --cached --quiet
@@ -54,21 +54,21 @@ disk free: 861G
     maker: 12-10 17:26:15 theme: Leaf Blower Fails
     maker: 12-10 17:26:17 4 CC BY candidates (searches so far 8)
     maker: 12-10 17:26:17 done: 2 Short(s); API calls: search 8, list 6
---- ufc: 2026-12-10T20:30:20+00:00 idle 
-    12-10 20:30:24 $ git add -A -- /opt/kanal/repo/cloud/results/ufc
-    12-10 20:30:24 $ git diff --cached --quiet
-    12-10 20:30:24 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [ufc] idle
-    12-10 20:30:24 $ git push -q origin HEAD:main
---- sleep: 2026-12-10T20:50:16+00:00 error no free slot in 30 days
-    12-10 20:50:20 $ git add -A -- /opt/kanal/repo/cloud/results/sleep
-    12-10 20:50:20 $ git diff --cached --quiet
-    12-10 20:50:20 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [sleep] error
-    12-10 20:50:20 $ git push -q origin HEAD:main
---- doodle: 2026-12-10T21:10:33+00:00 queue_empty 
-    12-10 21:10:33 $ git add -A -- /opt/kanal/repo/cloud/results/doodle
-    12-10 21:10:33 $ git diff --cached --quiet
-    12-10 21:10:33 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [doodle] queue empty
-    12-10 21:10:33 $ git push -q origin HEAD:main
+--- ufc: 2026-12-11T12:50:46+00:00 idle 
+    12-11 12:50:48 $ git add -A -- /opt/kanal/repo/cloud/results/ufc
+    12-11 12:50:48 $ git diff --cached --quiet
+    12-11 12:50:48 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [ufc] idle
+    12-11 12:50:48 $ git push -q origin HEAD:main
+--- sleep: 2026-12-11T13:09:34+00:00 render 
+    12-11 13:09:34 $ git diff --cached --quiet
+    12-11 13:09:34 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [sleep] making
+    12-11 13:09:34 $ git push -q origin HEAD:main
+    12-11 13:09:37 $ /usr/bin/python3 /opt/kanal/repo/cloud/makers/sleep.py --out /root/kanal/sleep/made --home /root/kanal/sleep --repo /opt/kanal/repo --titles /root/kanal/sleep/titles.json --need-long 1 --need-short 0
+--- doodle: 2026-12-11T13:09:21+00:00 upload 
+    12-11 13:09:21 $ git diff --cached --quiet
+    12-11 13:09:21 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [doodle] 3 video(s) made
+    12-11 13:09:22 $ git push -q origin HEAD:main
+    12-11 13:09:25 $ ffmpeg -y -v error -i /root/kanal/doodle/ready/ep029.mp4 -vf scale=-2:480,fps=24 -c:v libx264 -preset veryfast -crf 30 -c:a aac -b:a 96k /tmp/gem_doodle_ep029.mp4
 --- milo: 2026-12-10T21:30:40+00:00 idle 
     12-10 21:30:47 $ git add -A -- /opt/kanal/repo/cloud/results/milo
     12-10 21:30:47 $ git diff --cached --quiet
@@ -76,4 +76,33 @@ disk free: 861G
     12-10 21:30:47 $ git push -q origin HEAD:main
 --- stale locks (run_all.sh unstick_locks):
 --- running workers (pid, seconds, cmd):
+        892    1083 flock -n /tmp/kanal-sleep.lock timeout -k 60 5h python3 cloud/worker.py sleep
+        894    1083 timeout -k 60 5h python3 cloud/worker.py sleep
+        895    1083 python3 cloud/worker.py sleep
+        905    1078 flock -n /tmp/kanal-doodle.lock timeout -k 60 5h python3 cloud/worker.py doodle
+        907    1078 timeout -k 60 5h python3 cloud/worker.py doodle
+        908    1078 python3 cloud/worker.py doodle
+        927    1073 flock -n /tmp/kanal-funny.lock timeout -k 60 5h python3 cloud/worker.py funny
+        929    1073 timeout -k 60 5h python3 cloud/worker.py funny
+        930    1073 python3 cloud/worker.py funny
+       1121     940 /usr/bin/python3 /opt/kanal/repo/cloud/makers/funny.py --out /root/kanal/funny/made --home /root/kanal/funny --repo /opt/kanal/repo --titles /ro
+     418106      24 ffmpeg -y -v error -i /root/kanal/doodle/ready/ep029.mp4 -vf scale=-2:480,fps=24 -c:v libx264 -preset veryfast -crf 30 -c:a aac -b:a 96k /tmp/ge
+     418246      15 /usr/bin/python3 /opt/kanal/repo/cloud/makers/sleep.py --out /root/kanal/sleep/made --home /root/kanal/sleep --repo /opt/kanal/repo --titles /ro
+     418726       5 ffmpeg -y -v error -i /root/kanal/sleep/foot_cache/Radevormwald_-_Raindrops_on_a_window_11__1__ies.webm -filter_complex [0:v]trim=0:120.0,setpts
 --- held channel locks:
+    /tmp/kanal-auto.lock free
+    /tmp/kanal-bolt.lock free
+    /tmp/kanal-codup.lock free
+    /tmp/kanal-codup2.lock free
+    /tmp/kanal-doodle.lock HELD
+    /tmp/kanal-doughbros.lock free
+    /tmp/kanal-funny.lock HELD
+    /tmp/kanal-git.lock free
+    /tmp/kanal-hollow.lock free
+    /tmp/kanal-maxcat.lock free
+    /tmp/kanal-milo.lock free
+    /tmp/kanal-money.lock free
+    /tmp/kanal-roblox.lock free
+    /tmp/kanal-sleep.lock HELD
+    /tmp/kanal-ufc.lock free
+    /tmp/kanal-yt.lock free
