@@ -304,6 +304,7 @@ def pick_themes(titles, home, n, rng=random, skip=()):
     recent = " | ".join(_norm(t) for t in titles[:30] + titles[-30:])
     hist = load_hist(home)
     cut = (dt.date.today() - dt.timedelta(days=12)).isoformat()
+    cut3 = (dt.date.today() - dt.timedelta(days=3)).isoformat()
     # 2026-11-18: a theme that just returned <5 CC BY clips is skipped for 5 days (it was re-searched every 20 min
     # and burned the 100-searches/day limit with no Short made)
     dry = load_dry(home)
@@ -317,12 +318,14 @@ def pick_themes(titles, home, n, rng=random, skip=()):
     rng.shuffle(ok)
     ok.sort(key=lambda t: (t[0] not in WINNERS, hist.get(t[0], "")))  # winners, then never-used first
     if len(ok) < n:  # almost everything used lately → add least recently used themes not in recent titles first
-        rest = [t for t in THEMES if t not in ok and t[0] not in skip]
+        # 2026-12-11 review: Physics Rank made 'Snow Roof Slide Fails' twice on 12-10 (2nd one in the fallback after
+        # the 1st sat in pending/quota_wait, so it was not in `titles` yet). Never reuse a theme made in the last 3 days.
+        rest = [t for t in THEMES if t not in ok and t[0] not in skip and hist.get(t[0], "") < cut3]
         rest.sort(key=lambda t: (_norm(t[0]) in recent, hist.get(t[0], "")))
         ok += rest
     if len(ok) < n:  # 2026-12-10 watchdog: every theme was marked dry -> 0 searches, 0 Shorts for a day. Retry the
         # themes that went dry longest ago instead of stopping (a dry theme can have new CC BY uploads by now).
-        stale = [t for t in THEMES if t not in ok]
+        stale = [t for t in THEMES if t not in ok and hist.get(t[0], "") < cut3]
         stale.sort(key=lambda t: (dry.get(t[0], ""), hist.get(t[0], "")))
         ok += stale[:max(0, n - len(ok))]
     # 2026-11-15 review: Physics Rank ran Ramp Jump, Bike Jump, RC Car Jump, Ski Jump in 3 days (one look).
