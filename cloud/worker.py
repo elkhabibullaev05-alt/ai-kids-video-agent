@@ -308,6 +308,19 @@ def sync_from_youtube(st):
     st["titles"] = titles
 
 
+def short_after(it, res):
+    """A Short is scheduled after its pack's long (its description links it). 2026-12-12 watchdog: Max the Curious Cat
+    makes longs only Mon/Wed/Fri (slot_weekdays) with longs booked a week ahead, so every Short followed its long and
+    Sat/Sun/Tue/Thu got NO video at all (per_day short 3). If the long goes out more than 26 h from now, the Short takes
+    the earliest free slot instead and links the channel (a scheduled long is still private)."""
+    if it["kind"] != "short" or not (res.get("long") or {}).get("publish_at"):
+        return None, False
+    lt = dt.datetime.fromisoformat(res["long"]["publish_at"].replace("Z", "+00:00"))
+    if lt > dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=26):
+        return None, True
+    return lt + dt.timedelta(minutes=20), False
+
+
 def free_slot(st, kind, after=None):
     now = dt.datetime.now(dt.timezone.utc)  # NOW is the process start; a render takes hours, so it is stale here
     after = max(after or now, now + dt.timedelta(minutes=45))
@@ -364,10 +377,8 @@ def browser_handoff(st):
         res_f = os.path.join(RES, it["job"] + ".json")
         res = json.load(open(res_f)) if os.path.exists(res_f) else {}
         long_id = (res.get("long") or {}).get("video", "")
-        desc = it["description"].replace("{LONG_URL}", f"https://youtu.be/{long_id}" if long_id else f"https://www.youtube.com/channel/{CFG['id']}")
-        after = None
-        if it["kind"] == "short" and (res.get("long") or {}).get("publish_at"):
-            after = dt.datetime.fromisoformat(res["long"]["publish_at"].replace("Z", "+00:00")) + dt.timedelta(minutes=20)
+        after, far = short_after(it, res)
+        desc = it["description"].replace("{LONG_URL}", f"https://youtu.be/{long_id}" if long_id and not far else f"https://www.youtube.com/channel/{CFG['id']}")
         when = free_slot(st, it["kind"], after)
         slug = re.sub(r"[^a-z0-9]+", "-", (CH + "-" + it["job"] + "-" + it["kind"]).lower()).strip("-")[:70]
         branch = "up-" + slug
@@ -409,10 +420,8 @@ def do_uploads(st):
         res_f = os.path.join(RES, it["job"] + ".json")
         res = json.load(open(res_f)) if os.path.exists(res_f) else {}
         long_id = (res.get("long") or {}).get("video", "")
-        desc = it["description"].replace("{LONG_URL}", f"https://youtu.be/{long_id}" if long_id else f"https://www.youtube.com/channel/{CFG['id']}")
-        after = None
-        if it["kind"] == "short" and (res.get("long") or {}).get("publish_at"):
-            after = dt.datetime.fromisoformat(res["long"]["publish_at"].replace("Z", "+00:00")) + dt.timedelta(minutes=20)
+        after, far = short_after(it, res)
+        desc = it["description"].replace("{LONG_URL}", f"https://youtu.be/{long_id}" if long_id and not far else f"https://www.youtube.com/channel/{CFG['id']}")
         if it["kind"] == "short" and norm_title(it.get("title")) in uploaded_titles():
             # 2026-11-20 watchdog: Milo ep005/ep008 Shorts were uploaded twice (pack re-rendered after a rejected long),
             # e.g. "The Sky Turned Green…" on 11-18 and again 11-23. A Short whose title is already on the channel is skipped.
