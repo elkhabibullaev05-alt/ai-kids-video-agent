@@ -31,6 +31,7 @@ class Titles:
     def take(self, t):
         self.used.add(norm(t))
         self.used_raw += " || " + norm(t)
+        self.recent.insert(0, norm(t))  # 2026-12-12 review: the 2nd Short of a run must see the 1st as recent
         return t
 
     def pick(self, cands, rng, limit=60):

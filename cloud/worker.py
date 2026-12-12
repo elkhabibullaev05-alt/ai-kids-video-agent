@@ -826,7 +826,16 @@ def run_maker(st):
             return False
         now = dt.datetime.now(dt.timezone.utc)
         soon = (now + dt.timedelta(hours=26)).isoformat()
-        return not any(x["kind"] == kind and now.isoformat() < x["t"] <= soon for x in st["taken"])
+        if any(x["kind"] == kind and now.isoformat() < x["t"] <= soon for x in st["taken"]):
+            return False
+        # 2026-12-12 review: Calm Rain (longs only Mon/Thu via slot_weekdays) has no long in most 26 h windows, so this
+        # said "gap" every run and the maker made a 3-8 h long every ~2 h (scheduled out to Feb 2027). Only a real free
+        # slot within 26 h is a gap.
+        try:
+            t = dt.datetime.strptime(free_slot(st, kind), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+        except Exception:
+            return False
+        return t <= now + dt.timedelta(hours=26)
     need_l = ahead(st, "long") < want_l or gap("long")
     need_s = ahead(st, "short") < want_s or gap("short")
     if len(st["pending"]) > 2 or not (need_l or need_s):

@@ -42,7 +42,10 @@ def ease(x):
 
 def _pick_game(games, titles, rng, key, n=15, min_val=0):
     pool = [g for g in games[:n] if (g.get(key) or 0) > min_val]
-    pool.sort(key=lambda g: (titles.recent_mentions(g["clean"]), -(g.get(key) or 0) * rng.uniform(0.6, 1.0)))
+    # 2026-12-12 review: recent_mentions counts ALL titles ever, so a game named yesterday could win again (Anime Pixel
+    # Legends 12-11, 12-12, 12-13; 99 Nights 12-12 + 12-14). A game in the last 12 titles (~48 h) goes last.
+    pool.sort(key=lambda g: (titles.recently(g["clean"], n=12), titles.recent_mentions(g["clean"]),
+                             -(g.get(key) or 0) * rng.uniform(0.6, 1.0)))
     return pool[0] if pool else None
 
 
@@ -445,6 +448,9 @@ def build(fmt_name, games, back, titles, rng, out_dir, name, day, voice="am_mich
     # said once a week). Skip these formats while one is among the last 14 titles (~2-3 days of uploads).
     sig = {"guess": "guess", "versus": "vs"}.get(fmt_name)
     if sig and titles.recently(sig, n=30):  # 2026-11-21 review: 14 titles (<3 days) let 'Guess #1' back 11-19 -> 11-22
+        return None
+    # 2026-12-12 review: '<N>B Visits?!' ran twice a day 12-11..12-13 (18:00 + 20:45). At most one visits Short a day.
+    if fmt_name == "visits" and titles.recently("visits", n=6):
         return None
     r = FORMATS[fmt_name](games, titles, rng, back)
     if not r:

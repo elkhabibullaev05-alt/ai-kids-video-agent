@@ -255,6 +255,20 @@ PHYSICS_THEMES = [
     ("Go Kart Fails", "go kart crash funny", ["go kart", "kart", "karting"]),
     ("Water Balloon Fails", "water balloon fail funny", ["water balloon"]),
     ("Kite Fails", "kite flying fail funny", ["kite"]),
+    # 2026-12-12 review: Physics Rank again made 0 Shorts for hours ("themes with <5 CC clips 4" every run, 12-12 slots
+    # 16:15/20:15/22:15 empty). Another batch of dynamic, physics-explainable themes Funny Rank does not use.
+    ("Cheese Rolling Fails", "cheese rolling race crash", ["cheese rolling", "cheese"]),
+    ("Water Rocket Fails", "water bottle rocket fail", ["water rocket", "bottle rocket", "rocket"]),
+    ("Bungee Fails", "bungee jump fail funny", ["bungee"]),
+    ("Blob Launch Fails", "water blob launch fail", ["blob"]),
+    ("Forklift Fails", "forklift fail funny", ["forklift"]),
+    ("Lawn Mower Fails", "lawn mower fail funny", ["mower"]),
+    ("Monster Truck Fails", "monster truck crash fail", ["monster truck"]),
+    ("Demolition Fails", "building demolition fail", ["demolition", "implosion"]),
+    ("Ice Bucket Fails", "ice bucket challenge fail", ["ice bucket"]),
+    ("Sandboarding Fails", "sandboarding fail funny", ["sandboard", "sand"]),
+    ("Playground Slide Fails", "playground slide fail funny", ["slide"]),
+    ("Bottle Flip Fails", "bottle flip fail", ["bottle flip", "flip"]),
 ]
 if os.environ.get("FR_THEMES") == "physics":
     THEMES = PHYSICS_THEMES
