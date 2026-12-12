@@ -97,6 +97,9 @@ class Finder:
         except subprocess.TimeoutExpired:
             raise RuntimeError("web search timeout")
         ids = [x.strip() for x in (p.stdout or "").splitlines() if re.fullmatch(r"[\w-]{11}", x.strip())]
+        if not ids and order == "viewCount":
+            # 2026-12-12 watchdog: the sort-by-views CC page often comes back empty -> retry plain CC filter
+            return self._search_web(q, "relevance")
         if not ids:
             raise RuntimeError("web search found nothing: " + (p.stderr or "")[-200:])
         self.log(f"web search: {len(ids)} ids for {q!r}")
@@ -116,7 +119,15 @@ class Finder:
         name, q, kws = theme
         seen, good = set(skip), []
         for qq, order in ((q, "relevance"), (name.lower() + " funny compilation", "viewCount")):
-            ids = [i for i in self._search(qq, order) if i not in seen and i not in self.used]
+            try:
+                found = self._search(qq, order)
+            except Exception as e:
+                # 2026-12-12 watchdog: a failed 2nd query used to throw away the clips the 1st query found
+                if good:
+                    self.log("2nd search failed, keeping first results:", str(e)[:120])
+                    break
+                raise
+            ids = [i for i in found if i not in seen and i not in self.used]
             seen.update(ids)
             for v in self._details(ids):
                 sn, stt, cd = v.get("snippet", {}), v.get("status", {}), v.get("contentDetails", {})
