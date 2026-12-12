@@ -1,0 +1,1168 @@
+{
+ "id": "20261212-1-go-play-in-the-snow",
+ "plot": "Grandma zips Max into a coat and boots and sends him outside for one hour; his frozen-statue act, a tunnel that goes in a circle, a frozen cat door and a snowman disguise all fail, then one sled ride makes him love the snow, and when Grandma brings cocoa out the door shuts behind her and she ends up hogging the sled.",
+ "script": {
+  "title": "Go Play in the Snow",
+  "set": {
+   "place": "snow",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "coat",
+    "type": "box",
+    "color": [
+     0.85,
+     0.15,
+     0.15
+    ],
+    "at": [
+     -1.5,
+     7.5,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.35
+   },
+   {
+    "id": "carrot",
+    "type": "cone",
+    "color": [
+     0.98,
+     0.5,
+     0.1
+    ],
+    "at": [
+     2.5,
+     10.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.2
+   },
+   {
+    "id": "sled",
+    "type": "box",
+    "color": [
+     0.2,
+     0.45,
+     0.95
+    ],
+    "at": [
+     4.0,
+     9.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.6
+   },
+   {
+    "id": "cocoa",
+    "type": "cake",
+    "color": [
+     0.45,
+     0.25,
+     0.12
+    ],
+    "at": [
+     -3.0,
+     8.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Grandma, no! Not the boots! Cats don't wear boots!",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "max",
+      "to:-1,7"
+     ],
+     [
+      "grandma",
+      "to:-3,8"
+     ],
+     [
+      "coat",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma zipped Max into a puffy red coat and four tiny boots.",
+    "cam": "prop:coat",
+    "do": [
+     [
+      "coat",
+      "to:max"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I can't bend my legs. I'm a starfish in a jacket.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Fresh air is good for you, sweetie. One hour outside. Have fun!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The door clicked shut behind her.",
+    "cam": "wide",
+    "do": [
+     [
+      "grandma",
+      "exit"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ],
+    "text": "ONE HOUR OUTSIDE",
+    "hold": 1.2,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "max",
+    "say": "One hour? In this? Dog, I can see my breath leaving me.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Isn't it amazing? Snow! Free cold sand, straight from the sky!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max walked back to the door like a tiny robot.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:-4,8"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Stomp. Stomp. Stomp. Grandma, open up. I'm done with nature.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Max froze at the window. Sad eyes. One tiny shiver.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-5,9"
+     ],
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Oh, look at you! Hold still, darling. That's my new phone picture.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma snapped the photo, waved, and went back to her tea.",
+    "cam": "wide",
+    "do": [
+     [
+      "grandma",
+      "exit"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ],
+    "text": "CLICK!",
+    "hold": 1.0,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "max",
+    "say": "She waved. Dog, she waved at my suffering.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Forget the door. Let's make snow angels! Lie down and flap!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog made a perfect angel. Max lay down and refused to flap.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "This is a snow cat who has given up. It's art.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "That's not an angel. That's a puddle with ears.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:2,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New idea. If the door won't open, go under it.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "to:0,9"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "A tunnel. Straight under the snow, into the kitchen. Ten minutes, tops.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max dug for ten whole minutes, popped up, and looked around.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:1.5,9"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Kitchen? Hello? Why is the kitchen so... outside?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "You dug in a circle, Max. You're right next to me.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And Dog's happy tail was wagging snow straight into Max's face.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Psst! Max! I'm inside! I can open the cat door for you!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:-3,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Mouse! My hero! Quick, before Grandma sees!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mouse pushed. Max pushed. The cat door had frozen solid.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:-3.5,7.5"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ],
+    "text": "FROZEN SHUT",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "mouse",
+    "say": "It's ice, Max. Your little door is a little ice window now.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Then pass me something warm. A sock. A thought. Anything.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No cats allowed? Then I'll go in as a snowman.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog rolled Max in snow until only his ears stuck out.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:-1,8"
+     ],
+     [
+      "dog",
+      "spin"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Perfect. You look exactly like a snowman. A short, angry one.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Bird flew in with a carrot for the nose.",
+    "cam": "prop:carrot",
+    "do": [
+     [
+      "carrot",
+      "show"
+     ],
+     [
+      "carrot",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Bird, don't put that carrot on my... okay. It's on my face.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Oh, a snowman by my door! Who made you, little fellow?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Me. I mean, the snow did. I'm very cold. Let me in.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Snowmen melt inside, silly. Stay right here and look lovely.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma patted the snowman twice and went back in.",
+    "cam": "wide",
+    "do": [
+     [
+      "grandma",
+      "exit"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "She patted you like a garden ornament. I'll remember this forever.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max shook off the snow. Then Dog dragged over a blue sled.",
+    "cam": "prop:sled",
+    "do": [
+     [
+      "sled",
+      "show"
+     ],
+     [
+      "sled",
+      "to:dog"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Last thing, I promise. One sled ride. Then you can sulk.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fine. One ride. Then I'm writing to Grandma's manager.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max sat on the sled. Dog gave it one push.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "sled",
+      "to:3,9"
+     ],
+     [
+      "max",
+      "to:3,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Down the hill he flew. Fast. Very fast.",
+    "cam": "wide",
+    "do": [
+     [
+      "sled",
+      "to:6,11"
+     ],
+     [
+      "max",
+      "to:6,11"
+     ],
+     [
+      "max",
+      "spin"
+     ]
+    ],
+    "text": "WHEEEEE!",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "max",
+    "say": "Again! Again! Dog, pull me back up! Again!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max, you hated the snow ten minutes ago.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That was the old Max. The new Max is a snow cat.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "He took off the coat! He's swinging it over his head!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "bounce"
+     ],
+     [
+      "coat",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then the door opened. Grandma held two mugs of hot cocoa.",
+    "cam": "prop:cocoa",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-3,8"
+     ],
+     [
+      "cocoa",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Time's up, my darlings! One hour! Come in and warm up!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "What? No! Five more minutes! Ten more! I only just started!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Then I'll bring cocoa out here. Fresh air is good for me.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-1,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma stepped into the snow. Behind her, the door swung shut.",
+    "cam": "wide",
+    "do": [
+     [
+      "grandma",
+      "eyes_big"
+     ]
+    ],
+    "text": "CLICK.",
+    "hold": 1.0,
+    "sfx": "alarm"
+   },
+   {
+    "who": "grandma",
+    "say": "Oh. Oh dear. Max, sweetie, is the cat door still frozen?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Solid ice, Grandma. I checked. Personally. For forty minutes.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Don't worry, I'm still inside! I'll open the big door!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "It's a very big door. I'm a very small mouse.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "An hour? Outside? In this cold?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fresh air is good for you, Grandma.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Grandma sat down on the sled.",
+    "cam": "prop:sled",
+    "do": [
+     [
+      "grandma",
+      "to:3,9"
+     ],
+     [
+      "sled",
+      "to:3,9"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Push me, Dog! I haven't done this since I was nine!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma flew down the hill with two cocoas. Not one drop spilled.",
+    "cam": "wide",
+    "do": [
+     [
+      "grandma",
+      "to:6,11"
+     ],
+     [
+      "sled",
+      "to:6,11"
+     ],
+     [
+      "grandma",
+      "spin"
+     ]
+    ],
+    "text": "GRANDMA WINS",
+    "hold": 1.2,
+    "sfx": "alarm"
+   },
+   {
+    "who": "max",
+    "say": "Grandma! Is it my turn yet? You've had nine turns!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Not yet, sweetie. One more hour. Fresh air is good for me.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "First the boots. Now Grandma won't come inside. It's how it starts.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Grandma Said 'Go Play in the Snow.' Max Said No 🥶",
+  "description": "\"I can see my own breath. It's leaving me.\" 🐱\nOne hour outside in boots, a tunnel that goes in a circle, a snowman disguise and a frozen cat door... then one sled ride changes everything. Nobody expected Grandma to be the real winner.\nWho in your house refuses to go outside in winter? 👇\n#MaxTheCuriousCat #FunnyCat #CatAndDog",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "snow day",
+   "funny animals",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "winter",
+   "sledding",
+   "funny pets",
+   "cat in boots"
+  ],
+  "thumb_text": "5 MORE MINUTES!",
+  "thumb_beat": 49,
+  "localizations": {
+   "es": {
+    "title": "La abuela dijo 'Ve a jugar en la nieve'. Max dijo no 🥶",
+    "description": "\"Veo mi propio aliento. Se está yendo.\" 🐱\nUna hora afuera con botas, un túnel que da la vuelta, un disfraz de muñeco de nieve y una gatera congelada... y luego un viaje en trineo lo cambia todo. Nadie esperaba que la abuela fuera la verdadera ganadora.\n¿Quién en tu casa se niega a salir en invierno? 👇\n#MaxTheCuriousCat #GatoGracioso #GatoYPerro"
+   },
+   "pt": {
+    "title": "A avó disse 'Vá brincar na neve'. Max disse não 🥶",
+    "description": "\"Consigo ver minha respiração. Ela está indo embora.\" 🐱\nUma hora lá fora de botas, um túnel que dá a volta, um disfarce de boneco de neve e uma portinha congelada... e então um passeio de trenó muda tudo. Ninguém esperava que a avó fosse a grande vencedora.\nQuem na sua casa se recusa a sair no inverno? 👇\n#MaxTheCuriousCat #GatoEngraçado #GatoECachorro"
+   },
+   "ar": {
+    "title": "قالت الجدة: 'اذهب والعب في الثلج'. ماكس قال لا 🥶",
+    "description": "\"أرى أنفاسي. إنها تهرب مني.\" 🐱\nساعة كاملة في الخارج بالجزمة، ونفق يدور في دائرة، وتنكّر في رجل ثلج، وباب قطط متجمد... ثم رحلة واحدة على الزلاجة تغيّر كل شيء. لم يتوقع أحد أن تكون الجدة هي الفائزة الحقيقية.\nمن في بيتك يرفض الخروج في الشتاء؟ 👇\n#MaxTheCuriousCat #قطط_مضحكة #قط_وكلب"
+   },
+   "fr": {
+    "title": "Mamie a dit « Va jouer dans la neige ». Max a dit non 🥶",
+    "description": "« Je vois mon souffle. Il s'en va. » 🐱\nUne heure dehors en bottes, un tunnel qui tourne en rond, un déguisement de bonhomme de neige et une chatière gelée... puis une seule descente en luge change tout. Personne ne s'attendait à ce que Mamie soit la vraie gagnante.\nQui chez vous refuse de sortir en hiver ? 👇\n#MaxTheCuriousCat #ChatDrôle #ChatEtChien"
+   },
+   "ja": {
+    "title": "おばあちゃん「雪で遊んできなさい」マックス「いやだ」🥶",
+    "description": "「自分の息が見える…逃げていく…」🐱\nブーツで外に1時間、ぐるっと回るだけのトンネル、雪だるま変装、凍ったキャットドア…そしてソリに一回乗ったらすべてが変わった。本当の勝者がおばあちゃんだなんて誰も思わなかった。\nあなたの家で冬に外へ出たがらないのは誰？👇\n#MaxTheCuriousCat #おもしろ猫 #猫と犬"
+   },
+   "ko": {
+    "title": "할머니: '눈밭에서 놀다 와.' 맥스: '싫어요' 🥶",
+    "description": "\"내 입김이 보여. 나를 떠나고 있어.\" 🐱\n부츠 신고 밖에서 한 시간, 빙빙 도는 터널, 눈사람 변장, 꽁꽁 언 고양이 문... 그리고 썰매 한 번이 모든 걸 바꿨다. 진짜 승자가 할머니일 줄은 아무도 몰랐다.\n집에서 겨울에 밖에 안 나가려는 사람은 누구인가요? 👇\n#MaxTheCuriousCat #웃긴고양이 #고양이와강아지"
+   },
+   "de": {
+    "title": "Oma sagte: 'Geh im Schnee spielen.' Max sagte Nein 🥶",
+    "description": "„Ich sehe meinen Atem. Er haut ab.“ 🐱\nEine Stunde draußen in Stiefeln, ein Tunnel im Kreis, eine Schneemann-Verkleidung und eine zugefrorene Katzenklappe... dann ändert eine Schlittenfahrt alles. Niemand hätte gedacht, dass Oma die wahre Gewinnerin ist.\nWer bei euch weigert sich, im Winter rauszugehen? 👇\n#MaxTheCuriousCat #LustigeKatze #KatzeUndHund"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 13,
+   "dur": 15,
+   "top": "LIE DOWN AND FLAP!",
+   "title": "Dog Made a Snow Angel. Max Made… This 💀 #shorts",
+   "description": "A puddle with ears. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "funny dog",
+    "snow day"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Dog hizo un ángel de nieve. Max hizo… esto 💀 #shorts",
+     "description": "Un charco con orejas. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Dog fez um anjo de neve. Max fez… isso 💀 #shorts",
+     "description": "Uma poça com orelhas. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "الكلب صنع ملاك ثلج. وماكس صنع… هذا 💀 #shorts",
+     "description": "بركة ماء لها أذنان. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Dog a fait un ange de neige. Max a fait… ça 💀 #shorts",
+     "description": "Une flaque avec des oreilles. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "犬はスノーエンジェル。マックスは…これ 💀 #shorts",
+     "description": "耳のついた水たまり。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "강아지는 스노우 엔젤, 맥스는… 이거 💀 #shorts",
+     "description": "귀 달린 웅덩이. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Dog machte einen Schneeengel. Max machte… das 💀 #shorts",
+     "description": "Eine Pfütze mit Ohren. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 30,
+   "dur": 20,
+   "top": "IS THAT A SNOWMAN?",
+   "title": "Grandma Thinks the Cat Is a Snowman ☃️ #shorts",
+   "description": "He just wanted to come inside. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "snowman",
+    "winter"
+   ],
+   "localizations": {
+    "es": {
+     "title": "La abuela cree que el gato es un muñeco de nieve ☃️ #shorts",
+     "description": "Solo quería entrar. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "A avó acha que o gato é um boneco de neve ☃️ #shorts",
+     "description": "Ele só queria entrar. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "الجدة تظن أن القط رجل ثلج ☃️ #shorts",
+     "description": "كان يريد الدخول فقط. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Mamie croit que le chat est un bonhomme de neige ☃️ #shorts",
+     "description": "Il voulait juste rentrer. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "おばあちゃん、猫を雪だるまだと思ってる ☃️ #shorts",
+     "description": "ただ家に入りたかっただけ。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "할머니는 고양이를 눈사람인 줄 알아요 ☃️ #shorts",
+     "description": "그냥 집에 들어가고 싶었을 뿐. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Oma hält die Katze für einen Schneemann ☃️ #shorts",
+     "description": "Er wollte doch nur rein. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
