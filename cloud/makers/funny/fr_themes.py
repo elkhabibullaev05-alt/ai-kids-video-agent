@@ -269,6 +269,20 @@ PHYSICS_THEMES = [
     ("Sandboarding Fails", "sandboarding fail funny", ["sandboard", "sand"]),
     ("Playground Slide Fails", "playground slide fail funny", ["slide"]),
     ("Bottle Flip Fails", "bottle flip fail", ["bottle flip", "flip"]),
+    # 2026-12-12 18:30 watchdog: still "themes with <5 CC clips 4" at 17:30 UTC (Catapult/Seesaw dry, 0 Shorts).
+    # Another batch of dynamic, physics-explainable themes Funny Rank does not use.
+    ("Snowmobile Fails", "snowmobile crash fail funny", ["snowmobile", "skidoo"]),
+    ("Inflatable Fails", "inflatable obstacle course fail", ["inflatable", "bounce"]),
+    ("Sumo Suit Fails", "sumo suit wrestling fail funny", ["sumo"]),
+    ("Hay Bale Fails", "hay bale fail funny", ["hay", "bale"]),
+    ("Car Wash Fails", "car wash fail funny", ["car wash"]),
+    ("Garage Door Fails", "garage door fail funny", ["garage"]),
+    ("Belly Flop Fails", "belly flop pool fail", ["belly flop", "bellyflop"]),
+    ("Mechanical Bull Fails", "mechanical bull ride fail", ["mechanical bull", "bull"]),
+    ("Zorb Ball Fails", "zorb ball rolling fail", ["zorb", "hamster ball"]),
+    ("Rodeo Fails", "rodeo bull riding fall", ["rodeo"]),
+    ("Tractor Stuck Fails", "tractor stuck mud fail", ["tractor"]),
+    ("Snow Tubing Crash Fails", "snow tubing crash funny", ["snow tubing"]),
 ]
 if os.environ.get("FR_THEMES") == "physics":
     THEMES = PHYSICS_THEMES
