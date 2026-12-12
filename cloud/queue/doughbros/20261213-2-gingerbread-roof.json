@@ -1,0 +1,968 @@
+{
+ "id": "20261213-2-gingerbread-roof",
+ "plot": "The day after the blackout the roof of Mia's gingerbread house for the 4 p.m. contest keeps falling off; Lolly is sure someone is wrecking it and drives away 'hot' Crispy, but the roof slides again with him gone and Zeek finds the real cause — the window-seat heater roaring since the power came back — so Lolly apologises, all five pull the house on its tea towel to the cold end of the table, the icing sets, and Mia presses sugar-coated Pim onto the roof as a jelly bean and takes the house to school.",
+ "script": {
+  "title": "Who Keeps Wrecking the Gingerbread House?",
+  "set": {
+   "place": "table",
+   "time": "day"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "house",
+    "type": "box",
+    "color": [
+     0.62,
+     0.36,
+     0.16
+    ],
+    "on": null,
+    "at": [
+     0,
+     14,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.3
+   },
+   {
+    "id": "roof",
+    "type": "box",
+    "color": [
+     0.5,
+     0.28,
+     0.1
+    ],
+    "on": null,
+    "at": [
+     0,
+     14,
+     1.4
+    ],
+    "visible": true,
+    "scale": 0.9
+   }
+  ],
+  "beats": [
+   {
+    "who": "lolly",
+    "say": "The roof fell off again! Who keeps wrecking Mia's gingerbread house?",
+    "cam": "two:lolly,bup",
+    "do": [
+     [
+      "lolly",
+      "to:1,11"
+     ],
+     [
+      "bup",
+      "to:-3,11"
+     ],
+     [
+      "roof",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Third time today. And the contest is at four o'clock.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-1,10"
+     ]
+    ]
+   },
+   {
+    "text": "ROOF DOWN. AGAIN.",
+    "cam": "prop:house",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "house",
+      "shake"
+     ],
+     [
+      "zeek",
+      "to:4,11"
+     ],
+     [
+      "pim",
+      "to:-5,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "wide",
+    "do": [
+     [
+      "crispy",
+      "to:7,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Saturday noon, the day after the blackout. The heater hasn't stopped roaring.",
+    "cam": "overhead",
+    "do": [
+     [
+      "all",
+      "look:house"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mia glued the roof back on and went to piano, almost crying.",
+    "cam": "prop:roof",
+    "do": [
+     [
+      "roof",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Her last words: 'If it falls again, I'm bringing nothing.'",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "That house is a cookie. I am a cookie. This is personal.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Interesting. Your icing is dripping faster than usual, Lolly.",
+    "cam": "two:zeek,lolly",
+    "do": [
+     [
+      "zeek",
+      "to:2,11"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Of course it's dripping! I'm sweating! I'm furious!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "It's so warm in here. Like inside a toaster. Nice, though.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Focus. Somebody is doing this. And I'm going to find out.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:0,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly walks slowly around the table, looking at every bro.",
+    "cam": "wide",
+    "do": [
+     [
+      "lolly",
+      "to:5,10"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Bup. You licked a candy cane yesterday. I saw you.",
+    "cam": "two:lolly,bup",
+    "do": [
+     [
+      "lolly",
+      "turn:bup"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "One lick! A tiny lick! I don't eat houses!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Crispy. Who's the hottest thing in this whole house?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:6,10"
+     ]
+    ]
+   },
+   {
+    "text": "WAS IT CRISPY?",
+    "cam": "prop:house",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "all",
+      "look:crispy"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "I was by the back door all night. Ask Pim.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "turn:lolly"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "You glow. You're warm. Icing melts. That's three facts.",
+    "cam": "two:lolly,crispy",
+    "do": [
+     [
+      "lolly",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Fine. Then I'll go be warm somewhere else.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Crispy rolls away, into the cold pantry, without a word.",
+    "cam": "wide",
+    "do": [
+     [
+      "crispy",
+      "to:9,6"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Th-that was mean, Lolly. He was sad. His eyes went dim.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:2,10"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Okay team, here's the plan. More icing. Lots of icing.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-2,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup and Zeek drag the icing bowl. They glue the roof.",
+    "cam": "prop:roof",
+    "do": [
+     [
+      "roof",
+      "bounce"
+     ],
+     [
+      "zeek",
+      "to:-1,12"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Thick icing. Both sides. That roof is going nowhere.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I'll help! I'll add sugar snow on top! Like a real house!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-4,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim climbs the sugar bowl. He leans over. He slips.",
+    "cam": "overhead",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Splash. Pim comes up covered in shiny green sugar.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Pim. You're not a bean any more. You're a jelly bean.",
+    "cam": "two:bup,pim",
+    "do": [
+     [
+      "bup",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I'm delicious. Oh no. I'm delicious!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "text": "PIM IS A JELLY BEAN!",
+    "cam": "close:pim",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "pim",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then, slowly, the roof begins to slide again.",
+    "cam": "prop:roof",
+    "do": [
+     [
+      "roof",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "No, no, no! Crispy isn't even here!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Mia's back in one hour. If it falls, she brings nothing!",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Crash. The roof is on the table. Again.",
+    "cam": "prop:house",
+    "do": [
+     [
+      "roof",
+      "bounce"
+     ],
+     [
+      "house",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Wait. Crispy is gone. And the icing is still runny.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "look:house"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Lolly is dripping. Pim says toaster. What's under this window?",
+    "cam": "two:zeek,lolly",
+    "do": [
+     [
+      "zeek",
+      "to:0,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Zeek looks down. Under the window seat, the old heater, roaring.",
+    "cam": "overhead",
+    "do": [
+     [
+      "house",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "The heater came back with the power. Full blast. All night.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Icing can't set when it's hot. It wasn't anybody. It was here.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "text": "IT WAS THE HEATER!",
+    "cam": "prop:house",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "look:zeek"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Mia put it in the window so the street could see it.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "And I blamed Crispy. Because he's warm. That's not a fact.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly walks into the cold pantry. Two little ember eyes, dim.",
+    "cam": "wide",
+    "do": [
+     [
+      "lolly",
+      "to:8,6"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "You're warm, Crispy. Not guilty. I'm sorry. We need you.",
+    "cam": "two:lolly,crispy",
+    "do": [
+     [
+      "crispy",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Say the hottest thing in the house again. Slowly.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The house sits on a tea towel. Five bros grab one corner.",
+    "cam": "wide",
+    "do": [
+     [
+      "bup",
+      "to:-1,12"
+     ],
+     [
+      "crispy",
+      "to:1,12"
+     ],
+     [
+      "lolly",
+      "to:2,12"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Pull to the cold end, by the back door. Three, two, one!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The house slides away from the heater. One inch. Then a foot.",
+    "cam": "prop:house",
+    "do": [
+     [
+      "house",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Cold air. Fresh icing. Now nobody touches it for one hour.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "One hour later, the icing is hard as stone. Roof on.",
+    "cam": "prop:roof",
+    "do": [
+     [
+      "roof",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The door opens. Mia. She stops. She sees her house standing.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:house"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "'It worked! And somebody added a jelly bean on top! Perfect!'",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Wait. Am I the jelly bean? I'm the jelly bean.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mia presses Pim into the icing on the roof. Hard as stone.",
+    "cam": "prop:roof",
+    "do": [
+     [
+      "pim",
+      "to:0,13"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Pim is glued to a contest house. And it's going to school.",
+    "cam": "two:lolly,bup",
+    "do": [
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "PIM IS GOING TO SCHOOL?!",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "Who Keeps Wrecking the Gingerbread House? 🏠",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"You're warm, Crispy. Not guilty. I'm sorry.\" — Lolly\nThe roof of Mia's gingerbread house keeps falling off hours before the contest, and Lolly is sure somebody is doing it on purpose.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "gingerbread house",
+   "christmas",
+   "winter",
+   "lolly",
+   "crispy",
+   "pim",
+   "zeek",
+   "bup",
+   "cartoon series"
+  ],
+  "thumb_text": "IT FELL AGAIN!",
+  "thumb_beat": 7,
+  "localizations": {
+   "es": {
+    "title": "¿Quién destroza la casita de jengibre? 🏠",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Eres cálido, Crispy. No culpable. Lo siento.\" — Lolly\nEl tejado de la casita de jengibre de Mia se cae una y otra vez antes del concurso, y Lolly está segura de que alguien lo hace a propósito.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "Quem está destruindo a casinha de gengibre? 🏠",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Você é quentinho, Crispy. Não culpado. Desculpa.\" — Lolly\nO telhado da casinha de gengibre da Mia cai de novo e de novo antes do concurso, e a Lolly tem certeza de que alguém está fazendo isso.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "من يخرّب بيت الزنجبيل؟ 🏠",
+    "description": "ماذا تتوقع أن يحدث في الجزء القادم؟ أخبرني في التعليقات.\n\"أنت دافئ يا كريسبي. لست مذنبًا. أنا آسفة.\" — لولي\nسقف بيت الزنجبيل الخاص بميا يسقط مرة بعد مرة قبل المسابقة، ولولي متأكدة أن أحدًا يفعل ذلك عمدًا.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Qui abîme la maison en pain d'épices ? 🏠",
+    "description": "À ton avis, que se passe-t-il dans la prochaine partie ? Dis-le-moi en commentaire.\n« Tu es chaud, Crispy. Pas coupable. Pardon. » — Lolly\nLe toit de la maison en pain d'épices de Mia tombe encore et encore avant le concours, et Lolly est sûre que quelqu'un le fait exprès.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "お菓子の家をこわすのは誰？🏠",
+    "description": "次のパートで何が起こると思う？コメントで教えてね。\n「あなたはあったかいだけ。犯人じゃない。ごめんね。」— ロリー\nコンテスト前なのに、ミアのジンジャーブレッドハウスの屋根が何度も落ちる。ロリーは誰かのしわざだと確信している。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "누가 진저브레드 하우스를 망가뜨릴까? 🏠",
+    "description": "다음 편에서 무슨 일이 일어날 것 같나요? 댓글로 알려주세요.\n\"넌 따뜻할 뿐이야, 크리스피. 범인이 아니야. 미안해.\" — 롤리\n대회 전에 미아의 진저브레드 하우스 지붕이 자꾸만 떨어진다. 롤리는 누군가 일부러 그런다고 확신한다.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Wer macht das Lebkuchenhaus kaputt? 🏠",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es in die Kommentare.\n„Du bist warm, Crispy. Nicht schuldig. Es tut mir leid.\" — Lolly\nVor dem Wettbewerb fällt das Dach von Mias Lebkuchenhaus immer wieder herunter – und Lolly ist sicher, dass jemand das mit Absicht macht.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 22,
+   "top": "IT FELL AGAIN!",
+   "title": "Somebody Keeps Wrecking This Roof 🏠 #shorts",
+   "description": "Third time today, four hours to the contest. Who is doing it? Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "gingerbread house",
+    "mystery",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Alguien sigue rompiendo este tejado 🏠 #shorts",
+     "description": "Tercera vez hoy y el concurso es en cuatro horas. ¿Quién es? Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Alguém vive estragando esse telhado 🏠 #shorts",
+     "description": "Terceira vez hoje, e o concurso é em quatro horas. Quem é? Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "أحدهم يخرّب هذا السقف كل مرة 🏠 #shorts",
+     "description": "المرة الثالثة اليوم، والمسابقة بعد أربع ساعات. من يفعلها؟ الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Quelqu'un n'arrête pas de casser ce toit 🏠 #shorts",
+     "description": "Troisième fois aujourd'hui, concours dans quatre heures. Qui fait ça ? Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "誰かがこの屋根をこわし続けてる🏠 #shorts",
+     "description": "今日3回目、コンテストまであと4時間。犯人は誰？本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "누군가 이 지붕을 계속 망가뜨린다 🏠 #shorts",
+     "description": "오늘만 세 번째, 대회까지 네 시간. 범인은 누구? 본편: {LONG_URL}"
+    },
+    "de": {
+     "title": "Jemand macht dieses Dach ständig kaputt 🏠 #shorts",
+     "description": "Schon das dritte Mal heute, in vier Stunden ist der Wettbewerb. Wer war's? Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 25,
+   "dur": 24,
+   "top": "BEAN → JELLY BEAN",
+   "title": "Pim Fell in the Sugar… Now He's a Jelly Bean 😂 #shorts",
+   "description": "One slip into the sugar bowl and Pim is suddenly delicious. Full episode on the channel: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "3d animation",
+    "jelly bean"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Pim cayó en el azúcar… y ahora es una gominola 😂 #shorts",
+     "description": "Un resbalón en el azucarero y Pim de repente está delicioso. Episodio completo en el canal: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Pim caiu no açúcar… agora é uma jujuba 😂 #shorts",
+     "description": "Um escorregão no açucareiro e o Pim ficou delicioso. Episódio completo no canal: {LONG_URL}"
+    },
+    "ar": {
+     "title": "بيم وقع في السكر… والآن صار حلوى جيلي 😂 #shorts",
+     "description": "انزلاقة واحدة في وعاء السكر وصار بيم لذيذًا فجأة. الحلقة كاملة على القناة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Pim est tombé dans le sucre… le voilà bonbon 😂 #shorts",
+     "description": "Une glissade dans le sucrier et Pim devient soudain délicieux. Épisode complet sur la chaîne : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ピム、砂糖に落ちてジェリービーンズになる😂 #shorts",
+     "description": "砂糖つぼにツルッ。ピムが急においしそうに。本編はチャンネルで：{LONG_URL}"
+    },
+    "ko": {
+     "title": "설탕에 빠진 핌… 젤리빈이 됐다 😂 #shorts",
+     "description": "설탕 그릇에 한 번 미끄러지자 핌이 갑자기 맛있어졌다. 본편은 채널에서: {LONG_URL}"
+    },
+    "de": {
+     "title": "Pim fiel in den Zucker… jetzt ist er ein Jelly Bean 😂 #shorts",
+     "description": "Ein Ausrutscher in die Zuckerdose, und Pim ist plötzlich lecker. Ganze Folge auf dem Kanal: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
