@@ -120,7 +120,9 @@ def fmt_climber(games, titles, rng, back):
     if not back:
         return None
     pool = [g for g in games[:40] if g.get("d_play_pct") is not None and (g.get("playing") or 0) > 4000
-            and g["d_play_pct"] >= 8 and titles.recent_mentions(g["clean"]) < 3]
+            and g["d_play_pct"] >= 8 and titles.recent_mentions(g["clean"]) < 3
+            # 2026-12-13 review: Roburbia climber 12-13 + 12-14 (27 h) — a game in the last 12 titles (~48 h) is skipped
+            and not titles.recently(g["clean"], n=12)]
     if not pool:
         return None
     g = max(pool, key=lambda g: g["d_play_pct"])
@@ -167,6 +169,9 @@ def fmt_losers(games, titles, rng, back):
     # 2026-11-21 review: 'Is Steal An Egg Dying?' 11-20 + 11-22 and 'Steal An Egg Lost 429K Players?!' 11-20 — the same
     # game's 'Lost N Players' title also counts, and both name-based titles are skipped while it was used recently.
     same = titles.recently(lo[0]['clean'] + " dying", n=30) or titles.recently(lo[0]['clean'] + " lost", n=30)
+    # 2026-12-13 review: 'Is Anime Pixel Legends Dying?' 12-14 came 36 h after 'Why Are 1.5M People Playing Anime Pixel
+    # Legends?' — any title naming the game in the last 12 (~48 h) also forces the no-name templates.
+    same = same or titles.recently(lo[0]['clean'], n=12)
     if not same and titles.ok(dying):
         title = titles.take(dying)
     else:
