@@ -1,4 +1,4 @@
-=== kanal holati 2026-12-12 19:09 UTC, host KOMPUTER ===
+=== kanal holati 2026-12-13 17:29 UTC, host KOMPUTER ===
 warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 branch: ## main...origin/main
 local commits not on GitHub: 0
@@ -32,11 +32,11 @@ disk free: 846G
     12-12 18:50:21 $ git diff --cached --quiet
     12-12 18:50:21 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [roblox] idle
     12-12 18:50:21 $ git push -q origin HEAD:main
---- funny: 2026-12-12T18:50:05+00:00 idle 
-    12-12 18:50:05 $ git add -A -- /opt/kanal/repo/cloud/results/funny
+--- funny: 2026-12-12T19:12:03+00:00 sync 
     12-12 18:50:05 $ git diff --cached --quiet
     12-12 18:50:05 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [funny] idle
     12-12 18:50:05 $ git push -q origin HEAD:main
+    12-12 19:11:46 $ git pull -q --rebase --autostash
     maker: 12-12 15:58:05 12 CC BY candidates (searches so far 3)
     maker: 12-12 16:02:31 timeline 19.5s in 7 shots, voice am_puck
     maker: 12-12 16:08:44 rendered /root/kanal/funny/made/funny-20261212-bowling-fails-538.mp4 in 378s
@@ -76,23 +76,4 @@ disk free: 846G
     12-12 18:30:23 $ git push -q origin HEAD:main
 --- stale locks (run_all.sh unstick_locks):
 --- running workers (pid, seconds, cmd):
-        969    3298 flock -n /tmp/kanal-maxcat.lock timeout -k 60 5h python3 cloud/worker.py maxcat
-        971    3298 timeout -k 60 5h python3 cloud/worker.py maxcat
-        972    3298 python3 cloud/worker.py maxcat
 --- held channel locks:
-    /tmp/kanal-auto.lock free
-    /tmp/kanal-bolt.lock free
-    /tmp/kanal-codup.lock free
-    /tmp/kanal-codup2.lock free
-    /tmp/kanal-doodle.lock free
-    /tmp/kanal-doughbros.lock free
-    /tmp/kanal-funny.lock free
-    /tmp/kanal-git.lock free
-    /tmp/kanal-hollow.lock free
-    /tmp/kanal-maxcat.lock HELD
-    /tmp/kanal-milo.lock free
-    /tmp/kanal-money.lock free
-    /tmp/kanal-roblox.lock free
-    /tmp/kanal-sleep.lock free
-    /tmp/kanal-ufc.lock free
-    /tmp/kanal-yt.lock free
