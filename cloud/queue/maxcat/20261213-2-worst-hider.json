@@ -1,0 +1,1211 @@
+{
+ "id": "20261213-2-worst-hider",
+ "plot": "In a midday garden game of hide and seek for the last lunch sausage, Dog is the worst hider ever (behind one thin flower, his tail wags at 'good boy'), Mouse fools Bird by sitting still on a grey rock, Dog seeks by smell and then crashes into a tree without it, and Max hides so well in the leaf pile that everyone forgets him and goes in for Grandma's noon lunch; when Max comes out on his own he loses by his own rule (planted at the start), and the winner is Dog, who never left his flower and was walked past five times.",
+ "script": {
+  "title": "The Worst Hider",
+  "set": {
+   "place": "garden",
+   "time": "day"
+  },
+  "chars": {
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "flower",
+    "type": "cone",
+    "color": [
+     0.95,
+     0.45,
+     0.7
+    ],
+    "at": [
+     3.0,
+     8.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.4
+   },
+   {
+    "id": "rock",
+    "type": "ball",
+    "color": [
+     0.62,
+     0.62,
+     0.66
+    ],
+    "at": [
+     -0.5,
+     6.5,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.45
+   },
+   {
+    "id": "leaves",
+    "type": "ball",
+    "color": [
+     0.85,
+     0.45,
+     0.12
+    ],
+    "at": [
+     -4.0,
+     9.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.8
+   },
+   {
+    "id": "sausage",
+    "type": "banana",
+    "color": [
+     0.7,
+     0.33,
+     0.18
+    ],
+    "at": [
+     -5.5,
+     8.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.35
+   }
+  ],
+  "beats": [
+   {
+    "who": "dog",
+    "say": "Ready or not, here I... wait. Am I hiding or seeking?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2,8"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "You're hiding, Dog! I'm counting! Go, go, go!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:left"
+     ],
+     [
+      "bird",
+      "to:0,10"
+     ],
+     [
+      "dog",
+      "to:3.2,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It was the big garden game of hide and seek.",
+    "cam": "prop:flower",
+    "do": [
+     [
+      "flower",
+      "bounce"
+     ]
+    ],
+    "text": "HIDE AND SEEK: ROUND 1",
+    "hold": 1.0,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "bird",
+    "say": "Rules! Last one found wins the last sausage from lunch.",
+    "cam": "two:bird,max",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:-1,8"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "And if you come out on your own, you lose. Forever.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Lunch is at noon, my darlings. Don't hide too long.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-6,9"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "One. Two. Three. No peeking, Mouse. I see you peeking.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog hid behind a flower. One thin pink flower.",
+    "cam": "prop:flower",
+    "do": [
+     [
+      "dog",
+      "to:3,8.4"
+     ],
+     [
+      "flower",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Perfect. Totally invisible. Not even my nose shows.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog, the flower is the size of a pencil. You're a dog.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:1,8"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Shh! You'll ruin my spot. Go find your own flower.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Nine. Ten. Ready or not, here I come!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:2,9"
+     ],
+     [
+      "bird",
+      "bounce"
+     ]
+    ],
+    "text": "READY OR NOT",
+    "hold": 0.8,
+    "sfx": "alarm"
+   },
+   {
+    "who": "narr",
+    "say": "Bird looked left. Bird looked right. Dog's tail wagged.",
+    "cam": "wide",
+    "do": [
+     [
+      "bird",
+      "to:1,9.5"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Hmm. Where could Dog be? Such a good boy, Dog.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "turn:dog"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Good boy. The two magic words. The tail went wild.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "flower",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Not fair! You said good boy! My tail can't hear rules!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Found you, Dog. Found you in four seconds.",
+    "cam": "two:bird,dog",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Four is a lot for a dog. I'm proud of four.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Next time, think about your tail before you hide, okay?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I can't think about my tail. It's behind me.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Round two. Mouse had a plan. Mouse sat on the grey rock.",
+    "cam": "prop:rock",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:-0.5,6.7"
+     ],
+     [
+      "rock",
+      "bounce"
+     ]
+    ],
+    "text": "ROUND 2",
+    "hold": 0.8
+   },
+   {
+    "who": "mouse",
+    "say": "Grey mouse. Grey rock. Science.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Hello, rock. Have you seen a little grey mouse?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:0,7.5"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "No. I'm a rock. Rocks don't talk. Goodbye.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Okay. Thank you, rock. Very polite rock.",
+    "cam": "two:bird,mouse",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bird flew away. The rock did a tiny happy dance.",
+    "cam": "prop:rock",
+    "do": [
+     [
+      "bird",
+      "to:3,10"
+     ],
+     [
+      "rock",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Wait. Bird is flying. That's cheating. That's a drone.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I'm a bird, Max. Flying is my walking.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Then walk. With your feet. Like a normal bird.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bird walked. Very slowly. Very angrily.",
+    "cam": "wide",
+    "do": [
+     [
+      "bird",
+      "to:1,9"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Fine. But if I step in mud, I'm blaming the cat.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Round three. Dog was the seeker now.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:0,8"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ],
+    "text": "ROUND 3: DOG SEEKS",
+    "hold": 0.8,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "dog",
+    "say": "One. Two. Many. Done! Found everybody!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "That's not how counting works. Or finding.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I smelled you all. Mouse, rock. Bird, bush. Max, cheese.",
+    "cam": "two:dog,mouse",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I had one cheese. It was a snack. That's private.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "New rule. No nose. Dog seeks with his eyes only.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:1,9.5"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Without his nose, Dog found nobody. He found one tree.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:-3,9"
+     ],
+     [
+      "dog",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Hello, Max! Oh. It's a tree. Sorry, tree.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "That's the third tree you said sorry to, Dog.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Round four. Max wanted to win. Max wanted that sausage.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-4,9"
+     ]
+    ],
+    "text": "ROUND 4",
+    "hold": 0.8
+   },
+   {
+    "who": "max",
+    "say": "The leaf pile. Nobody looks in the leaf pile.",
+    "cam": "prop:leaves",
+    "do": [
+     [
+      "max",
+      "to:-4,9"
+     ],
+     [
+      "leaves",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max dove in. Only one whisker stuck out.",
+    "cam": "prop:leaves",
+    "do": [
+     [
+      "leaves",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I am the leaf. I am the pile. I am the winner.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And Dog? Dog hid behind the same pink flower. Again.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:3,8.4"
+     ],
+     [
+      "flower",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Dog, that spot failed. Try a new spot.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:2,7.5"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "No. This flower believes in me.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Dog, a flower can't believe in anything. It's a flower.",
+    "cam": "two:mouse,dog",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Ten minutes passed. Max did not move.",
+    "cam": "prop:leaves",
+    "do": [
+     [
+      "leaves",
+      "bounce"
+     ]
+    ],
+    "text": "10 MINUTES LATER",
+    "hold": 1.0
+   },
+   {
+    "who": "narr",
+    "say": "Twenty minutes. A ladybug moved into his ear.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ],
+    "text": "20 MINUTES",
+    "hold": 0.8
+   },
+   {
+    "who": "max",
+    "say": "Still not found. I'm too good. I'm a legend.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "They'll write songs about this leaf pile. Big, sad songs.",
+    "cam": "prop:leaves",
+    "do": [
+     [
+      "leaves",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Meanwhile, Bird and Mouse found a ball and forgot the game.",
+    "cam": "wide",
+    "do": [
+     [
+      "bird",
+      "to:0,9"
+     ],
+     [
+      "mouse",
+      "to:1,8"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Noon, everyone! Lunch is ready! Come inside!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "narr",
+    "say": "Everyone went inside. Everyone walked right past the flower.",
+    "cam": "two:bird,mouse",
+    "do": [
+     [
+      "bird",
+      "to:-6,9"
+     ],
+     [
+      "mouse",
+      "to:-5,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max waited. Forty minutes. The leaves got cold.",
+    "cam": "prop:leaves",
+    "do": [
+     [
+      "leaves",
+      "spin"
+     ]
+    ],
+    "text": "40 MINUTES",
+    "hold": 1.0
+   },
+   {
+    "who": "max",
+    "say": "Hello? Is anybody looking for me? Anyone? Nobody misses me?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max burst out of the leaves. Fine. He came out himself.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:-2,8"
+     ],
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "leaves",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'm here! Nobody found me! I win the sausage!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-5,8.5"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "You came out on your own, Max. Your rule. You lose.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "My rule? Who made such a terrible rule?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "You did. Right at the start. Forever, you said.",
+    "cam": "two:mouse,max",
+    "do": [
+     [
+      "mouse",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fine. Then who wins? Everybody was found!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Did anybody check on Dog? His plate is still full.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Not everybody. Behind one thin pink flower, a tail wagged.",
+    "cam": "prop:flower",
+    "do": [
+     [
+      "flower",
+      "bounce"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "dog",
+    "say": "Is it over? Did I win? Nobody found me all lunch!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "We walked past you five times. We thought you were a statue.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The worst hider in the garden won the last sausage.",
+    "cam": "prop:sausage",
+    "do": [
+     [
+      "sausage",
+      "show"
+     ],
+     [
+      "sausage",
+      "give:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I told you. This flower believes in me.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That flower is a pencil, and I want a rematch.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:2,8"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Okay. Same spot tomorrow. Me and my flower.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:3,8.4"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then the flower fell over. Dog did not notice.",
+    "cam": "prop:flower",
+    "do": [
+     [
+      "flower",
+      "spin"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Dog Is the WORST at Hide and Seek 😭",
+  "description": "\"This flower believes in me.\" 🐶\nThe last sausage goes to whoever is found last. Dog hides behind one thin flower, Mouse becomes a rock, Bird is banned from flying, and Max hides so well in the leaf pile that everyone forgets him. Guess who wins.\nWhat was your best hiding spot ever? 👇\n#MaxTheCuriousCat #FunnyDog #CatAndDog",
+  "tags": [
+   "funny dog",
+   "cat and dog",
+   "hide and seek",
+   "funny animals",
+   "cat comedy",
+   "dog comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "funny pets",
+   "backyard games",
+   "cat video"
+  ],
+  "thumb_text": "WHERE IS EVERYONE?",
+  "thumb_beat": 38,
+  "localizations": {
+   "es": {
+    "title": "Dog es el PEOR jugando a las escondidas 😭",
+    "description": "\"Esta flor cree en mí.\" 🐶\nLa última salchicha es para quien encuentren al final. Dog se esconde detrás de una flor muy delgada, Mouse se convierte en roca, a Bird le prohíben volar y Max se esconde tan bien en las hojas que todos se olvidan de él. Adivina quién gana.\n¿Cuál fue tu mejor escondite? 👇\n#MaxTheCuriousCat #PerroGracioso #GatoYPerro"
+   },
+   "pt": {
+    "title": "O Dog é o PIOR no esconde-esconde 😭",
+    "description": "\"Esta flor acredita em mim.\" 🐶\nA última salsicha fica com quem for achado por último. O Dog se esconde atrás de uma flor fininha, o Mouse vira pedra, o Bird é proibido de voar e o Max se esconde tão bem nas folhas que todo mundo esquece dele. Adivinha quem ganha.\nQual foi o seu melhor esconderijo? 👇\n#MaxTheCuriousCat #CachorroEngraçado #GatoECachorro"
+   },
+   "ar": {
+    "title": "الكلب هو الأسوأ في لعبة الغميضة 😭",
+    "description": "\"هذه الزهرة تؤمن بي.\" 🐶\nآخر نقانق للّاعب الذي يُعثر عليه أخيرًا. الكلب يختبئ خلف زهرة رفيعة، والفأر يصبح صخرة، والطائر ممنوع من الطيران، وماكس يختبئ جيدًا في كومة الأوراق حتى ينساه الجميع. خمّن من يفوز.\nما أفضل مكان اختبأت فيه؟ 👇\n#MaxTheCuriousCat #كلاب_مضحكة #قط_وكلب"
+   },
+   "fr": {
+    "title": "Dog est le PIRE à cache-cache 😭",
+    "description": "« Cette fleur croit en moi. » 🐶\nLa dernière saucisse revient au dernier trouvé. Dog se cache derrière une fleur toute fine, Mouse devient un caillou, Bird n'a plus le droit de voler et Max se cache si bien dans les feuilles que tout le monde l'oublie. Devinez qui gagne.\nQuelle était votre meilleure cachette ? 👇\n#MaxTheCuriousCat #ChienDrôle #ChatEtChien"
+   },
+   "ja": {
+    "title": "ドッグ、かくれんぼが下手すぎる 😭",
+    "description": "「この花はぼくを信じてる。」🐶\n最後のソーセージは最後に見つかった人のもの。ドッグは細い花1本の後ろに隠れ、マウスは岩になりきり、バードは飛ぶのを禁止され、マックスは落ち葉の山に完璧に隠れてみんなに忘れられる。勝つのは誰？\nあなたの最高の隠れ場所は？👇\n#MaxTheCuriousCat #おもしろ犬 #猫と犬"
+   },
+   "ko": {
+    "title": "숨바꼭질 세계 최악, 도그 😭",
+    "description": "\"이 꽃은 나를 믿어.\" 🐶\n마지막 소시지는 가장 늦게 찾은 사람 몫. 도그는 가느다란 꽃 한 송이 뒤에 숨고, 마우스는 바위가 되고, 버드는 날기 금지, 맥스는 낙엽 더미에 너무 잘 숨어서 모두가 잊어버린다. 누가 이길까?\n여러분의 최고 숨는 장소는? 👇\n#MaxTheCuriousCat #웃긴강아지 #고양이와강아지"
+   },
+   "de": {
+    "title": "Dog ist der SCHLECHTESTE beim Verstecken 😭",
+    "description": "„Diese Blume glaubt an mich.“ 🐶\nDie letzte Wurst bekommt, wer zuletzt gefunden wird. Dog versteckt sich hinter einer dünnen Blume, Mouse wird ein Stein, Bird darf nicht fliegen und Max versteckt sich so gut im Laubhaufen, dass ihn alle vergessen. Rate mal, wer gewinnt.\nWas war dein bestes Versteck? 👇\n#MaxTheCuriousCat #LustigerHund #KatzeUndHund"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 7,
+   "dur": 20,
+   "top": "TOTALLY INVISIBLE",
+   "title": "He Thinks One Flower Can Hide a Whole Dog 🌸 #shorts",
+   "description": "Not even his nose shows. Except all of him. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny dog",
+    "hide and seek",
+    "cat and dog"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Cree que una flor puede esconder a un perro entero 🌸 #shorts",
+     "description": "Ni su nariz se ve. Bueno, se ve todo él. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Ele acha que uma flor esconde um cachorro inteiro 🌸 #shorts",
+     "description": "Nem o focinho aparece. Só ele inteiro. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "يظن أن زهرة واحدة تخفي كلبًا كاملًا 🌸 #shorts",
+     "description": "حتى أنفه لا يظهر. فقط كل جسمه. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Il pense qu'une fleur peut cacher un chien entier 🌸 #shorts",
+     "description": "Même pas son nez ne dépasse. Juste tout le reste. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "花1本で犬が丸ごと隠れると思ってる 🌸 #shorts",
+     "description": "鼻すら見えない。体は全部見えてる。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "꽃 한 송이로 강아지가 다 숨을 줄 안다 🌸 #shorts",
+     "description": "코도 안 보인대. 몸은 다 보이는데. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Er glaubt, eine Blume versteckt einen ganzen Hund 🌸 #shorts",
+     "description": "Nicht mal die Nase schaut raus. Nur der ganze Rest. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 20,
+   "dur": 16,
+   "top": "THAT ROCK IS TALKING",
+   "title": "Bird Asked a Rock for Directions 🪨 #shorts",
+   "description": "Very polite rock. Suspiciously polite. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny mouse",
+    "hide and seek",
+    "funny animals"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Bird le pidió indicaciones a una roca 🪨 #shorts",
+     "description": "Una roca muy educada. Sospechosamente educada. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Bird pediu informação a uma pedra 🪨 #shorts",
+     "description": "Pedra muito educada. Educada demais. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "الطائر سأل صخرة عن الطريق 🪨 #shorts",
+     "description": "صخرة مهذبة جدًا. مهذبة بشكل مريب. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Bird a demandé son chemin à un caillou 🪨 #shorts",
+     "description": "Un caillou très poli. Bizarrement poli. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "バード、岩に道をたずねる 🪨 #shorts",
+     "description": "とても礼儀正しい岩。怪しいほどに。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "버드가 바위에게 길을 물었다 🪨 #shorts",
+     "description": "아주 예의 바른 바위. 수상할 만큼. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Bird fragte einen Stein nach dem Weg 🪨 #shorts",
+     "description": "Sehr höflicher Stein. Verdächtig höflich. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}

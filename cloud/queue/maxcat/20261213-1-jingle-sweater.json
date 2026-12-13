@@ -1,0 +1,1218 @@
+{
+ "id": "20261213-1-jingle-sweater",
+ "plot": "Grandma knits Christmas sweaters and Max's is huge with twelve bells, so every gag goes wrong (jingling ruins his sneak to the treat jar, a smiling reindeer on his belly, sleeves so long he loses his paws, getting stuck halfway out like a turtle, Bird returns it as a too-jingly tent), until the twist planted by Dog's 'mine is a bit tight' line: the tags show they swapped sweaters, Max's real one is a silent fish sweater he secretly loves, he finally sneaks the treats, and Dog in the twelve-bell sweater becomes the loud one who gets blamed.",
+ "script": {
+  "title": "The Jingle Sweater",
+  "set": {
+   "place": "house",
+   "time": "sunset"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "tree",
+    "type": "cone",
+    "color": [
+     0.1,
+     0.55,
+     0.25
+    ],
+    "at": [
+     4.0,
+     10.5,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.9
+   },
+   {
+    "id": "jar",
+    "type": "box",
+    "color": [
+     0.95,
+     0.75,
+     0.3
+    ],
+    "at": [
+     -4.5,
+     8.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.35
+   },
+   {
+    "id": "bell",
+    "type": "ball",
+    "color": "gold",
+    "at": [
+     -1.0,
+     7.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.15
+   },
+   {
+    "id": "fishsweater",
+    "type": "gift",
+    "color": [
+     0.2,
+     0.45,
+     0.95
+    ],
+    "at": [
+     1.0,
+     7.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.4
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Why do I jingle? Who sewed bells on a cat?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:-1,7"
+     ],
+     [
+      "bell",
+      "show"
+     ],
+     [
+      "bell",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma had knitted Christmas sweaters. Max's had twelve bells.",
+    "cam": "prop:bell",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2,8"
+     ],
+     [
+      "bell",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I love mine! It's a little tight. Maybe too many biscuits.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Mine is huge. My sleeves have their own zip code.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Wear them till dinner, darlings. Then we take one nice picture.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-6,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Till dinner. That's three hours of jingling. I'll be famous.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Step one. Max tried to sneak to the treat jar.",
+    "cam": "prop:jar",
+    "do": [
+     [
+      "max",
+      "to:-3,8"
+     ],
+     [
+      "jar",
+      "bounce"
+     ]
+    ],
+    "text": "SNEAK MODE: ON",
+    "hold": 1.0,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "Jingle. Jingle. Jingle. Every single step.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-4,8"
+     ],
+     [
+      "bell",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max? Are you sneaking? You sound like a sleigh.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:-2,8"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'm not sneaking. I'm walking loudly on purpose. Like a king.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog followed the jingle. Dog follows every jingle.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:-3.5,8.5"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Is it the treat jar? I love the treat jar!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "There goes my plan. Destroyed by my own outfit.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Step two. The mirror.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:0,7.5"
+     ],
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:2,10"
+     ]
+    ],
+    "text": "THE MIRROR",
+    "hold": 0.8
+   },
+   {
+    "who": "max",
+    "say": "Why is there a reindeer on my belly? Why is he smiling?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "That reindeer looks happier than you've ever looked, Max.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "He doesn't know he's on a cat. Nobody told him.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:bird"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I'll tell him. Hello, reindeer. You're on a grumpy cat.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:0.8,8.5"
+     ],
+     [
+      "bird",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Step three. The sleeves. They were three times too long.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "spin"
+     ]
+    ],
+    "text": "THE SLEEVES",
+    "hold": 0.8,
+    "sfx": "suspicious"
+   },
+   {
+    "who": "max",
+    "say": "I can't find my paws. I've lost my paws in December.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max tried to open the treat jar with sleeves.",
+    "cam": "prop:jar",
+    "do": [
+     [
+      "max",
+      "to:-4,8"
+     ],
+     [
+      "jar",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The jar did not open. Max fell over instead.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "My sleeves are short. Look, I can wave! Hi, Max!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:-3,8.5"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Please stop waving. You look like a cookie with arms.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I feel like a cookie. A tight, happy cookie.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Step four. Max decided to just take it off.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:-1,7.5"
+     ]
+    ],
+    "text": "OPERATION: ESCAPE",
+    "hold": 1.0,
+    "sfx": "alarm"
+   },
+   {
+    "who": "max",
+    "say": "Easy. Up and over. Cats are very flexible.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Halfway out, Max got stuck. Only his ears showed.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ],
+     [
+      "bell",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max? Why are you a turtle now?",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:0,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'm not a turtle. I'm a cat in a tunnel. Pull.",
+    "cam": "two:mouse,max",
+    "do": [
+     [
+      "mouse",
+      "to:-0.6,7.2"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mouse pulled. The sweater stayed. Max came out the bottom.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-1,8"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Free! I'm free! Wait. Why am I still wearing it?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "You went out the bottom and back in the top.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Step five. Max tried to give the sweater away.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:1,9"
+     ]
+    ],
+    "text": "GIVE IT AWAY",
+    "hold": 0.8
+   },
+   {
+    "who": "max",
+    "say": "Bird. Gift for you. Warm. Festive. Only slightly jingly.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "turn:bird"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Ooh! A tent! A jingly tent! I'll sleep in it!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:1,9"
+     ],
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bird slept in the sweater for exactly ninety seconds.",
+    "cam": "wide",
+    "do": [
+     [
+      "bird",
+      "sleep"
+     ]
+    ],
+    "text": "90 SECONDS LATER",
+    "hold": 0.8
+   },
+   {
+    "who": "bird",
+    "say": "Every time I breathe, it jingles. Every time. Take it back.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Nobody wants it. Even a bird said no. That's a low point.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "I'd take it, but I'd need eleven friends to fill it.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:0.5,7"
+     ],
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'd wear yours, Max. Mine keeps squeezing my tummy.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:0,8"
+     ],
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Yours is squeezing? Dog, turn around. Show me the tag.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:-0.5,8"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "Mouse read the little tag in Dog's sweater.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:0.5,7.5"
+     ],
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "It says Max. And Max's tag says Dog.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "All afternoon, they had been wearing each other's sweaters.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:max"
+     ]
+    ],
+    "text": "WRONG SWEATERS",
+    "hold": 1.0,
+    "sfx": "alarm"
+   },
+   {
+    "who": "max",
+    "say": "Three hours. I suffered three hours in a dog's sweater.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "And I squeezed into a cat's sweater. That explains the biscuits.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "They swapped. Dog got the big one. Max got the small one.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "max",
+      "spin"
+     ],
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It fit perfectly. And on Max's real sweater was a fish.",
+    "cam": "prop:fishsweater",
+    "do": [
+     [
+      "fishsweater",
+      "show"
+     ],
+     [
+      "fishsweater",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "A fish. She knitted me a fish. With little bubbles.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Max. Are you smiling? At a sweater?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No. My face is cold. It's doing a cold thing.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Mine has a bone! A big bone! And it's so roomy!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, how many bells are on the fish one?",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "None. Zero bells. Silent. Perfect. I can sneak again.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Max sneaked to the treat jar. Quietly. Finally.",
+    "cam": "prop:jar",
+    "do": [
+     [
+      "max",
+      "to:-4,8"
+     ],
+     [
+      "jar",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Not one jingle. I am a shadow. I am a ninja.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "But the big sweater, with twelve bells, was now on Dog.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:-3,8.5"
+     ],
+     [
+      "bell",
+      "bounce"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "dog",
+    "say": "Treat jar? Treat jar! Here I come, jingle jingle jingle!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog! Shh! You're the sleigh now! Stop running!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog could not stop. Dog had never been this loud.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:-4.5,8.2"
+     ],
+     [
+      "jar",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "At sunset, Grandma came in for the nice picture.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-5,8.5"
+     ],
+     [
+      "grandma",
+      "happy"
+     ]
+    ],
+    "text": "PICTURE TIME",
+    "hold": 0.8
+   },
+   {
+    "who": "grandma",
+    "say": "Oh, you both look lovely. And so quiet. Who ate the treats?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Not me. I don't jingle. I can't be guilty.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog jingled. Very guiltily.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ],
+     [
+      "bell",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Max, you have a treat crumb on your fish.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That's not a crumb. That's a bubble. The fish is breathing.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Fish don't breathe crumbs, Max.",
+    "cam": "two:mouse,max",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The picture showed one guilty cat, one jingly dog, and one crumb.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:max"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Same sweaters tomorrow? I love being the sleigh.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "bell",
+      "spin"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Why Does Max Jingle Every Time He Moves? 🔔",
+  "description": "\"I've lost my paws in December.\" 🐱\nGrandma knitted Christmas sweaters, and Max's has twelve bells, a smiling reindeer and sleeves three times too long. He can't sneak, can't open the treat jar and can't get it off. Then Mouse reads the tag.\nWhat's the worst holiday sweater you ever had to wear? 👇\n#MaxTheCuriousCat #FunnyCat #CatAndDog",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "christmas sweater",
+   "ugly christmas sweater",
+   "christmas",
+   "funny animals",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "christmas comedy",
+   "cat video"
+  ],
+  "thumb_text": "WHO DID THIS?!",
+  "thumb_beat": 14,
+  "localizations": {
+   "es": {
+    "title": "¿Por qué Max suena cada vez que se mueve? 🔔",
+    "description": "\"Perdí mis patas en diciembre.\" 🐱\nLa abuela tejió suéteres navideños y el de Max tiene doce cascabeles, un reno sonriente y mangas tres veces más largas. No puede escabullirse, no puede abrir el frasco de premios y no puede quitárselo. Entonces Mouse lee la etiqueta.\n¿Cuál es el peor suéter navideño que tuviste que usar? 👇\n#MaxTheCuriousCat #GatoGracioso #GatoYPerro"
+   },
+   "pt": {
+    "title": "Por que o Max faz barulho toda vez que se mexe? 🔔",
+    "description": "\"Perdi minhas patas em dezembro.\" 🐱\nA vovó tricotou suéteres de Natal, e o do Max tem doze sininhos, uma rena sorridente e mangas três vezes maiores. Ele não consegue andar escondido, não abre o pote de petiscos e não consegue tirar o suéter. Aí o Mouse lê a etiqueta.\nQual foi o pior suéter de Natal que você já teve que usar? 👇\n#MaxTheCuriousCat #GatoEngraçado #GatoECachorro"
+   },
+   "ar": {
+    "title": "لماذا يرنّ ماكس كلما تحرّك؟ 🔔",
+    "description": "\"لقد أضعت كفوفي في ديسمبر.\" 🐱\nحاكت الجدة كنزات لعيد الميلاد، وكنزة ماكس فيها اثنا عشر جرسًا ووعل مبتسم وأكمام أطول بثلاث مرات. لا يستطيع التسلل، ولا فتح علبة المكافآت، ولا خلعها. ثم يقرأ الفأر الملصق.\nما أسوأ كنزة أعياد اضطررت لارتدائها؟ 👇\n#MaxTheCuriousCat #قطط_مضحكة #قط_وكلب"
+   },
+   "fr": {
+    "title": "Pourquoi Max tinte-t-il à chaque pas ? 🔔",
+    "description": "« J'ai perdu mes pattes en décembre. » 🐱\nMamie a tricoté des pulls de Noël, et celui de Max a douze clochettes, un renne souriant et des manches trois fois trop longues. Impossible de se faufiler, d'ouvrir le bocal à friandises ou de l'enlever. Puis Mouse lit l'étiquette.\nQuel est le pire pull de Noël que vous ayez dû porter ? 👇\n#MaxTheCuriousCat #ChatDrôle #ChatEtChien"
+   },
+   "ja": {
+    "title": "マックスが動くたびに鳴るのはなぜ？ 🔔",
+    "description": "「12月に前足をなくした。」🐱\nおばあちゃんが編んだクリスマスセーター。マックスのには鈴が12個、笑顔のトナカイ、3倍長い袖。こっそり歩けない、おやつの瓶も開けられない、脱げもしない。そこでマウスがタグを読む。\nあなたが着せられた最悪のクリスマスセーターは？👇\n#MaxTheCuriousCat #おもしろ猫 #猫と犬"
+   },
+   "ko": {
+    "title": "맥스는 왜 움직일 때마다 딸랑거릴까? 🔔",
+    "description": "\"12월에 발을 잃어버렸어.\" 🐱\n할머니가 크리스마스 스웨터를 떴는데, 맥스 것에는 방울 열두 개, 웃는 순록, 세 배나 긴 소매가 달렸다. 몰래 다닐 수도, 간식 통을 열 수도, 벗을 수도 없다. 그때 마우스가 라벨을 읽는다.\n여러분이 입어야 했던 최악의 크리스마스 스웨터는? 👇\n#MaxTheCuriousCat #웃긴고양이 #고양이와강아지"
+   },
+   "de": {
+    "title": "Warum klingelt Max bei jedem Schritt? 🔔",
+    "description": "„Ich habe im Dezember meine Pfoten verloren.“ 🐱\nOma hat Weihnachtspullis gestrickt, und Max' Pulli hat zwölf Glöckchen, ein lächelndes Rentier und dreimal zu lange Ärmel. Er kann nicht schleichen, das Leckerli-Glas nicht öffnen und den Pulli nicht ausziehen. Dann liest Mouse das Etikett.\nWas war der schlimmste Weihnachtspulli, den du tragen musstest? 👇\n#MaxTheCuriousCat #LustigeKatze #KatzeUndHund"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 6,
+   "dur": 18,
+   "top": "SNEAK MODE: ON",
+   "title": "Cat Tries to Sneak Wearing 12 Bells 🔔 #shorts",
+   "description": "Jingle. Jingle. Jingle. Every single step. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "christmas sweater",
+    "cat and dog"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Gato intenta escabullirse con 12 cascabeles 🔔 #shorts",
+     "description": "Tilín. Tilín. Tilín. A cada paso. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Gato tenta andar escondido usando 12 sininhos 🔔 #shorts",
+     "description": "Blim. Blim. Blim. A cada passo. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "قط يحاول التسلل وهو يرتدي 12 جرسًا 🔔 #shorts",
+     "description": "رنين. رنين. رنين. مع كل خطوة. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Un chat essaie de se faufiler avec 12 clochettes 🔔 #shorts",
+     "description": "Ding. Ding. Ding. À chaque pas. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "鈴12個つけた猫、こっそり歩こうとする 🔔 #shorts",
+     "description": "チリン。チリン。チリン。一歩ごとに。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "방울 12개 달고 몰래 걷는 고양이 🔔 #shorts",
+     "description": "딸랑. 딸랑. 딸랑. 한 걸음마다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Katze will mit 12 Glöckchen schleichen 🔔 #shorts",
+     "description": "Bimmel. Bimmel. Bimmel. Bei jedem Schritt. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 25,
+   "dur": 18,
+   "top": "HALFWAY OUT",
+   "title": "He Tried to Take It Off… Now He's a Turtle 🐢 #shorts",
+   "description": "Cats are very flexible. Allegedly. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "christmas",
+    "funny animals"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Intentó quitárselo… ahora es una tortuga 🐢 #shorts",
+     "description": "Los gatos son muy flexibles. Supuestamente. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Ele tentou tirar… agora é uma tartaruga 🐢 #shorts",
+     "description": "Gatos são muito flexíveis. Dizem. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "حاول خلعها… والآن صار سلحفاة 🐢 #shorts",
+     "description": "القطط مرنة جدًا. كما يقولون. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Il a voulu l'enlever… le voilà tortue 🐢 #shorts",
+     "description": "Les chats sont très souples. Paraît-il. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "脱ごうとしたら…カメになった 🐢 #shorts",
+     "description": "猫はとても体がやわらかい。たぶん。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "벗으려다가… 거북이가 됐다 🐢 #shorts",
+     "description": "고양이는 아주 유연하대. 아마도. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Er wollte ihn ausziehen… jetzt ist er eine Schildkröte 🐢 #shorts",
+     "description": "Katzen sind sehr gelenkig. Angeblich. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
