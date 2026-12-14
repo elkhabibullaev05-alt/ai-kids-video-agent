@@ -403,14 +403,24 @@ FAIL_PATTERNS = [
     # 2026-11-08 competitors: situation/feeling titles ("HE THOUGHT NO ONE WAS WATCHING 😭" 268k/2 d)
     "{n} Nobody Saw Coming 😭",
     "Worst Day Ever? {n} 💀",
+    # 2026-12-14 vidIQ outliers ('funny fails ranked' Shorts): "Ranking Funniest Fail Caught On Camera 💀" 236k/1 wk,
+    # "Ranking Most Diabolical Fails Pt. 37 😭", "Ranking The Worst Fails Of The Week 📉🤣" — fresh templates
+    "Ranking The Most Diabolical {n} 😭",
+    "Ranking {n} Caught On Camera 💀",
+    "Ranking The Worst {n} Of The Week 🤣",
 ]
+if os.environ.get("FR_THEMES") == "physics":
+    # 2026-12-14 vidIQ outliers (physics Shorts): "RANKING BEST PHYSICS MOMENTS👑" 484k (18 s),
+    # "Ranking the Best Physics Moments 🤯" 174k — physics named in the title
+    FAIL_PATTERNS += ["Ranking {n}: Physics Wins 👑", "{n} Ranked by Physics 🤯"]
 
 
 # 2026-12-14 review: 'Ranking X From Bad to WORST' and 'X Ranked From Bad to WORST' are different patterns with one look
 # (bike/slip-n-slide 12.5 h apart, physics snow-roof/ski-jump back to back) — a template now also counts as used in the
 # last day when any of these key phrases of it is in a recent title (own channel or the sister channel).
 TITLE_FAMILIES = ["from bad to worst", "wait for #1", "#1 is wild", "#1 hurts", "horribly wrong", "nobody saw coming",
-                  "worst day ever", "instant regret", "top 5", "funniest", "silliest", "ranking crazy"]
+                  "worst day ever", "instant regret", "top 5", "funniest", "silliest", "ranking crazy",
+                  "diabolical", "caught on camera", "of the week", "physics wins", "ranked by physics"]
 
 
 def sister_titles(repo, n=8):

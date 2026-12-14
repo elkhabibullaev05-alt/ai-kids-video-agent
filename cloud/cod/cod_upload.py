@@ -24,7 +24,9 @@ if CH2: SLOTS = {"long": [], "short": [16, 18, 20, 22, 0, 2]}; PER_DAY = {"long"
 #   # 2026-11-14: 5 h apart   # one hour after the main channel's Shorts   # UTC; long = 18:00 & 21:00 US Eastern, Shorts spread 08:00-20:00 ET
 TAGS = ["call of duty", "modern warfare 4", "mw4", "mw4 campaign", "call of duty modern warfare 4", "mw4 gameplay",
         "mw4 walkthrough", "no commentary", "full game", "campaign walkthrough", "cinematic", "1080p 60fps",
-        "cod mw4", "call of duty 2026", "fps", "gaming"]
+        "cod mw4", "call of duty 2026", "fps", "gaming",
+        # 2026-12-14 vidIQ outliers: MW4 walkthroughs at 90-101x all say "Full Gameplay Walkthrough ... No Commentary"
+        "full gameplay walkthrough", "mw4 no commentary", "mw4 full game"]
 DESC = ("Call of Duty: Modern Warfare 4 campaign gameplay in 1080p 60FPS. No commentary, full cinematic experience.\n\n"
         "Subscribe for every MW4 mission and the best moments as Shorts.\n\n"
         "#CallOfDuty #ModernWarfare4 #MW4 #MW4Campaign #NoCommentary #Gaming")

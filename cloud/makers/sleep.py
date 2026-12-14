@@ -746,7 +746,10 @@ def main_real():
         if mode == "dark":
             variants = [f"Rain Sounds for Sleeping Black Screen | {hours} Hours of {sound.replace(' at Night', '')}",
                         f"{sound} | Dark Screen Rain Sounds for Sleep & Insomnia | {hours} Hours",
-                        f"{hours} Hours Rain Sounds Black Screen 🌧️ {sound} for Deep Sleep"]
+                        f"{hours} Hours Rain Sounds Black Screen 🌧️ {sound} for Deep Sleep",
+                        # 2026-12-14 vidIQ outliers ('rain sounds for sleep'): "Fall Asleep in Minutes: 2 Hours of Black
+                        # Screen Rain", "You'll Fall Asleep in MINUTES! Steady Rain Sounds (Black Screen)" 10x
+                        f"Fall Asleep in MINUTES 🌧️ {hours} Hours of Steady Rain Sounds (Black Screen)"]
             first = (f"{hours} hours of {sound.lower()} with a black screen — rain sounds for sleeping, insomnia and "
                      f"relaxation. Dark screen, so your room stays dark all night.\n"
                      "No music, no talking, no thunder, no ads in the middle: only clean, steady rain.")

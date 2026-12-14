@@ -96,7 +96,8 @@ def fmt_players(games, titles, rng, back):
     P = short_num(g["playing"])
     n = g["clean"]
     title = titles.pick([f"{P} Playing Right Now?! {n} #shorts", f"{P} People Are Playing {n} RIGHT NOW #shorts",
-                         f"Why Are {P} People Playing {n}? #shorts"], rng)
+                         f"Why Are {P} People Playing {n}? #shorts",
+                         f"Everyone Is Playing {n} Right Now… 😰 #shorts"], rng)  # 2026-12-14 vidIQ outliers
     if not title:
         return None
     facts = tx.hot_facts(g)
@@ -129,7 +130,10 @@ def fmt_climber(games, titles, rng, back):
     n, pct = g["clean"], g["d_play_pct"]
     title = titles.pick([f"Biggest Roblox Climber Today: {n} (+{pct}%) #shorts",
                          f"{n} Just Gained {pct}% More Players?! #shorts",
-                         f"Why Is {n} Suddenly Blowing Up? (+{pct}%) #shorts"], rng)
+                         f"Why Is {n} Suddenly Blowing Up? (+{pct}%) #shorts",
+                         # 2026-12-14 vidIQ outliers (Roblox news Shorts): emotional '…😱/😰' titles win
+                         # ("roblox is changing forever 😰" 746k, "Ragdoll Soccer Just Got BANNED From Roblox… 😱" 11x)
+                         f"{n} Is Blowing Up on Roblox Right Now… 😱 #shorts"], rng)
     if not title:
         return None
     facts = sorted(tx.hot_facts(g), key=lambda x: -x[2])
