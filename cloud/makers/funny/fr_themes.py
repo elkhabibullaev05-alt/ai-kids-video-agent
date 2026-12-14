@@ -284,6 +284,19 @@ PHYSICS_THEMES = [
     ("Rodeo Fails", "rodeo bull riding fall", ["rodeo"]),
     ("Tractor Stuck Fails", "tractor stuck mud fail", ["tractor"]),
     ("Snow Tubing Crash Fails", "snow tubing crash funny", ["snow tubing"]),
+    # 2026-12-14 daily watchdog: money/Physics Rank failing every 20 min since 04:30 UTC ("searches 8; themes with <5
+    # CC clips 4", 0 Shorts). Another batch of dynamic, physics-explainable themes Funny Rank does not use.
+    ("Snow Plow Fails", "snow plow fail funny", ["snow plow", "plow", "plough"]),
+    ("Wheelbarrow Fails", "wheelbarrow fail funny", ["wheelbarrow"]),
+    ("Canoe Tip Over Fails", "canoe tip over fail funny", ["canoe"]),
+    ("Downhill Cart Fails", "downhill cart race crash", ["downhill", "soapbox", "cart"]),
+    ("Car Jump Fails", "car jump crash fail", ["car jump"]),
+    ("Ice Hill Slide Fails", "icy hill slide fail funny", ["icy hill", "hill"]),
+    ("Truck Unloading Fails", "truck unloading fail funny", ["unloading", "truck"]),
+    ("Wrecking Ball Fails", "wrecking ball fail", ["wrecking ball"]),
+    ("Giant Swing Fails", "giant swing ride fail", ["giant swing"]),
+    ("Ice Fishing Fails", "ice fishing fail funny", ["ice fishing"]),
+    ("Waterskiing Fails", "water skiing fail funny", ["water ski", "waterski", "skiing"]),
 ]
 if os.environ.get("FR_THEMES") == "physics":
     THEMES = PHYSICS_THEMES
