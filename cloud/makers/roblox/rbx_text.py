@@ -48,7 +48,11 @@ class Titles:
             for u in self.used:
                 for k in keys(u):
                     self._tpl[k] = self._tpl.get(k, 0) + 1
-        score = lambda t: sum(self._tpl.get(k, 0) for k in keys(t))
+        # 2026-12-14 review: '<N> People Are Playing X RIGHT NOW' 12-14 03:45 + 20:45 and 'X Just Gained N% More
+        # Players?!' 12-15 00:45 + 18:00 — all-time counts let a template from the last day win. A template whose
+        # keys are in the newest 6 titles (~1 day) now always loses to one that is not.
+        day = {k for u in self.recent[:6] for k in keys(u)}
+        score = lambda t: (sum(1 for k in keys(t) if k in day), sum(self._tpl.get(k, 0) for k in keys(t)))
         best = min(score(t) for t in c)
         t = self.take(rng.choice([t for t in c if score(t) == best]))
         for k in keys(t):

@@ -110,7 +110,12 @@ def build(clips, theme, sc, out_dir, name, work, titles, seed, rng):
         log(f"only {len(scored)} usable clips for {theme[0]}")
         return None
     order = sorted(scored, key=lambda c: c["m"]["score"])  # weakest = #5 … strongest = #1
-    title = TH.make_title(theme[0], titles, rng)
+    try:
+        other = TH.sister_titles(getattr(TH, "REPO", None))
+    except Exception as e:  # never block a Short on this check
+        log("sister titles failed", str(e)[:200])
+        other = []
+    title = TH.make_title(theme[0], titles, rng, other)
     mp4 = os.path.join(out_dir, name + ".mp4")
     info = R.render_short(order, theme[0], sc, mp4, work, seed=seed, log=log)
     ball = selfcheck(mp4, title)
@@ -162,6 +167,7 @@ def main():
     ap.add_argument("--offline-test", action="store_true")
     ap.add_argument("--keep", action="store_true", help="keep the work dir (debug)")
     args = ap.parse_args()
+    TH.REPO = args.repo
     if args.seed is None:
         args.seed = int(time.time()) % 100000
     if args.offline_test:

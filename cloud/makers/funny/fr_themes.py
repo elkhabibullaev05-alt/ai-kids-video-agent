@@ -4,6 +4,7 @@ Only mild slapstick: no injuries, blood, crashes, cruelty, scaring animals or pr
 Each theme: (display name, search query, keywords — at least one must be in a source clip's title).
 """
 import datetime as dt
+import glob
 import json
 import os
 import random
@@ -392,7 +393,30 @@ FAIL_PATTERNS = [
 ]
 
 
-def make_title(name, titles, rng=random):
+# 2026-12-14 review: 'Ranking X From Bad to WORST' and 'X Ranked From Bad to WORST' are different patterns with one look
+# (bike/slip-n-slide 12.5 h apart, physics snow-roof/ski-jump back to back) — a template now also counts as used in the
+# last day when any of these key phrases of it is in a recent title (own channel or the sister channel).
+TITLE_FAMILIES = ["from bad to worst", "wait for #1", "#1 is wild", "#1 hurts", "horribly wrong", "nobody saw coming",
+                  "worst day ever", "instant regret", "top 5", "funniest", "silliest", "ranking crazy"]
+
+
+def sister_titles(repo, n=8):
+    """2026-12-14 review: Funny Rank and Physics Rank both posted 'Top 5 X… #1 Hurts 💀' at 12-14 20:15 (11-19 rule:
+    no template shared the same day). Newest-scheduled titles of the other channel of this engine."""
+    other = "funny" if os.environ.get("FR_THEMES") == "physics" else "money"
+    rows = []
+    for f in glob.glob(os.path.join(repo or ".", "cloud", "results", other, "*.json")):
+        try:
+            d = json.load(open(f))
+        except Exception:
+            continue
+        for s in (d.get("shorts") or []) if isinstance(d, dict) else []:
+            if isinstance(s, dict) and s.get("publish_at") and s.get("title"):
+                rows.append((s["publish_at"], s["title"]))
+    return [t for _, t in sorted(rows, reverse=True)[:n]]
+
+
+def make_title(name, titles, rng=random, other=()):
     used = {_norm(t) for t in titles}
     pats = TITLE_PATTERNS[:]
     rng.shuffle(pats)
@@ -410,11 +434,14 @@ def make_title(name, titles, rng=random):
     # 2026-12-10 review: 'Worst Day Ever?' and 'That Went Horribly Wrong' twice within 24 h again (12-10/11) — ties in
     # _uses let a template from yesterday win. A template seen in the newest ~8 titles (≈ one day; titles are newest
     # first, titles made in this run are appended at the end) now always sorts after every unused one.
-    day = [_norm(t) for t in titles[:8] + titles[-3:]]
+    day = [_norm(t) for t in titles[:8] + titles[-3:] + list(other)]
+    day_fams = {f for f in TITLE_FAMILIES if any(f in t for t in day)}
 
     def _in_day(p):
         a, _, b = p.partition("{n}")
         a, b = _norm(a), _norm(b)
+        if any(f in _norm(p) for f in day_fams):
+            return True
         return any((not a or t.startswith(a)) and (not b or t.endswith(b)) for t in day)
     pats.sort(key=lambda p: (_in_day(p), _uses(p)))
     for p in pats:

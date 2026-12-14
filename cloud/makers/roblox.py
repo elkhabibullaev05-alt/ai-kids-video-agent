@@ -76,6 +76,12 @@ def main():
     n_short = a.shorts if (a.need_short or a.need_long) else 0
     rot = rbx_shorts.ROTATION
     order = [f for f in a.formats.split(",") if f] or [rot[(runs * 2 + k) % len(rot)] for k in range(len(rot))]
+    # 2026-12-14 review: 'players' 3x in 48 h and 'climber' twice in 24 h — a format whose title words are in the
+    # newest 6 titles (~1 day) is tried after the others (stable, so the rotation order is kept otherwise).
+    sig = {"players": ["playing"], "climber": ["climber", "gained", "blowing up"], "losers": ["dying", "lost"],
+           "visits": ["visits"], "guess": ["guess"], "versus": ["vs"]}
+    if not a.formats:
+        order.sort(key=lambda f: any(titles.recently(w, n=6) for w in sig.get(f, [])))
     k = 1
     for f in order:
         if k > n_short:
