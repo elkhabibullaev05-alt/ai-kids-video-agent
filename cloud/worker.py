@@ -851,6 +851,19 @@ def run_maker(st):
         status("idle", ahead=ahead(st, "short") + ahead(st, "long")); push("idle", [RES]); return
     out = os.path.join(HOME, "made")
     os.makedirs(out, exist_ok=True)
+    # 2026-12-14 watchdog: Physics Rank (money) maker found no CC BY clips and was retried every 20 min with 8 searches
+    # each (~800 API units per try) while 9 Shorts were already scheduled -> quota burnt for nothing (funny sat in
+    # quota_wait). After a failed make, wait 2 h before the next try as long as a full day is still booked and the next
+    # 26 h have no gap.
+    ff = os.path.join(HOME, "maker_fail.txt")
+    try:
+        last_fail = float(open(ff).read().strip())
+    except Exception:
+        last_fail = 0
+    full_day = ahead(st, "short") >= pd.get("short", 0) and ahead(st, "long") >= pd.get("long", 0)
+    if time.time() - last_fail < 2 * 3600 and full_day and not gap("short") and not gap("long"):
+        status("idle", ahead=ahead(st, "short") + ahead(st, "long"), note="maker failed recently; retry after 2 h")
+        push("idle", [RES]); return
     if not glob.glob(os.path.join(out, "*.json")):
         tf = os.path.join(HOME, "titles.json")
         own = recent_own_titles()
@@ -864,6 +877,10 @@ def run_maker(st):
         if p.returncode == 3:  # maker: nothing to make right now (e.g. no new script in the queue)
             status("queue_empty", ahead=ahead(st, "short") + ahead(st, "long")); push("queue empty", [RES]); return
         if p.returncode:
+            try:
+                open(ff, "w").write(str(time.time()))
+            except Exception:
+                pass
             raise RuntimeError("maker failed: " + (p.stderr or p.stdout)[-600:])
     status("check")
     moved, added = [], 0
