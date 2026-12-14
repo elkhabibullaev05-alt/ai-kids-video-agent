@@ -1,0 +1,1054 @@
+{
+ "id": "20261214-2-dads-dumplings-keep-exploding",
+ "plot": "On Sunday afternoon Dad's first try at his father's dumplings ends with every one bursting and he nearly gives up for pizza; Zeek's thicker-dough try bursts in ten seconds, Crispy hears that the water is roaring, the knob keeps going back to high, and Pim spots the twist — Mia, 'helping' from her step stool, turns it up so they cook faster — so Crispy toasts a circle round 'Gentle bubbles only' on Grandpa's card, Dad and Mia cook the last batch together and it works, until the last dumpling on the plate has Bup's mismatched eyes.",
+ "script": {
+  "title": "Dad's Dumplings Keep Exploding",
+  "set": {
+   "place": "kitchen",
+   "time": "day"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "pot",
+    "type": "box",
+    "color": [
+     0.6,
+     0.6,
+     0.64
+    ],
+    "on": null,
+    "at": [
+     0,
+     14,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.2
+   },
+   {
+    "id": "dumpling",
+    "type": "ball",
+    "color": [
+     0.96,
+     0.93,
+     0.85
+    ],
+    "on": null,
+    "at": [
+     0,
+     13,
+     1.3
+    ],
+    "visible": true,
+    "scale": 0.45
+   },
+   {
+    "id": "knob",
+    "type": "wheel",
+    "color": "red",
+    "on": null,
+    "at": [
+     3,
+     12.5,
+     0.4
+    ],
+    "visible": true,
+    "scale": 0.4
+   },
+   {
+    "id": "stool",
+    "type": "box",
+    "color": [
+     0.2,
+     0.5,
+     0.9
+    ],
+    "on": null,
+    "at": [
+     -5,
+     13,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.8
+   },
+   {
+    "id": "card",
+    "type": "box",
+    "color": [
+     0.97,
+     0.95,
+     0.88
+    ],
+    "on": null,
+    "at": [
+     4,
+     11,
+     0.05
+    ],
+    "visible": true,
+    "scale": 0.45
+   }
+  ],
+  "beats": [
+   {
+    "who": "zeek",
+    "say": "Another one burst! Why do Dad's dumplings keep exploding?",
+    "cam": "two:zeek,crispy",
+    "do": [
+     [
+      "zeek",
+      "to:2,11"
+     ],
+     [
+      "crispy",
+      "to:6,11"
+     ],
+     [
+      "dumpling",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Five went in the pot. Five came out as floating skins.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:5,10"
+     ],
+     [
+      "dumpling",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "DUMPLING NUMBER SIX",
+    "cam": "prop:pot",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "dumpling",
+      "spin"
+     ],
+     [
+      "bup",
+      "to:-4,11"
+     ],
+     [
+      "lolly",
+      "to:-1,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "wide",
+    "do": [
+     [
+      "pim",
+      "to:-6,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Sunday afternoon. Dad is making his father's dumplings. First time ever.",
+    "cam": "overhead",
+    "do": [
+     [
+      "all",
+      "look:zeek"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mia asked for them, and dragged her step stool to the stove.",
+    "cam": "prop:stool",
+    "do": [
+     [
+      "stool",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Look at Dad. He folds each one so carefully. Still pop.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dad mumbles: 'Grandpa's never broke. Maybe I just can't do this.'",
+    "cam": "two:lolly,bup",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Okay team. We can't cook. But we can watch. Eyes up.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-2,12"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "My calculations say the dough is too thin. Simple physics.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:1,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Zeek climbs the flour bag and rolls a circle twice as thick.",
+    "cam": "wide",
+    "do": [
+     [
+      "zeek",
+      "to:0,12"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Thick wall. Strong wall. Dad, take this one. Please take this one.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dad finds the thick circle, shrugs, and folds dumpling number seven.",
+    "cam": "prop:dumpling",
+    "do": [
+     [
+      "dumpling",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Into the pot. Ten seconds. Pop. Split right down the middle.",
+    "cam": "prop:pot",
+    "do": [
+     [
+      "dumpling",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "TEN SECONDS. BURST.",
+    "cam": "close:zeek",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Impossible. Thicker should be stronger. My numbers never lie.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "M-maybe they're scared? I would explode in there too.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Pim, sweetie. Dumplings don't get scared.",
+    "cam": "two:lolly,pim",
+    "do": [
+     [
+      "lolly",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "How do you know? Did you ask one?",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-4,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dad drops the spoon in the bowl. 'Fine. Let's just order pizza.'",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mia looks at her shoes. She doesn't say a word.",
+    "cam": "prop:stool",
+    "do": [
+     [
+      "stool",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "If he quits today, he'll never make Grandpa's dumplings again.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-1,11"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Then we have one batch left. One. We can't waste it.",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "lolly",
+      "to:0,11"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Quiet. Everybody. Not the dough. Listen to the water.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:4,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The pot isn't bubbling. It's roaring. Big angry waves.",
+    "cam": "prop:pot",
+    "do": [
+     [
+      "pot",
+      "shake"
+     ],
+     [
+      "dumpling",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "I know heat. That's a fire for burning things. Not for dumplings.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Of course! A hard boil throws them around. They smash and split.",
+    "cam": "two:zeek,crispy",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Grandpa's recipe card even says it. Bottom line. Look.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:3,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "In old faded pencil: 'Gentle bubbles only.'",
+    "cam": "prop:card",
+    "do": [
+     [
+      "card",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly runs to the stove. The knob is all the way up.",
+    "cam": "prop:knob",
+    "do": [
+     [
+      "lolly",
+      "to:4,13"
+     ],
+     [
+      "knob",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "THE KNOB IS ON HIGH",
+    "cam": "prop:knob",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "all",
+      "look:lolly"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dad sees the big bubbles, frowns, and turns it back to medium.",
+    "cam": "wide",
+    "do": [
+     [
+      "knob",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He turns to wash his hands. Behind him, the water roars again.",
+    "cam": "prop:pot",
+    "do": [
+     [
+      "pot",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Nobody is near it. How does a stove turn itself up?",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "One batch left, and the stove is fighting us. We're done for.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Um. Guys? Every time Dad turns around, the stool moves.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-3,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mia climbs up, turns the knob to high, and hops down. Smiling.",
+    "cam": "prop:stool",
+    "do": [
+     [
+      "stool",
+      "bounce"
+     ],
+     [
+      "knob",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "IT WAS MIA!",
+    "cam": "close:pim",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "She's not wrecking it. She's helping. She thinks hotter means faster.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "She wants Grandpa's dumplings so badly, she's making them pop.",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "We can't tell Dad. Humans can't hear us. We need a message.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:3,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Zeek pushes Grandpa's card across the counter into the light.",
+    "cam": "prop:card",
+    "do": [
+     [
+      "zeek",
+      "to:4,12"
+     ],
+     [
+      "card",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Let me. Just warm. Not burning. I promise.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:4,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Crispy rolls slowly round three words. The paper turns toasty brown.",
+    "cam": "overhead",
+    "do": [
+     [
+      "crispy",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "GENTLE BUBBLES ONLY",
+    "cam": "prop:card",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "card",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dad picks up the card. Reads it. Then looks at Mia.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:crispy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mia, very small: 'I turned it up. I wanted them faster.'",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dad laughs, turns the knob down, and lifts Mia onto the stool.",
+    "cam": "prop:knob",
+    "do": [
+     [
+      "knob",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "'Grandpa told me that too. Slow water. Patient hands. Together.'",
+    "cam": "two:bup,zeek",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dumpling eight. Gentle bubbles. One minute. Two. Three.",
+    "cam": "prop:pot",
+    "do": [
+     [
+      "dumpling",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It floats up. Whole. Shiny. Perfect.",
+    "cam": "prop:dumpling",
+    "do": [
+     [
+      "dumpling",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "IT DIDN'T BURST!",
+    "cam": "close:zeek",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Science! Well. Grandpa science. Better science.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "You heard the fire, Crispy. Nobody else did.",
+    "cam": "two:lolly,crispy",
+    "do": [
+     [
+      "lolly",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Turning the heat down. Best thing I've never done.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "I'll just check the leftover dough. For quality. Back in a second.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-1,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Twenty dumplings later, the family sits down. Nobody orders pizza.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dad lifts the last dumpling with his chopsticks. It has two eyes.",
+    "cam": "prop:dumpling",
+    "do": [
+     [
+      "dumpling",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Wait. One eye big, one eye small. Bup? Is that you?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "BUP IS IN THE DUMPLING?!",
+    "cam": "prop:dumpling",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "look:lolly"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "Dad's Dumplings Keep Exploding 🥟",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"I know heat. That's a fire for burning things. Not for dumplings.\" — Crispy\nDad is making Grandpa's dumplings for the first time, and every single one bursts in the pot. One batch left.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "dumplings",
+   "cooking",
+   "family",
+   "crispy",
+   "zeek",
+   "bup",
+   "lolly",
+   "pim",
+   "cartoon series"
+  ],
+  "thumb_text": "POP! AGAIN?!",
+  "thumb_beat": 15,
+  "localizations": {
+   "es": {
+    "title": "Los dumplings de papá no paran de explotar 🥟",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Conozco el calor. Ese fuego es para quemar cosas, no para dumplings.\" — Crispy\nPapá hace por primera vez los dumplings del abuelo, y uno tras otro revientan en la olla. Le queda una sola tanda.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "Os dumplings do papai não param de estourar 🥟",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Eu entendo de calor. Esse fogo é pra queimar, não pra dumpling.\" — Crispy\nO papai faz os dumplings do vovô pela primeira vez, e um por um eles estouram na panela. Só sobrou uma leva.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "زلابية أبي تنفجر في كل مرة 🥟",
+    "description": "ماذا تتوقع أن يحدث في الجزء القادم؟ أخبرني في التعليقات.\n\"أنا أعرف الحرارة. هذه نار للحرق، لا للزلابية.\" — كريسبي\nيصنع الأب زلابية جدّه لأول مرة، وتنفجر في القدر واحدة تلو الأخرى. بقيت دفعة واحدة فقط.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Les raviolis de papa n'arrêtent pas d'exploser 🥟",
+    "description": "À ton avis, que se passe-t-il dans la prochaine partie ? Dis-le-moi en commentaire.\n« Je connais la chaleur. Ce feu-là, c'est pour brûler, pas pour des raviolis. » — Crispy\nPapa fait les raviolis de grand-père pour la première fois, et ils éclatent dans la casserole l'un après l'autre. Il ne reste qu'une fournée.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "パパの餃子がぜんぶ破裂する🥟",
+    "description": "次のパートで何が起こると思う？コメントで教えてね。\n「熱のことならわかる。あれは焦がす火だ。餃子の火じゃない。」— クリスピー\nおじいちゃんの水餃子にはじめて挑戦するパパ。でも鍋に入れるたびに破裂。残りはあと一回分だけ。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "아빠의 만두가 계속 터진다 🥟",
+    "description": "다음 편에서 무슨 일이 일어날 것 같나요? 댓글로 알려주세요.\n\"난 열을 알아. 저건 태우는 불이지, 만두 불이 아니야.\" — 크리스피\n아빠가 처음으로 할아버지의 만두를 빚는데, 냄비에 넣을 때마다 하나씩 터진다. 남은 건 딱 한 번 분량.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Papas Teigtaschen platzen immer wieder 🥟",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es in die Kommentare.\n„Ich kenne Hitze. Das ist ein Feuer zum Verbrennen, nicht für Teigtaschen.\" — Crispy\nPapa macht zum ersten Mal Opas Teigtaschen, und eine nach der anderen platzt im Topf. Nur noch eine Ladung ist übrig.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 9,
+   "dur": 24,
+   "top": "THE UNBREAKABLE DUMPLING",
+   "title": "Zeek's 'Unbreakable' Dumpling Lasted 10 Seconds 😂 #shorts",
+   "description": "Twice-as-thick dough, perfect math… pop. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "dumplings",
+    "funny",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "El dumpling 'irrompible' de Zeek duró 10 segundos 😂 #shorts",
+     "description": "Masa el doble de gruesa, cálculos perfectos… ¡pop! Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O dumpling 'inquebrável' do Zeek durou 10 segundos 😂 #shorts",
+     "description": "Massa duas vezes mais grossa, cálculo perfeito… pop! Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "زلابية زيك \"التي لا تنكسر\" صمدت 10 ثوانٍ 😂 #shorts",
+     "description": "عجينة أسمك بمرتين وحسابات مثالية… بوب! الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Le ravioli « incassable » de Zeek a tenu 10 secondes 😂 #shorts",
+     "description": "Pâte deux fois plus épaisse, calculs parfaits… pop ! Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ジークの「割れない餃子」、もったのは10秒😂 #shorts",
+     "description": "皮は2倍の厚さ、計算はカンペキ…なのにパーン！本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "지크의 '안 터지는 만두'는 10초 버텼다 😂 #shorts",
+     "description": "두 배 두꺼운 피, 완벽한 계산… 펑! 본편: {LONG_URL}"
+    },
+    "de": {
+     "title": "Zeeks „unkaputtbare\" Teigtasche hielt 10 Sekunden 😂 #shorts",
+     "description": "Doppelt so dicker Teig, perfekte Berechnung … plopp! Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 29,
+   "dur": 22,
+   "top": "NOBODY TOUCHED IT",
+   "title": "The Stove Keeps Turning Itself Up 😳 #shorts",
+   "description": "Dad sets it to medium, turns around… and the water roars again. Full episode on the channel: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "mystery",
+    "cooking",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "La estufa se sube sola 😳 #shorts",
+     "description": "Papá la baja a medio, se da la vuelta… y el agua vuelve a rugir. Episodio completo en el canal: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O fogão aumenta sozinho 😳 #shorts",
+     "description": "O papai abaixa pro médio, vira de costas… e a água ferve de novo. Episódio completo no canal: {LONG_URL}"
+    },
+    "ar": {
+     "title": "الموقد يرفع حرارته وحده 😳 #shorts",
+     "description": "يخفضه الأب إلى المتوسط، يستدير… فيغلي الماء من جديد. الحلقة كاملة على القناة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "La cuisinière monte toute seule 😳 #shorts",
+     "description": "Papa la remet sur moyen, se retourne… et l'eau rugit encore. Épisode complet sur la chaîne : {LONG_URL}"
+    },
+    "ja": {
+     "title": "コンロの火がひとりでに強くなる😳 #shorts",
+     "description": "パパが中火に戻して背を向けると…またグツグツ。本編はチャンネルで：{LONG_URL}"
+    },
+    "ko": {
+     "title": "가스레인지 불이 저절로 세진다 😳 #shorts",
+     "description": "아빠가 중불로 줄이고 돌아서면… 물이 또 펄펄 끓는다. 본편은 채널에서: {LONG_URL}"
+    },
+    "de": {
+     "title": "Der Herd dreht sich von selbst hoch 😳 #shorts",
+     "description": "Papa stellt auf mittel, dreht sich um … und das Wasser brodelt wieder. Ganze Folge auf dem Kanal: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}

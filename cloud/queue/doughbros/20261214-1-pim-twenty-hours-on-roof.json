@@ -1,0 +1,1044 @@
+{
+ "id": "20261214-1-pim-twenty-hours-on-roof",
+ "plot": "Sunday morning the prize-winning gingerbread house sits on the garden bird table with Pim still in its icing while a crow watches; Bup's one pull fails, Crispy softens the roof, but Pim refuses to step off — Zeek's crack clue shows he was never stuck: at school thirty kids called the jelly bean 'the best part' — Bup says he is brave on the ground too, the crow lands and Pim jumps into Bup's arms, the crow steals the ribbon and drops a gold ring on the roof.",
+ "script": {
+  "title": "Pim Has Been on the Roof for 20 Hours",
+  "set": {
+   "place": "garden",
+   "time": "morning"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     0,
+     13
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "house",
+    "type": "box",
+    "color": [
+     0.62,
+     0.36,
+     0.16
+    ],
+    "on": null,
+    "at": [
+     0,
+     14,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.3
+   },
+   {
+    "id": "roof",
+    "type": "box",
+    "color": [
+     0.5,
+     0.28,
+     0.1
+    ],
+    "on": null,
+    "at": [
+     0,
+     14,
+     1.4
+    ],
+    "visible": true,
+    "scale": 0.9
+   },
+   {
+    "id": "ribbon",
+    "type": "star",
+    "color": "gold",
+    "on": null,
+    "at": [
+     2,
+     13,
+     0.6
+    ],
+    "visible": true,
+    "scale": 0.5
+   },
+   {
+    "id": "crow",
+    "type": "ball",
+    "color": [
+     0.05,
+     0.05,
+     0.07
+    ],
+    "on": null,
+    "at": [
+     7,
+     16,
+     1.2
+    ],
+    "visible": false,
+    "scale": 0.7
+   },
+   {
+    "id": "ring",
+    "type": "ball",
+    "color": "gold",
+    "on": null,
+    "at": [
+     0.6,
+     14,
+     1.9
+    ],
+    "visible": false,
+    "scale": 0.25
+   }
+  ],
+  "beats": [
+   {
+    "who": "bup",
+    "say": "Twenty hours glued on a roof. How do we get Pim down?",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "bup",
+      "to:-2,11"
+     ],
+     [
+      "lolly",
+      "to:3,11"
+     ],
+     [
+      "roof",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "And a crow just landed on the fence. It's staring at him.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:4,10"
+     ],
+     [
+      "crow",
+      "show"
+     ]
+    ]
+   },
+   {
+    "text": "PIM IS STILL UP THERE",
+    "cam": "prop:house",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "house",
+      "shake"
+     ],
+     [
+      "zeek",
+      "to:-4,11"
+     ],
+     [
+      "crispy",
+      "to:7,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "wide",
+    "do": [
+     [
+      "crispy",
+      "to:6,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Sunday morning. Mia's gingerbread house came home with a ribbon.",
+    "cam": "prop:ribbon",
+    "do": [
+     [
+      "ribbon",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Second prize. Now it sits on the bird table, for the birds.",
+    "cam": "overhead",
+    "do": [
+     [
+      "all",
+      "look:house"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And on the roof, in rock-hard icing, one red jelly bean.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "H-hi guys. It's fine. I'm fine. Really. Don't worry about me.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Fine? You've been up there since yesterday! Hold on, buddy!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-1,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup climbs the bird table leg, one crumb at a time.",
+    "cam": "wide",
+    "do": [
+     [
+      "bup",
+      "to:-1,13"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Grab my hand. On three, I pull. One, two, three!",
+    "cam": "two:bup,pim",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup pulls. Pim doesn't move. Bup slides all the way down.",
+    "cam": "prop:house",
+    "do": [
+     [
+      "bup",
+      "to:-2,11"
+     ],
+     [
+      "house",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Ow. That icing is stronger than me. That's embarrassing.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Royal icing plus one cold night equals basically cement.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:-3,11"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Then we chip him out. Gently. Nobody touches his bandage.",
+    "cam": "two:lolly,zeek",
+    "do": [
+     [
+      "lolly",
+      "to:2,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly leans close. A thin crack runs around Pim's feet.",
+    "cam": "prop:roof",
+    "do": [
+     [
+      "roof",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Huh. Zeek? Why is there a crack in the icing already?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Crack? What crack? There's no crack. Look! The crow!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The crow hops closer. One black eye on the shiny bean.",
+    "cam": "prop:crow",
+    "do": [
+     [
+      "crow",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "text": "THE CROW IS COMING",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "crow",
+      "spin"
+     ],
+     [
+      "all",
+      "look:pim"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Everyone back. Birds don't like embers. I'll handle this.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:4,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Crispy rolls under the bird table and glows his brightest red.",
+    "cam": "wide",
+    "do": [
+     [
+      "crispy",
+      "to:3,13"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Shoo. Go on. This bean is family.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The crow flaps up onto the gutter. And it waits.",
+    "cam": "prop:crow",
+    "do": [
+     [
+      "crow",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "If that bird comes back, Pim is breakfast. Now!",
+    "cam": "two:bup,crispy",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Heat softens icing. We learned that yesterday. Crispy, warm the roof.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Slowly. If I'm too hot, the whole house melts.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:0,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Crispy presses against the roof. The icing turns shiny. Then soft.",
+    "cam": "prop:roof",
+    "do": [
+     [
+      "roof",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Now, Pim! Step off! You're free!",
+    "cam": "two:zeek,pim",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim does not step off. He sits down. Right on the roof.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Um. I'll come down later. Maybe. Like... next week?",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Next week? Pim, the birds are going to eat this house!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "text": "HE WON'T COME DOWN?",
+    "cam": "prop:house",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "all",
+      "look:pim"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Did the icing get into your brain? Come down right now!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "No! I'm not coming down! You can't make me!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim has never said no to Bup. Not once. Not ever.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:pim"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "He's choosing a roof over us. Over me. What did I do?",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Wait. That crack wasn't new. That icing broke hours ago.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Pim, you could have walked off last night. Couldn't you?",
+    "cam": "two:zeek,pim",
+    "do": [
+     [
+      "zeek",
+      "to:1,12"
+     ]
+    ]
+   },
+   {
+    "text": "HE WAS NEVER STUCK",
+    "cam": "close:pim",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Okay. Yes. I wiggled free at school. Then pushed back in.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Why? You're scared of everything! You're scared of spoons!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Thirty kids looked at our house. You know what they said?",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "'Look, the jelly bean is the best part.' Me. The best part.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "For one whole day, nobody called Pim the scared one.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Down there, I'm the one who faints. Up here, I'm brave decoration.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Oh, Pim. You don't need a roof to be the best part.",
+    "cam": "two:lolly,pim",
+    "do": [
+     [
+      "lolly",
+      "to:1,13"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "You went to school alone. No fainting. That's brave anywhere.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Also, the crow is back. Just saying.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The crow drops onto the bird table. One hop from the roof.",
+    "cam": "prop:crow",
+    "do": [
+     [
+      "crow",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "text": "CROW ON THE TABLE!",
+    "cam": "overhead",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "crow",
+      "spin"
+     ],
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Okay! Okay! Being brave on the ground sounds amazing!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim jumps. Bup catches him. They both roll into the wet grass.",
+    "cam": "wide",
+    "do": [
+     [
+      "pim",
+      "to:-1,11"
+     ],
+     [
+      "bup",
+      "to:-1,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The crow pecks the roof, grabs the ribbon, and flies away.",
+    "cam": "prop:ribbon",
+    "do": [
+     [
+      "ribbon",
+      "vanish"
+     ],
+     [
+      "crow",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "It took the ribbon. Not you. Best trade ever.",
+    "cam": "two:bup,pim",
+    "do": [
+     [
+      "bup",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "That was my ribbon. I earned that ribbon!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then something shiny drops from the sky. Clink. On the roof.",
+    "cam": "prop:roof",
+    "do": [
+     [
+      "ring",
+      "show"
+     ],
+     [
+      "roof",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "The crow brought something back. Is that... a ring?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "WHOSE RING IS THIS?",
+    "cam": "prop:house",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "all",
+      "look:house"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "Pim Has Been on the Roof for 20 Hours 😳",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"Down there, I'm the one who faints. Up here, I'm brave.\" — Pim\nPim is still glued to the gingerbread roof on the garden bird table, a crow is watching him… and he won't come down.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "gingerbread house",
+   "crow",
+   "winter",
+   "pim",
+   "bup",
+   "crispy",
+   "zeek",
+   "lolly",
+   "cartoon series"
+  ],
+  "thumb_text": "HE WON'T COME DOWN",
+  "thumb_beat": 30,
+  "localizations": {
+   "es": {
+    "title": "Pim lleva 20 horas en el tejado 😳",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Allá abajo soy el que se desmaya. Aquí arriba soy valiente.\" — Pim\nPim sigue pegado al tejado de la casita de jengibre en el jardín, un cuervo lo vigila… y él no quiere bajar.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "Pim está no telhado há 20 horas 😳",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Lá embaixo eu sou o que desmaia. Aqui em cima eu sou corajoso.\" — Pim\nPim continua colado no telhado da casinha de gengibre no quintal, um corvo está de olho nele… e ele não quer descer.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "بيم على السقف منذ 20 ساعة 😳",
+    "description": "ماذا تتوقع أن يحدث في الجزء القادم؟ أخبرني في التعليقات.\n\"في الأسفل أنا الذي يُغمى عليه. هنا في الأعلى أنا شجاع.\" — بيم\nبيم ما زال ملتصقًا بسقف بيت الزنجبيل في الحديقة، وغراب يراقبه… وهو لا يريد النزول.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Pim est sur le toit depuis 20 heures 😳",
+    "description": "À ton avis, que se passe-t-il dans la prochaine partie ? Dis-le-moi en commentaire.\n« En bas, c'est moi qui m'évanouis. Là-haut, je suis courageux. » — Pim\nPim est toujours collé sur le toit de la maison en pain d'épices dans le jardin, un corbeau le guette… et il refuse de descendre.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "ピム、屋根の上で20時間😳",
+    "description": "次のパートで何が起こると思う？コメントで教えてね。\n「下だと僕は気絶する係。でもここでは勇敢なんだ。」— ピム\n庭のお菓子の家の屋根にくっついたままのピム。カラスがねらっているのに、本人は下りたがらない。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "핌이 지붕 위에서 20시간째 😳",
+    "description": "다음 편에서 무슨 일이 일어날 것 같나요? 댓글로 알려주세요.\n\"아래에선 난 기절하는 애야. 여기 위에선 용감해.\" — 핌\n핌은 아직도 마당의 진저브레드 하우스 지붕에 붙어 있고, 까마귀가 노리고 있다… 그런데 핌은 내려오기 싫어한다.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Pim sitzt seit 20 Stunden auf dem Dach 😳",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es in die Kommentare.\n„Da unten bin ich der, der umkippt. Hier oben bin ich mutig.\" — Pim\nPim klebt immer noch auf dem Dach des Lebkuchenhauses im Garten, eine Krähe hat ihn im Blick … und er will nicht runter.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 17,
+   "dur": 26,
+   "top": "CROW VS JELLY BEAN",
+   "title": "A Crow Is Hunting the Jelly Bean 😱 #shorts",
+   "description": "Pim is glued to the roof and a crow is hopping closer. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "crow",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Un cuervo va a por la gominola 😱 #shorts",
+     "description": "Pim está pegado al tejado y un cuervo se acerca saltando. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Um corvo está caçando a jujuba 😱 #shorts",
+     "description": "Pim está colado no telhado e um corvo vem chegando. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "غراب يطارد حبة الجيلي 😱 #shorts",
+     "description": "بيم ملتصق بالسقف وغراب يقترب قفزة بعد قفزة. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Un corbeau chasse le bonbon 😱 #shorts",
+     "description": "Pim est collé au toit et un corbeau s'approche en sautillant. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "カラスがジェリービーンズをねらってる😱 #shorts",
+     "description": "屋根にくっついたピムに、カラスがぴょんぴょん近づく。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "까마귀가 젤리빈을 노린다 😱 #shorts",
+     "description": "지붕에 붙은 핌에게 까마귀가 한 발씩 다가온다. 본편: {LONG_URL}"
+    },
+    "de": {
+     "title": "Eine Krähe jagt den Jelly Bean 😱 #shorts",
+     "description": "Pim klebt auf dem Dach, und eine Krähe hüpft immer näher. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 28,
+   "dur": 24,
+   "top": "HE SAID NO",
+   "title": "Pim Said NO to Bup for the First Time 😳 #shorts",
+   "description": "He can finally get off the roof… and he won't. Why? Full episode on the channel: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Pim le dijo NO a Bup por primera vez 😳 #shorts",
+     "description": "Por fin puede bajar del tejado… y no quiere. ¿Por qué? Episodio completo en el canal: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Pim disse NÃO pro Bup pela primeira vez 😳 #shorts",
+     "description": "Ele finalmente pode descer do telhado… e não quer. Por quê? Episódio completo no canal: {LONG_URL}"
+    },
+    "ar": {
+     "title": "بيم قال لا لبوب لأول مرة 😳 #shorts",
+     "description": "أخيرًا يستطيع النزول عن السقف… لكنه لا يريد. لماذا؟ الحلقة كاملة على القناة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Pim a dit NON à Bup pour la première fois 😳 #shorts",
+     "description": "Il peut enfin descendre du toit… et il refuse. Pourquoi ? Épisode complet sur la chaîne : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ピムがはじめてバップに「いやだ」😳 #shorts",
+     "description": "やっと屋根から下りられるのに、下りたくない。なぜ？本編はチャンネルで：{LONG_URL}"
+    },
+    "ko": {
+     "title": "핌이 처음으로 법에게 싫다고 했다 😳 #shorts",
+     "description": "드디어 지붕에서 내려올 수 있는데… 안 내려온다. 왜? 본편은 채널에서: {LONG_URL}"
+    },
+    "de": {
+     "title": "Pim sagt zum ersten Mal NEIN zu Bup 😳 #shorts",
+     "description": "Endlich kann er vom Dach runter … und er will nicht. Warum? Ganze Folge auf dem Kanal: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
