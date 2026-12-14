@@ -1,0 +1,1301 @@
+{
+ "id": "20261214-1-pancake-ceiling",
+ "plot": "On a Saturday morning Max tries to make Grandma a surprise breakfast while she sleeps on the sofa, and every gag goes wrong (his first flip goes up and never comes down, two eggs go in with the shells, a flour explosion turns him white and Dog barks at the 'stranger cat', the recipe's 'pinch of salt' becomes a pinch of Dog, Dog's wagging tail sprays batter on Bird, the second pancake lands on Dog's head as a hat, the last one sets off the smoke alarm); with an empty plate as Grandma wakes up, the first pancake (lost in the cold open) peels off the ceiling and lands perfectly on the plate, while Dog has eaten nine bad pancakes.",
+ "script": {
+  "title": "The Pancake That Never Came Down",
+  "set": {
+   "place": "house",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "pan",
+    "type": "wheel",
+    "color": [
+     0.15,
+     0.15,
+     0.17
+    ],
+    "at": [
+     0.0,
+     7.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.45
+   },
+   {
+    "id": "ceiling",
+    "type": "cake",
+    "color": [
+     0.95,
+     0.75,
+     0.35
+    ],
+    "at": [
+     0.3,
+     7.2,
+     3.2
+    ],
+    "visible": false,
+    "scale": 0.35
+   },
+   {
+    "id": "flour",
+    "type": "box",
+    "color": [
+     0.97,
+     0.97,
+     0.95
+    ],
+    "at": [
+     -1.0,
+     6.8,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.4
+   },
+   {
+    "id": "egg",
+    "type": "ball",
+    "color": [
+     0.98,
+     0.96,
+     0.9
+    ],
+    "at": [
+     1.0,
+     6.8,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.2
+   },
+   {
+    "id": "hat",
+    "type": "cake",
+    "color": [
+     0.9,
+     0.7,
+     0.3
+    ],
+    "at": [
+     5.0,
+     8.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.3
+   },
+   {
+    "id": "burnt",
+    "type": "cake",
+    "color": [
+     0.18,
+     0.12,
+     0.08
+    ],
+    "at": [
+     0.0,
+     7.0,
+     0.2
+    ],
+    "visible": false,
+    "scale": 0.3
+   },
+   {
+    "id": "plate",
+    "type": "wheel",
+    "color": [
+     0.95,
+     0.95,
+     1.0
+    ],
+    "at": [
+     -5.0,
+     8.6,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.35
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Okay. One flip. Easy. Cats are amazing at flipping.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:-0.5,7"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Higher, Max! Flip it like they do on TV!",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2,7.5"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Here we go. Three, two, one... HUP!",
+    "cam": "prop:pan",
+    "do": [
+     [
+      "pan",
+      "spin"
+     ],
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "dog",
+      "to:0.5,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The pancake went up. It did not come down.",
+    "cam": "prop:pan",
+    "do": [
+     [
+      "pan",
+      "bounce"
+     ]
+    ],
+    "text": "WHERE DID IT GO?",
+    "hold": 0.6
+   },
+   {
+    "who": "dog",
+    "say": "Where is it? Did it go to space?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:1,7.5"
+     ],
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Pancakes don't go to space, Dog. It's somewhere. Probably.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I checked the whole room. No pancake. Zero pancake.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:left"
+     ],
+     [
+      "bird",
+      "to:1,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fine. It's gone. We make another one. Breakfast must happen.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "to:-1,7"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It was Saturday. Grandma was sleeping in on the sofa.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Breakfast in bed for Grandma. A surprise. How hard can it be?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "And the bad pancakes? I will take care of those.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "There will be no bad pancakes, Dog. I have a recipe.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:-0.5,7"
+     ]
+    ]
+   },
+   {
+    "cam": "wide",
+    "text": "BREAKFAST PLAN: STEP 1",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:0.5,6"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "The recipe says, 'Add two eggs.' I'll read. You cook.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max added two eggs. The whole eggs. With the shells.",
+    "cam": "prop:egg",
+    "do": [
+     [
+      "egg",
+      "to:max"
+     ],
+     [
+      "egg",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Done. Two eggs. Just like it says.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, you crack them first. The shell isn't the food.",
+    "cam": "two:mouse,max",
+    "do": [
+     [
+      "mouse",
+      "to:0,6.5"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Crunchy pancakes. I love it. I'll take that one.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Shells are good for you. Calcium. I read that somewhere.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Next. 'One cup of flour.' Open the bag gently.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Gently is my middle name. Watch this.",
+    "cam": "prop:flour",
+    "do": [
+     [
+      "max",
+      "to:-1,6.9"
+     ],
+     [
+      "flour",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "cam": "prop:flour",
+    "text": "POOF!",
+    "hold": 0.7,
+    "sfx": "alarm",
+    "do": [
+     [
+      "flour",
+      "spin"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max was white. From his ears to his tail.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Who are you? Max! A stranger cat is in our house!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:3,7.5"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog. It's me. I'm just covered in flour.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:1,7.4"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Nice try, stranger. Max is orange. Everybody knows that.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "He's not wrong. You look like a snowman with whiskers.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, you used the whole bag. The cup was right there.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:0,6.2"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Only one egg left, Max. This bowl has to work.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fine. What's next? I am ready. I am focused.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-0.5,7"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "'Add a pinch of salt.'",
+    "cam": "two:mouse,max",
+    "do": [
+     [
+      "mouse",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max walked over to Dog. And pinched him.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:1.5,7.5"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Ow! Why? What did I do? I'm just sitting here!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "The recipe says a pinch. I don't make the rules.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Salt, Max. A pinch of SALT. Not a pinch of Dog.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Let me help stir. My tail is the fastest spoon in town.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:0.6,7.3"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog's tail went into the bowl. Then Dog got happy.",
+    "cam": "prop:pan",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ],
+     [
+      "pan",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Batter! Batter in my feathers! Stop wagging!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:2,9.5"
+     ],
+     [
+      "bird",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I can't stop! It wags when I'm proud of myself!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Who taught you to mix like a washing machine?",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Half the batter is on the wall. Half is on Bird.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "cam": "wide",
+    "text": "PANCAKE NUMBER TWO",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "max",
+      "to:-0.3,7"
+     ],
+     [
+      "dog",
+      "to:3,7.8"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Okay, this time a tiny flip. A baby flip. Very soft.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The baby flip went sideways. Very soft. Very sideways.",
+    "cam": "prop:pan",
+    "do": [
+     [
+      "pan",
+      "spin"
+     ],
+     [
+      "hat",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It landed right on top of Dog's head.",
+    "cam": "prop:hat",
+    "do": [
+     [
+      "hat",
+      "to:dog"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "dog",
+    "say": "Max? Why is my head warm? Am I breakfast now?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "You look delicious. Honestly, it's a good look for you.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'll keep it. It smells like syrup and success.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Can I have a pancake hat too? I want one.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That was Grandma's pancake, Dog. Give it back.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:2,7.6"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Too late. It's a hat now. Hats are not food.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "hat",
+      "vanish"
+     ],
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max! That's the last bit of batter. One shot. Don't burn it.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I won't burn it. I'll just turn my back for one second.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:grandma"
+     ]
+    ]
+   },
+   {
+    "cam": "prop:burnt",
+    "text": "BEEP! BEEP! BEEP!",
+    "hold": 0.8,
+    "sfx": "alarm",
+    "do": [
+     [
+      "burnt",
+      "show"
+     ],
+     [
+      "pan",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Smoke alarm! Smoke alarm! I'll fan it with my wings!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:0.5,9"
+     ],
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Mmm... is something burning, sweetie?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No, Grandma! It's a candle. A... pancake candle. Go back to sleep.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Oh. Lovely. Wake me when the candle is ready.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The last pancake was black. Black like a hockey puck.",
+    "cam": "prop:burnt",
+    "do": [
+     [
+      "burnt",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'll take care of that one too. That's nine, by the way.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "burnt",
+      "to:dog"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Nine? Dog, I only made three. How are there nine?",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I'm so sorry, Max. Even the smoke alarm feels bad.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No batter. No eggs. No flour. And an empty plate.",
+    "cam": "prop:plate",
+    "do": [
+     [
+      "max",
+      "to:-4.5,8.4"
+     ],
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "We tried, Max. Grandma will understand. Probably.",
+    "cam": "two:mouse,max",
+    "do": [
+     [
+      "mouse",
+      "to:-3.5,7.6"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Good morning, my darlings! I smelled breakfast!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-5.5,9"
+     ],
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Grandma, about breakfast... it's a long story. And a short plate.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:grandma"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then something above them made a tiny sound. Plip.",
+    "cam": "prop:ceiling",
+    "do": [
+     [
+      "ceiling",
+      "show"
+     ],
+     [
+      "all",
+      "look:max"
+     ]
+    ],
+    "text": "PLIP.",
+    "hold": 0.6
+   },
+   {
+    "who": "bird",
+    "say": "Look up! The first pancake! It was on the ceiling all along!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:-4,10"
+     ],
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It peeled off the ceiling. And landed on the plate. Perfectly.",
+    "cam": "prop:ceiling",
+    "do": [
+     [
+      "ceiling",
+      "to:max"
+     ],
+     [
+      "plate",
+      "bounce"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "grandma",
+    "say": "Oh, it's perfect! Golden! Did you make this, Max?",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Yes. It took twenty minutes, one egg, and one ceiling.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Best breakfast in years. Same time next Saturday?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Absolutely not. Next Saturday, we're ordering toast.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I ate nine bad pancakes. I'm full of mistakes. Worth it.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sleep"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Next time: Max tries waffles. The waffle iron is already nervous.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Max Flipped a Pancake. It Never Came Down 🥞",
+  "description": "\"Cats are amazing at flipping. Usually.\" 🐱\nMax tries to surprise Grandma with breakfast in bed. Two eggs go in with the shells, a flour bomb turns him into a 'stranger cat', Dog wears pancake number two as a hat, and the smoke alarm joins in. And where did the first pancake go?\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "pancake fail",
+   "cooking fail",
+   "funny animals",
+   "cat comedy",
+   "dog comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "breakfast fail",
+   "saturday morning"
+  ],
+  "thumb_text": "WHERE DID IT GO?",
+  "thumb_beat": 5,
+  "localizations": {
+   "es": {
+    "title": "Max lanzó un panqueque. Nunca volvió a bajar 🥞",
+    "description": "\"Los gatos somos geniales volteando. Casi siempre.\" 🐱\nMax quiere sorprender a la abuela con el desayuno en la cama. Echa dos huevos con cáscara, una bomba de harina lo convierte en un 'gato desconocido', Dog lleva el segundo panqueque como sombrero y la alarma de humo se une a la fiesta. ¿Y dónde está el primer panqueque?\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "Max virou uma panqueca. Ela nunca caiu 🥞",
+    "description": "\"Gatos são ótimos em virar panquecas. Quase sempre.\" 🐱\nMax quer surpreender a vovó com café da manhã na cama. Dois ovos entram com casca, uma bomba de farinha o transforma num 'gato estranho', o Dog usa a segunda panqueca como chapéu e o alarme de fumaça entra na festa. E onde foi parar a primeira panqueca?\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "ماكس قلب فطيرة… ولم تنزل أبدًا 🥞",
+    "description": "\"القطط بارعة في قلب الفطائر. غالبًا.\" 🐱\nيريد ماكس أن يفاجئ الجدة بفطور في السرير. بيضتان بقشرهما، وقنبلة طحين تحوّله إلى \"قط غريب\"، وDog يلبس الفطيرة الثانية كقبعة، وجهاز إنذار الدخان ينضم إلى الحفلة. لكن أين ذهبت الفطيرة الأولى؟\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "Max a fait sauter une crêpe. Elle n'est jamais retombée 🥞",
+    "description": "\"Les chats sont doués pour faire sauter les crêpes. En général.\" 🐱\nMax veut faire une surprise à Mamie : le petit-déjeuner au lit. Deux œufs avec la coquille, une bombe de farine le transforme en 'chat inconnu', Dog porte la deuxième crêpe comme un chapeau et le détecteur de fumée s'en mêle. Mais où est passée la première crêpe ?\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "マックスがパンケーキをひっくり返したら…落ちてこない 🥞",
+    "description": "「ネコはひっくり返すのが得意なんだ。たぶん。」🐱\nおばあちゃんにベッドで朝ごはんをサプライズしたいマックス。卵は殻ごと、小麦粉が爆発して「知らないネコ」に、2枚目のパンケーキはDogの帽子に、そして火災報知器まで鳴り出す。でも1枚目のパンケーキはどこへ？\n#MaxTheCuriousCat #ネコと犬 #おもしろペット"
+   },
+   "ko": {
+    "title": "맥스가 팬케이크를 뒤집었다. 다시 안 내려왔다 🥞",
+    "description": "\"고양이는 뒤집기 천재야. 보통은.\" 🐱\n맥스는 할머니께 침대 아침식사를 깜짝 선물하려 한다. 달걀은 껍질째, 밀가루 폭탄에 '낯선 고양이'가 되고, 두 번째 팬케이크는 Dog의 모자가 되고, 화재경보기까지 울린다. 그런데 첫 번째 팬케이크는 어디로 갔을까?\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "Max warf einen Pfannkuchen hoch. Er kam nie runter 🥞",
+    "description": "\"Katzen können super Pfannkuchen wenden. Meistens.\" 🐱\nMax will Oma mit Frühstück im Bett überraschen. Zwei Eier landen mit Schale im Teig, eine Mehlbombe macht ihn zur 'fremden Katze', Dog trägt Pfannkuchen Nummer zwei als Hut, und der Rauchmelder macht auch mit. Aber wo ist der erste Pfannkuchen?\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 19,
+   "dur": 20,
+   "top": "WHO IS THIS CAT?",
+   "title": "Dog Doesn't Recognize Max Covered in Flour 😭 #shorts",
+   "description": "One cup of flour. He used the whole bag. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "cat and dog",
+    "cooking fail"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Dog no reconoce a Max cubierto de harina 😭 #shorts",
+     "description": "Una taza de harina. Usó la bolsa entera. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Dog não reconhece o Max coberto de farinha 😭 #shorts",
+     "description": "Uma xícara de farinha. Ele usou o saco inteiro. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "Dog لا يعرف ماكس وهو مغطى بالطحين 😭 #shorts",
+     "description": "كوب طحين واحد. استخدم الكيس كله. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Dog ne reconnaît pas Max couvert de farine 😭 #shorts",
+     "description": "Une tasse de farine. Il a vidé tout le sac. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "小麦粉まみれのマックスに気づかないDog 😭 #shorts",
+     "description": "小麦粉はカップ1杯。袋ごと使った。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "밀가루 범벅 맥스를 못 알아보는 Dog 😭 #shorts",
+     "description": "밀가루 한 컵. 한 봉지를 다 썼다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Dog erkennt Max voller Mehl nicht 😭 #shorts",
+     "description": "Eine Tasse Mehl. Er nahm die ganze Tüte. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 42,
+   "dur": 20,
+   "top": "A BABY FLIP",
+   "title": "The Pancake Landed on Dog's Head 🥞 #shorts",
+   "description": "Hats are not food. Apparently. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny dog",
+    "cat and dog",
+    "pancake fail"
+   ],
+   "localizations": {
+    "es": {
+     "title": "El panqueque cayó en la cabeza de Dog 🥞 #shorts",
+     "description": "Los sombreros no son comida. Al parecer. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "A panqueca caiu na cabeça do Dog 🥞 #shorts",
+     "description": "Chapéu não é comida. Pelo visto. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "الفطيرة سقطت على رأس Dog 🥞 #shorts",
+     "description": "القبعات ليست طعامًا. على ما يبدو. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "La crêpe a atterri sur la tête de Dog 🥞 #shorts",
+     "description": "Un chapeau, ça ne se mange pas. Apparemment. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "パンケーキがDogの頭に着地 🥞 #shorts",
+     "description": "帽子は食べ物じゃない。らしい。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "팬케이크가 Dog 머리 위에 착지 🥞 #shorts",
+     "description": "모자는 음식이 아니다. 아마도. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Der Pfannkuchen landete auf Dogs Kopf 🥞 #shorts",
+     "description": "Hüte sind kein Essen. Angeblich. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
