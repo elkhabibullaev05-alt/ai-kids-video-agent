@@ -1,0 +1,1325 @@
+{
+ "id": "20261215-1-carol-not-one-sound",
+ "plot": "On caroling night Max wants the blue house's cookie basket and makes Dog a 'mouth only' singer, but they sing to an empty house until the motion light clicks off, Dog's silent face wins all the cookies, and Max's solo squeaks; at the last house the high note falls, Dog's scarf slips, he howls, and every dog on the street howls back into a street-wide choir that Max ends up conducting, so the basket goes to the singer in the red scarf: Dog.",
+ "script": {
+  "title": "Not One Sound, Dog",
+  "set": {
+   "place": "snow",
+   "time": "sunset"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "book",
+    "type": "box",
+    "color": [
+     0.8,
+     0.1,
+     0.15
+    ],
+    "at": [
+     0.5,
+     6.2,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "light",
+    "type": "star",
+    "color": "gold",
+    "at": [
+     0.0,
+     11.0,
+     2.2
+    ],
+    "visible": false,
+    "scale": 0.4
+   },
+   {
+    "id": "cookies",
+    "type": "cake",
+    "color": [
+     0.6,
+     0.38,
+     0.18
+    ],
+    "at": [
+     0.6,
+     9.6,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.3
+   },
+   {
+    "id": "basket",
+    "type": "gift",
+    "color": [
+     0.85,
+     0.15,
+     0.2
+    ],
+    "at": [
+     0.0,
+     10.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.5
+   }
+  ],
+  "beats": [
+   {
+    "who": "dog",
+    "say": "Silent niiight! Holy niiight! AWOOOOOO!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:1,7.5"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog! Shh! It's 'Silent Night'! Not 'Loud Night'!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:0,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "One song. Can you stay quiet for ONE song?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-0.5,6.8"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Quiet? While I'm singing? That's not how singing works, Max.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "cam": "wide",
+    "text": "CAN MAX KEEP DOG QUIET?",
+    "hold": 1.0,
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:1,6"
+     ],
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:2,9.5"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "Caroling night. Five houses. One prize at the very end.",
+    "cam": "two:mouse,bird",
+    "do": [
+     [
+      "book",
+      "show"
+     ],
+     [
+      "book",
+      "to:mouse"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "The best carolers win the cookie basket from the blue house.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "A whole basket of cookies. We need one perfect song.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "So, Dog. You're our 'mouth only' singer. Mouth open. No sound.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:1,7.2"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "But every dog on this street knows my howl. They'll miss it.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "They'll survive. Mouth only. Not. One. Sound.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog opened his mouth very wide. No sound. Very, very wide.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "He looks like he's yawning at a ghost. I love it.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "cam": "wide",
+    "text": "HOUSE NUMBER ONE",
+    "hold": 0.9,
+    "do": [
+     [
+      "max",
+      "to:-1,8"
+     ],
+     [
+      "dog",
+      "to:2,8.5"
+     ],
+     [
+      "light",
+      "show"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "They stood under the porch light. Max pressed the doorbell.",
+    "cam": "prop:light",
+    "do": [
+     [
+      "light",
+      "bounce"
+     ],
+     [
+      "max",
+      "to:0,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Ready? Big smiles. One, two, three... Fa la la la la!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, that's 'Jingle Bells'. There is no 'fa la la' in it.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Only 'fa la la'. It fits every song if you believe.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "They sang the whole song. Nobody opened the door.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "sad"
+     ],
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then they stood so still, the porch light turned off.",
+    "cam": "prop:light",
+    "do": [
+     [
+      "light",
+      "vanish"
+     ]
+    ],
+    "text": "CLICK.",
+    "hold": 0.6
+   },
+   {
+    "who": "bird",
+    "say": "It's a motion light! Somebody move! Wave! Dance! Anything!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:1,10"
+     ],
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max waved. Dog wiggled. Mouse did a tiny jumping jack.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "dog",
+      "spin"
+     ],
+     [
+      "mouse",
+      "jump"
+     ],
+     [
+      "light",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "We're not caroling anymore. We're doing aerobics for an empty house.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Nobody's home. We sang to a light bulb. Next house!",
+    "cam": "two:max,mouse",
+    "do": [
+     [
+      "max",
+      "to:-2,7.5"
+     ]
+    ]
+   },
+   {
+    "cam": "wide",
+    "text": "IT'S GETTING COLDER",
+    "hold": 0.9,
+    "do": [
+     [
+      "dog",
+      "to:3,8"
+     ],
+     [
+      "mouse",
+      "to:0,7"
+     ],
+     [
+      "bird",
+      "to:1,9.6"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "bird",
+    "say": "My beak is frozen. My high note is stuck inside.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "My whiskers are icicles. If I sneeze, they'll snap off.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Three houses left and zero cookies. That basket is slipping away!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Stand behind my tail. I'll wag. Like a little heater.",
+    "cam": "two:dog,mouse",
+    "do": [
+     [
+      "dog",
+      "to:1,7.6"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog wagged so hard, he pushed everyone into the snowbank.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ],
+     [
+      "max",
+      "to:-3,6.5"
+     ],
+     [
+      "mouse",
+      "to:-1,6"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "mouse",
+    "say": "Warm, he said. Like a heater, he said.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "At house number two, a lady opened the door. She saw Dog.",
+    "cam": "prop:light",
+    "do": [
+     [
+      "light",
+      "bounce"
+     ],
+     [
+      "max",
+      "to:0,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog was singing 'mouth only'. His eyebrows were doing the whole song.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fa la la... la la... why is she only looking at you?",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "turn:dog"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She gave Dog three cookies. Max got a pat on the head.",
+    "cam": "prop:cookies",
+    "do": [
+     [
+      "cookies",
+      "show"
+     ],
+     [
+      "cookies",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "She said I'm 'very expressive'. I didn't even make a sound!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I sang my heart out. I got a pat. Like a doorknob.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Two more houses were dark. Only the blue house is left!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "cam": "wide",
+    "text": "THE BLUE HOUSE",
+    "hold": 0.9,
+    "do": [
+     [
+      "max",
+      "to:-1,8"
+     ],
+     [
+      "dog",
+      "to:2.5,8.4"
+     ],
+     [
+      "cookies",
+      "vanish"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "max",
+    "say": "New plan. I sing a solo. A beautiful, perfect solo.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Practice first, superstar. Let's hear the big high note.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:1.5,9.8"
+     ],
+     [
+      "bird",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max took a deep breath. He reached for the high note.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "cam": "close:max",
+    "text": "SQUEAK!",
+    "hold": 0.6,
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "mouse",
+    "say": "That was a mouse note. I know mouse notes. That was one.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "My voice is just cold. It's warming up. Give it a minute.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Let me lead! I'm a bird! Singing is my whole job!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:0.5,10"
+     ],
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bird sang the entire song in four seconds. Then bowed.",
+    "cam": "two:bird,mouse",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ],
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Was that a song or a sneeze? I blinked and missed it.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Slow. Together. And Dog... not one single sound.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:1,7.8"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Not one sound. Mouth only. My mouth is ready.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max wrapped his red scarf around Dog's mouth. Just in case.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:2,8"
+     ],
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Mmmf. Mmmf mmf. Mmmf.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "One song. One chance. If Dog howls, the basket is gone.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:0,8"
+     ],
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "cam": "wide",
+    "text": "ONE SONG. ONE CHANCE.",
+    "hold": 1.0,
+    "do": [
+     [
+      "light",
+      "show"
+     ],
+     [
+      "light",
+      "bounce"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "The blue door opened. The whole street was quiet.",
+    "cam": "prop:light",
+    "do": [
+     [
+      "light",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fa la la la la... la la la la...",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Here comes the high note! Everybody, up, up, up!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max squeaked. Bird coughed. Mouse ran out of breath.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "shake"
+     ],
+     [
+      "bird",
+      "shake"
+     ],
+     [
+      "mouse",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The high note was falling. Nobody could catch it.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And then the scarf slipped off Dog's nose.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "cam": "two:dog,max",
+    "text": "AWOOOOOOOO!",
+    "hold": 1.0,
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "max",
+    "say": "No, no, no, Dog! Not now! Not the big one!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:1.6,8"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then, from a house down the street... another howl.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:dog"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And another. And another. Every dog on the street was howling.",
+    "cam": "prop:light",
+    "do": [
+     [
+      "light",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "They know his howl! He told us! They're singing back!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:0,10.5"
+     ],
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Porch lights clicked on, one by one, all down the street.",
+    "cam": "prop:light",
+    "do": [
+     [
+      "light",
+      "bounce"
+     ]
+    ],
+    "text": "CLICK. CLICK. CLICK.",
+    "hold": 0.6
+   },
+   {
+    "who": "mouse",
+    "say": "Max! People are coming outside! They're filming! They're clapping!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'm still mouth only! The other dogs are doing the sound!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Max did the only thing he could. He conducted.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ],
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Left side, softer! Big dog on the right, wait... NOW!",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The lady from the blue house brought out the cookie basket.",
+    "cam": "prop:basket",
+    "do": [
+     [
+      "basket",
+      "show"
+     ],
+     [
+      "basket",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She gave it to the singer in the red scarf.",
+    "cam": "prop:basket",
+    "do": [
+     [
+      "basket",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Wait. That's MY scarf. I'm the one with the scarf!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'll share. One for Mouse, one for Bird, big one for Max.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "basket",
+      "bounce"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Fine. You can howl. But only on the high notes.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Every note is a high note if you believe, Max.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ],
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Next time: New Year's Eve. Dog already practiced the countdown. Loudly.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Can Max Keep Dog Quiet for One Christmas Song? 🎶",
+  "description": "\"I asked for ONE quiet song. Just one.\" 🐱\nIt's caroling night and the best singers win the cookie basket from the blue house. Max only knows 'fa la la', the porch lights keep turning off, and Dog is not allowed to make a single sound. What could go wrong on the very last high note?\n#MaxTheCuriousCat #CatAndDog #ChristmasCarols",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "christmas carols",
+   "caroling fail",
+   "funny animals",
+   "cat comedy",
+   "dog howling",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "christmas comedy",
+   "winter night"
+  ],
+  "thumb_text": "NOT ONE SOUND!",
+  "thumb_beat": 10,
+  "localizations": {
+   "es": {
+    "title": "¿Puede Max callar a Dog durante un villancico? 🎶",
+    "description": "\"Pedí UNA canción en silencio. Solo una.\" 🐱\nEs la noche de villancicos y los mejores cantantes ganan la cesta de galletas de la casa azul. Max solo sabe 'fa la la', las luces del porche se apagan solas y Dog no puede hacer ni un ruido. ¿Qué puede salir mal en la última nota alta?\n#MaxTheCuriousCat #GatoYPerro #Villancicos"
+   },
+   "pt": {
+    "title": "Max consegue deixar o Dog quieto por uma canção? 🎶",
+    "description": "\"Eu pedi UMA música em silêncio. Só uma.\" 🐱\nÉ noite de cantar de porta em porta e os melhores cantores ganham a cesta de biscoitos da casa azul. Max só sabe 'fa la la', as luzes da varanda ficam apagando e o Dog não pode fazer nenhum som. O que pode dar errado na última nota aguda?\n#MaxTheCuriousCat #GatoECachorro #CançõesDeNatal"
+   },
+   "ar": {
+    "title": "هل يستطيع ماكس إسكات Dog طوال أغنية عيد ميلاد؟ 🎶",
+    "description": "\"طلبت أغنية واحدة هادئة. واحدة فقط.\" 🐱\nإنها ليلة الترانيم، وأفضل المغنين يفوزون بسلة البسكويت من البيت الأزرق. ماكس لا يعرف إلا \"فا لا لا\"، وأضواء الشرفة تنطفئ وحدها، وDog ممنوع من إصدار أي صوت. ما الذي قد يحدث عند النغمة العالية الأخيرة؟\n#MaxTheCuriousCat #قط_وكلب #ترانيم_الميلاد"
+   },
+   "fr": {
+    "title": "Max peut-il faire taire Dog pendant un chant de Noël ? 🎶",
+    "description": "\"J'ai demandé UNE chanson silencieuse. Une seule.\" 🐱\nC'est le soir des chants de Noël et les meilleurs chanteurs gagnent le panier de biscuits de la maison bleue. Max ne connaît que 'fa la la', les lumières du porche s'éteignent toutes seules et Dog n'a pas le droit de faire le moindre bruit. Qu'est-ce qui pourrait mal tourner sur la dernière note aiguë ?\n#MaxTheCuriousCat #ChatEtChien #ChantsDeNoël"
+   },
+   "ja": {
+    "title": "マックスはクリスマスの歌1曲のあいだDogを黙らせられる？🎶",
+    "description": "「静かな歌を1曲だけって言ったのに。1曲だけ。」🐱\n今夜はキャロルの夜。いちばん上手に歌ったチームが青い家のクッキーバスケットをもらえる。マックスが知ってるのは「ファラララ」だけ、玄関のライトは勝手に消えるし、Dogは声を出すのが禁止。最後の高い音で何が起きる？\n#MaxTheCuriousCat #ネコとイヌ #クリスマスキャロル"
+   },
+   "ko": {
+    "title": "맥스는 캐럴 한 곡 동안 Dog를 조용히 시킬 수 있을까? 🎶",
+    "description": "\"조용한 노래 딱 한 곡만 부탁했어. 딱 한 곡.\" 🐱\n오늘은 캐럴의 밤. 가장 잘 부른 팀이 파란 집의 쿠키 바구니를 받는다. 맥스는 '파라라'밖에 모르고, 현관 불은 자꾸 꺼지고, Dog는 소리를 하나도 내면 안 된다. 마지막 높은 음에서 무슨 일이 생길까?\n#MaxTheCuriousCat #고양이와강아지 #크리스마스캐럴"
+   },
+   "de": {
+    "title": "Kann Max Dog für ein Weihnachtslied leise halten? 🎶",
+    "description": "\"Ich wollte EIN leises Lied. Nur eins.\" 🐱\nEs ist Weihnachtssingen, und die besten Sänger gewinnen den Keksskorb vom blauen Haus. Max kennt nur 'fa la la', die Verandalichter gehen ständig aus, und Dog darf keinen einzigen Ton machen. Was kann beim allerletzten hohen Ton schon schiefgehen?\n#MaxTheCuriousCat #KatzeUndHund #Weihnachtslieder"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 14,
+   "dur": 20,
+   "top": "SINGING TO NOBODY",
+   "title": "They Sang So Still the Porch Light Gave Up 💡 #shorts",
+   "description": "Nobody was home. Then the motion light clicked off. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "cat and dog",
+    "christmas carols"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Cantaron tan quietos que la luz del porche se rindió 💡 #shorts",
+     "description": "No había nadie. Luego la luz con sensor se apagó. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Cantaram tão parados que a luz da varanda desistiu 💡 #shorts",
+     "description": "Não tinha ninguém em casa. Aí a luz com sensor apagou. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "غنّوا بلا حركة حتى استسلم ضوء الشرفة 💡 #shorts",
+     "description": "لم يكن أحد في البيت. ثم انطفأ ضوء الحركة. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Ils chantaient si immobiles que la lumière a abandonné 💡 #shorts",
+     "description": "Personne à la maison. Puis la lampe à détecteur s'est éteinte. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "じっと歌いすぎて玄関のライトがあきらめた 💡 #shorts",
+     "description": "だれもいなかった。そしてセンサーライトがカチッと消えた。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "너무 가만히 노래해서 현관 불이 포기했다 💡 #shorts",
+     "description": "집에 아무도 없었다. 그리고 센서등이 딸깍 꺼졌다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "So still gesungen, dass das Verandalicht aufgab 💡 #shorts",
+     "description": "Niemand war zu Hause. Dann ging das Bewegungslicht aus. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 39,
+   "dur": 20,
+   "top": "THE BIG HIGH NOTE…",
+   "title": "Cat Goes for the High Note… Squeak 😭 #shorts",
+   "description": "One deep breath. One high note. One squeak. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "cat and dog",
+    "singing fail"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Un gato va por la nota alta… Squeak 😭 #shorts",
+     "description": "Una respiración. Una nota alta. Un chillido. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Gato tenta a nota aguda… Squeak 😭 #shorts",
+     "description": "Uma respiração. Uma nota aguda. Um guincho. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "قط يحاول النغمة العالية… صرير 😭 #shorts",
+     "description": "نفس عميق. نغمة عالية. صرير واحد. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Un chat tente la note aiguë… Couic 😭 #shorts",
+     "description": "Une grande inspiration. Une note aiguë. Un couic. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ネコが高い音に挑戦…チュッ 😭 #shorts",
+     "description": "深呼吸ひとつ。高い音ひとつ。チュッとひとつ。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "고양이가 고음에 도전… 찍 😭 #shorts",
+     "description": "깊은 숨 한 번. 고음 한 번. 찍 한 번. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Katze versucht den hohen Ton… Quietsch 😭 #shorts",
+     "description": "Einmal tief Luft holen. Ein hoher Ton. Ein Quietscher. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
