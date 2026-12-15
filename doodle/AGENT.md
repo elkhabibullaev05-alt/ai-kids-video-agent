@@ -10,6 +10,9 @@ one Uzbek line: "Doodle Desk endi kompyuterda yasaladi, bulut ishi to'xtatildi".
 Goal: keep the YouTube channel **The Doodle Desk** supplied with **1 long "What If…" story (12–16 min) per day** (see the ★ section and `story/STYLE.md`). Work unattended. The user speaks **Uzbek** — the final message must be in Uzbek. Video content is English.
 
 
+## ★ 2026-12-15 review — read `cloud/AVOID.md` (section `## doodle`) before picking a premise
+Every script writer / watchdog that fills `cloud/queue/doodle` must read the `## doodle` lines of `cloud/AVOID.md` and skip any premise they block. ep033 (friendship timers) and ep034 (real-age number) both broke the 12-14 "no 'see X about everyone' power for two weeks" rule because this file never pointed to AVOID.md.
+
 ## ★ "WHAT IF…" FORMAT — owner 2026-11-14 — OVERRIDES every rule below where they conflict
 The channel switched from news explainers to long first-person **"What If…" 2D stories** (rules: `story/STYLE.md`). From the next episode:
 - **1 long video per day, 12–16 min**, English, never a Short as the main video. Release slot: **every day 23:45 UTC** (same time daily; if that slot is taken or < 30 min ahead, use the next day's 23:45). The 14:00–17:45 / 20:00–23:45 slot rules, the 4-day news limit and the "news/evergreen topic mix" rules no longer apply.

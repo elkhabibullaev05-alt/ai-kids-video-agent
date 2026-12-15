@@ -374,7 +374,14 @@ def pick_themes(titles, home, n, rng=random, skip=()):
     # Keep the order above, but move a theme that shares a key word ("jump", "car", "water"...) with the
     # newest titles or with a theme already picked in this run behind the others. Nothing is dropped.
     gen = {"fails", "fail", "physics", "funny", "the", "and", "of", "moments", "best"}
-    kw = lambda s: {w.rstrip("s") for w in _norm(s).split() if w not in gen}
+    # 2026-12-15 review: Physics Rank posted Snow Roof Slide, Ski Jump, Ice Fishing and Snow Plow inside 22 h (one
+    # winter look, no shared word). Words of one look also count as a shared tag.
+    look = {"snow": "#winter", "ski": "#winter", "ice": "#winter", "icy": "#winter", "sled": "#winter",
+            "sledding": "#winter", "frozen": "#winter", "snowboard": "#winter", "snowball": "#winter", "snowman": "#winter", "plow": "#winter",
+            "skating": "#winter", "hockey": "#winter", "winter": "#winter", "jump": "#air", "trampoline": "#air",
+            "diving": "#air", "dive": "#air", "cliff": "#air", "bungee": "#air"}
+    kw = lambda s: {x for w in _norm(s).split() if w not in gen for x in (w.rstrip("s"), look.get(w.rstrip("s")))
+                    if x}
     seen = set()
     # 2026-11-21 review: titles are newest first; 5 titles = 1 day on Physics Rank, so 'Ski Jump' came back 2 days after
     # 'Long Jump'/'Box Jump' (AVOID.md 11-19 said no jump theme until 11-26). Look at ~3 days of Shorts.

@@ -80,10 +80,17 @@ def main():
     # newest 6 titles (~1 day) is tried after the others (stable, so the rotation order is kept otherwise).
     sig = {"players": ["playing"], "climber": ["climber", "gained", "blowing up"], "losers": ["dying", "lost"],
            "visits": ["visits"], "guess": ["guess"], "versus": ["vs"]}
-    if not a.formats:
-        order.sort(key=lambda f: any(titles.recently(w, n=6) for w in sig.get(f, [])))
+    # 2026-12-15 review: 'players' made 5 of 8 Shorts in rbx079-082 and '<N> Playing Right Now?!' ran 12-16 00:45 and
+    # 20:45 — with 6 Shorts/day every format is 'recent', so the yes/no sort above changed nothing and the order was
+    # only computed once per run. Now: fewest hits in the newest 6 titles first, re-ranked before every Short.
+    def hits(f):
+        return sum(1 for u in titles.recent[:6] for w in sig.get(f, []) if " " + rbx_text.norm(w) + " " in " " + u + " ")
+    left = list(order)
     k = 1
-    for f in order:
+    while left:
+        if not a.formats:
+            left.sort(key=hits)  # stable: rotation order breaks ties
+        f = left.pop(0)
         if k > n_short:
             break
         try:
