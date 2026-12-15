@@ -297,6 +297,22 @@ PHYSICS_THEMES = [
     ("Giant Swing Fails", "giant swing ride fail", ["giant swing"]),
     ("Ice Fishing Fails", "ice fishing fail funny", ["ice fishing"]),
     ("Waterskiing Fails", "water skiing fail funny", ["water ski", "waterski", "skiing"]),
+    # 2026-12-15 daily watchdog: Physics Rank maker failed again 12-14 23:00 UTC ("themes with <5 CC clips 5", 0 Shorts;
+    # only ~1 day of Shorts booked). Another batch of non-winter, physics-explainable themes Funny Rank does not use.
+    ("Rollerblade Fails", "rollerblade fail funny", ["rollerblade", "inline skate"]),
+    ("Moving Furniture Fails", "moving furniture fail funny", ["furniture", "couch", "sofa"]),
+    ("Hurdle Fails", "hurdle fail funny", ["hurdle"]),
+    ("Pallet Jack Fails", "pallet jack fail", ["pallet"]),
+    ("Rope Bridge Fails", "rope bridge fail funny", ["rope bridge", "bridge"]),
+    ("Mud Run Fails", "mud run obstacle fail funny", ["mud run", "obstacle"]),
+    ("Cannonball Splash Fails", "cannonball jump pool fail", ["cannonball"]),
+    ("Javelin Fails", "javelin throw fail", ["javelin"]),
+    ("Golf Cart Fails", "golf cart fail funny", ["golf cart"]),
+    ("Bumper Car Fails", "bumper car crash funny", ["bumper car"]),
+    ("Rope Climb Fails", "rope climb fail funny", ["rope climb"]),
+    ("Balance Beam Fails", "balance beam fail funny", ["balance beam", "beam"]),
+    ("Limbo Fails", "limbo fail funny", ["limbo"]),
+    ("Mattress Slide Fails", "mattress stairs slide fail", ["mattress"]),
 ]
 if os.environ.get("FR_THEMES") == "physics":
     THEMES = PHYSICS_THEMES
