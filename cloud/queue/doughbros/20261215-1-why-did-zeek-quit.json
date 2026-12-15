@@ -1,0 +1,1038 @@
+{
+ "id": "20261215-1-why-did-zeek-quit",
+ "plot": "Right after dinner Bup pops out of Dad's last dumpling, slams into Zeek and snaps his glasses in two; Zeek, already hurt by his burst thick-dough idea, quits science and feels his way through the dark to the pepper mill at the table's edge; Lolly's icing glue doesn't hold, Zeek's heel slips over the edge, and Pim pokes a finger through the frame — the glass fell out weeks ago (Bup noticed no glass bits), so Zeek has been seeing fine all along; he looks down, sees the floor, jumps back and rejoins the team, until his new pink frames spot a red camera light blinking on the kitchen shelf.",
+ "script": {
+  "title": "Why Did Zeek Quit Everything?",
+  "set": {
+   "place": "table",
+   "time": "night"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "dumpling",
+    "type": "ball",
+    "color": [
+     0.96,
+     0.93,
+     0.85
+    ],
+    "on": null,
+    "at": [
+     -1,
+     13,
+     0.3
+    ],
+    "visible": true,
+    "scale": 0.6
+   },
+   {
+    "id": "glassl",
+    "type": "wheel",
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "on": null,
+    "at": [
+     2,
+     11,
+     0.05
+    ],
+    "visible": true,
+    "scale": 0.3
+   },
+   {
+    "id": "glassr",
+    "type": "wheel",
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "on": null,
+    "at": [
+     2.6,
+     11.2,
+     0.05
+    ],
+    "visible": true,
+    "scale": 0.3
+   },
+   {
+    "id": "mill",
+    "type": "cone",
+    "color": [
+     0.3,
+     0.2,
+     0.14
+    ],
+    "on": null,
+    "at": [
+     8,
+     14,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.2
+   },
+   {
+    "id": "icing",
+    "type": "box",
+    "color": [
+     1.0,
+     0.55,
+     0.75
+    ],
+    "on": null,
+    "at": [
+     -3,
+     12,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.4
+   },
+   {
+    "id": "camlight",
+    "type": "ball",
+    "color": "red",
+    "on": null,
+    "at": [
+     -7,
+     17,
+     3.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   }
+  ],
+  "beats": [
+   {
+    "who": "bup",
+    "say": "Dad's chopsticks are lifting me! Get me out of this dumpling!",
+    "cam": "two:bup,zeek",
+    "do": [
+     [
+      "bup",
+      "to:-1,12"
+     ],
+     [
+      "zeek",
+      "to:2,11"
+     ],
+     [
+      "dumpling",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Hold still, Bup! I'm coming! Don't wiggle toward the plate edge!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:0,11"
+     ],
+     [
+      "dumpling",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "BUP POPS OUT!",
+    "cam": "prop:dumpling",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "dumpling",
+      "spin"
+     ],
+     [
+      "bup",
+      "to:2,11"
+     ],
+     [
+      "lolly",
+      "to:-4,11"
+     ],
+     [
+      "pim",
+      "to:-6,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "overhead",
+    "do": [
+     [
+      "crispy",
+      "to:7,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup shoots out of the skin, bounces once, and slams into Zeek.",
+    "cam": "two:bup,zeek",
+    "do": [
+     [
+      "bup",
+      "to:1,11"
+     ],
+     [
+      "zeek",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "text": "CRACK.",
+    "cam": "prop:glassl",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "glassl",
+      "bounce"
+     ],
+     [
+      "glassr",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "My glasses! Two pieces! I can't see anything. Nothing!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mia points: 'Daddy, the dumpling had a face!' Dad just laughs.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:bup"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He puts the funny bread back on the table. Lights off. Bedtime.",
+    "cam": "prop:dumpling",
+    "do": [
+     [
+      "dumpling",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Zeek, sweetie, it's okay. Icing fixes everything. I'll glue them.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:-2,12"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "No. No glasses, no numbers. No numbers, no Zeek.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "My thick dough burst today. Now this. I quit science.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "text": "ZEEK QUITS?!",
+    "cam": "two:lolly,bup",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "all",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "This is my fault. I flew out of a dumpling into his face.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "To be f-fair, nobody plans to fly out of a dumpling.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-3,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup picks up the two broken halves. Something about them is strange.",
+    "cam": "prop:glassl",
+    "do": [
+     [
+      "bup",
+      "to:2,12"
+     ],
+     [
+      "glassl",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Funny. Two plastic halves. But no glass bits anywhere on the table.",
+    "cam": "two:bup,pim",
+    "do": [
+     [
+      "pim",
+      "to:0,12"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "M-maybe the glass ran away. I would run away too.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Zeek feels his way along the table, alone, into the dark.",
+    "cam": "wide",
+    "do": [
+     [
+      "zeek",
+      "to:5,13"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Where is he going? He can't even see his own feet!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "The pepper mill. Where I go when I want to be alone.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:6,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The tall pepper mill stands at the very edge of the table.",
+    "cam": "prop:mill",
+    "do": [
+     [
+      "mill",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "If he can't see the edge, he walks right off it.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:3,12"
+     ]
+    ]
+   },
+   {
+    "text": "ONE STEP FROM THE EDGE",
+    "cam": "prop:mill",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "zeek",
+      "to:6,13"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Don't follow me. I'll just bump into you. Like a useless rock.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Hey. Some of us are rocks. We're not useless.",
+    "cam": "two:zeek,crispy",
+    "do": [
+     [
+      "crispy",
+      "to:7,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Crispy sits beside him, glowing just enough to light the edge.",
+    "cam": "overhead",
+    "do": [
+     [
+      "crispy",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Okay. One try. Lolly, glue the glasses back together.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "lolly",
+      "to:4,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly squeezes pink icing on the crack. Presses. Holds. Counts to ten.",
+    "cam": "prop:icing",
+    "do": [
+     [
+      "icing",
+      "bounce"
+     ],
+     [
+      "glassl",
+      "to:lolly"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She lets go. The halves slide apart. Wet icing won't hold.",
+    "cam": "prop:glassl",
+    "do": [
+     [
+      "glassl",
+      "spin"
+     ],
+     [
+      "glassr",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Fine. Then he wears them sticky. I'm not losing my brother.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Glued or not, I'd see nothing. It's over. Goodbye, team.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:7,14"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Zeek steps back. His heel slides over the edge of the table.",
+    "cam": "prop:mill",
+    "do": [
+     [
+      "mill",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Zeek, stop! One more step and you're on the floor!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:5,13"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "How would you know where I am? I can't see!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "W-wait. If they cracked weeks ago, where did the glass go?",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:3,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim lifts one half of the glasses and pokes his finger right through.",
+    "cam": "prop:glassl",
+    "do": [
+     [
+      "glassl",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "THERE'S NO GLASS!",
+    "cam": "close:pim",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "No glass, Zeek. Just a hole. You've been seeing through holes!",
+    "cam": "two:pim,bup",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "The glass fell out weeks ago. Zeek, look down. What do you see?",
+    "cam": "close:bup",
+    "do": [
+     [
+      "all",
+      "look:zeek"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Zeek looks down. The kitchen floor. Very far. Very clear.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "The floor! I see the floor! Why am I standing here?!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:5,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He leaps back to the middle of the table and hugs Crispy.",
+    "cam": "two:zeek,crispy",
+    "do": [
+     [
+      "zeek",
+      "to:3,11"
+     ],
+     [
+      "crispy",
+      "to:4,11"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "You read Grandpa's recipe card today. Without any glass at all.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "I counted seven dumplings. I measured the dough. All by myself.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "So the numbers were never in the glasses. They're in here.",
+    "cam": "two:zeek,lolly",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Told you. Smart rocks and smart triangles. Not useless.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly glues the empty frames with icing anyway. For style.",
+    "cam": "prop:icing",
+    "do": [
+     [
+      "icing",
+      "bounce"
+     ],
+     [
+      "glassl",
+      "to:zeek"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "My calculations say I need you more than I need glass.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Welcome back, Professor. And sorry for flying into your face.",
+    "cam": "two:bup,zeek",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Next time you fly, Bup, p-please aim at Mr. Pot.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Everyone laughs. Then Zeek, in his sticky pink frames, looks up.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "On the top kitchen shelf, a tiny red light is blinking.",
+    "cam": "prop:camlight",
+    "do": [
+     [
+      "camlight",
+      "show"
+     ],
+     [
+      "camlight",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "That red light is new. Is that a camera? In our kitchen?",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "WHO IS WATCHING US?",
+    "cam": "prop:camlight",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "all",
+      "look:zeek"
+     ],
+     [
+      "camlight",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "Why Did Zeek Quit Everything? 👓",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"No glasses, no numbers. No numbers, no Zeek.\" — Zeek\nBup flies out of Dad's dumpling and breaks Zeek's glasses. Now the smartest bro says he's done, and he's walking toward the edge of the table in the dark.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "broken glasses",
+   "friendship",
+   "zeek",
+   "bup",
+   "crispy",
+   "lolly",
+   "pim",
+   "cartoon series",
+   "dumplings"
+  ],
+  "thumb_text": "NO MORE NUMBERS?",
+  "thumb_beat": 11,
+  "localizations": {
+   "es": {
+    "title": "¿Por qué Zeek lo dejó todo? 👓",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Sin gafas no hay números. Sin números no hay Zeek.\" — Zeek\nBup sale volando del dumpling de papá y rompe las gafas de Zeek. Ahora el más listo dice que se rinde, y camina hacia el borde de la mesa a oscuras.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "Por que o Zeek desistiu de tudo? 👓",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Sem óculos, sem números. Sem números, sem Zeek.\" — Zeek\nO Bup sai voando do dumpling do papai e quebra os óculos do Zeek. Agora o mais esperto diz que desistiu, e está andando até a beira da mesa no escuro.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "لماذا استسلم زيك لكل شيء؟ 👓",
+    "description": "ماذا تتوقع أن يحدث في الجزء القادم؟ أخبرني في التعليقات.\n\"بلا نظارة لا أرقام. وبلا أرقام لا يوجد زيك.\" — زيك\nيطير بوب من زلابية أبي ويكسر نظارة زيك. والآن يقول أذكى الإخوة إنه انتهى، ويمشي نحو حافة الطاولة في الظلام.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Pourquoi Zeek a tout abandonné ? 👓",
+    "description": "À ton avis, que se passe-t-il dans la suite ? Dis-le-moi en commentaire.\n« Pas de lunettes, pas de chiffres. Pas de chiffres, pas de Zeek. » — Zeek\nBup s'éjecte du ravioli de papa et casse les lunettes de Zeek. Maintenant, le plus malin abandonne, et il marche vers le bord de la table dans le noir.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "ジークはなぜ全部やめたの？👓",
+    "description": "次のパートで何が起こると思う？コメントで教えてね。\n「メガネがなければ数字もない。数字がなければジークじゃない。」— ジーク\nパパの餃子から飛び出したバップが、ジークのメガネを割ってしまう。一番かしこい彼は「もうやめる」と言い、暗闇の中テーブルの端へ歩いていく。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "지크는 왜 모든 걸 그만뒀을까? 👓",
+    "description": "다음 편에서 무슨 일이 일어날까요? 댓글로 알려 주세요.\n\"안경이 없으면 숫자도 없어. 숫자가 없으면 지크도 없어.\" — 지크\n아빠의 만두에서 튀어나온 법이 지크의 안경을 깨뜨린다. 가장 똑똑한 지크는 이제 그만두겠다며, 어둠 속 식탁 끝으로 걸어간다.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Warum hat Zeek alles hingeschmissen? 👓",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es in die Kommentare.\n„Keine Brille, keine Zahlen. Keine Zahlen, kein Zeek.\" — Zeek\nBup fliegt aus Papas Teigtasche und zerbricht Zeeks Brille. Jetzt sagt der Klügste, er hört auf – und läuft im Dunkeln zur Tischkante.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 22,
+   "top": "DUMPLING ESCAPE",
+   "title": "Bup Flew Out of a Dumpling… Into Zeek 😱 #shorts",
+   "description": "One wiggle, one bounce, one crack. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "3d animation",
+    "dumplings"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Bup salió volando de un dumpling… directo a Zeek 😱 #shorts",
+     "description": "Un meneo, un rebote, un crac. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Bup voou de dentro de um dumpling… direto no Zeek 😱 #shorts",
+     "description": "Uma remexida, um quique, um crac. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "طار بوب من الزلابية… واصطدم بزيك 😱 #shorts",
+     "description": "هزّة، قفزة، ثم طَق! الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Bup a jailli d'un ravioli… droit sur Zeek 😱 #shorts",
+     "description": "Un tortillement, un rebond, un crac. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "バップが餃子から飛び出して…ジークに激突😱 #shorts",
+     "description": "ひとゆれ、ひとはね、そしてパキッ。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "법이 만두에서 튀어나와… 지크에게 쾅 😱 #shorts",
+     "description": "한 번 꿈틀, 한 번 통, 그리고 쩍. 본편: {LONG_URL}"
+    },
+    "de": {
+     "title": "Bup flog aus einer Teigtasche… direkt in Zeek 😱 #shorts",
+     "description": "Ein Zappeln, ein Hüpfer, ein Knacks. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 18,
+   "dur": 24,
+   "top": "HE CAN'T SEE IT",
+   "title": "Zeek Can't See the Edge of the Table 😨 #shorts",
+   "description": "No glasses, total dark, one step from the floor. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "3d animation",
+    "suspense"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Zeek no ve el borde de la mesa 😨 #shorts",
+     "description": "Sin gafas, a oscuras, a un paso del suelo. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Zeek não enxerga a beira da mesa 😨 #shorts",
+     "description": "Sem óculos, no escuro, a um passo do chão. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "زيك لا يرى حافة الطاولة 😨 #shorts",
+     "description": "بلا نظارة، في الظلام، على بُعد خطوة من الأرض. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Zeek ne voit pas le bord de la table 😨 #shorts",
+     "description": "Sans lunettes, dans le noir, à un pas du sol. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ジークにはテーブルの端が見えない😨 #shorts",
+     "description": "メガネなし、真っ暗、床まであと一歩。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "지크는 식탁 끝이 안 보인다 😨 #shorts",
+     "description": "안경도 없이, 깜깜한 데서, 바닥까지 한 걸음. 본편: {LONG_URL}"
+    },
+    "de": {
+     "title": "Zeek sieht die Tischkante nicht 😨 #shorts",
+     "description": "Keine Brille, stockdunkel, ein Schritt vom Boden. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
