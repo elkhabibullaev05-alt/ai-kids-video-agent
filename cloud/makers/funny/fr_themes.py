@@ -313,6 +313,22 @@ PHYSICS_THEMES = [
     ("Balance Beam Fails", "balance beam fail funny", ["balance beam", "beam"]),
     ("Limbo Fails", "limbo fail funny", ["limbo"]),
     ("Mattress Slide Fails", "mattress stairs slide fail", ["mattress"]),
+    # 2026-12-16 watchdog: Physics Rank maker failed 6x on 12-15 19:40-20:30 UTC ("0 CC BY candidates", 0 Shorts;
+    # only 3 of 6 Shorts booked for 12-16). Another batch of physics-explainable themes Funny Rank does not use.
+    ("Domino Fails", "domino fall fail", ["domino"]),
+    ("Rube Goldberg Fails", "rube goldberg machine fail", ["rube goldberg", "chain reaction"]),
+    ("Stilt Walking Fails", "stilt walking fail funny", ["stilt"]),
+    ("Pendulum Swing Fails", "pendulum swing fail", ["pendulum"]),
+    ("Tug of War Fails", "tug of war fail funny", ["tug of war", "rope"]),
+    ("Leaf Blower Fails", "leaf blower fail funny", ["leaf blower", "blower"]),
+    ("Pinata Fails", "pinata fail funny", ["pinata"]),
+    ("Spinning Chair Fails", "office chair spin fail", ["chair"]),
+    ("Barrel Roll Fails", "barrel rolling fail", ["barrel"]),
+    ("Inflatable Slide Fails", "inflatable slide fail funny", ["inflatable", "slide"]),
+    ("Egg Drop Fails", "egg drop experiment fail", ["egg drop", "egg"]),
+    ("Bottle Rocket Fails", "water bottle rocket fail", ["bottle rocket", "rocket"]),
+    ("Hammock Fails", "hammock fail funny", ["hammock"]),
+    ("Tablecloth Trick Fails", "tablecloth trick fail", ["tablecloth"]),
 ]
 if os.environ.get("FR_THEMES") == "physics":
     THEMES = PHYSICS_THEMES
