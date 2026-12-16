@@ -14,6 +14,8 @@ if ! timeout 15 bash -c 'exec 3<>/dev/tcp/www.googleapis.com/443' 2>/dev/null &&
 fi
 # 2026-11-06: owner can pause all channel work (e.g. so a big game download gets the whole internet):
 # cloud/pause_until holds an ISO UTC time; until then nothing starts. Pulled here so a pause pushed from outside arrives.
+# 2026-12-16 watchdog: a stale .git/refs/heads/main.lock blocked every pull/commit for 14 h -> clear old git locks first
+pgrep -x git >/dev/null 2>&1 || find .git -maxdepth 5 -name '*.lock' -mmin +15 -delete 2>/dev/null
 GIT_TERMINAL_PROMPT=0 timeout 120 git pull -q --rebase --autostash 2>/dev/null
 # 2026-11-08: un-stick git + push waiting status + report to Documents\kanal_holat.txt (at most every 20 min)
 [ -f cloud/pc_git_heal.sh ] && timeout 400 bash cloud/pc_git_heal.sh

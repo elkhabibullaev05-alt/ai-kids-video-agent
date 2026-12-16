@@ -28,7 +28,9 @@ echo "=== kanal holati $(date -u +%F' '%H:%M) UTC, host $(hostname) ==="
 # 1. stuck states
 for d in .git/rebase-merge .git/rebase-apply; do [ -d "$d" ] && { echo "stuck rebase -> abort"; git rebase --abort 2>&1 | tail -2; }; done
 [ -f .git/MERGE_HEAD ] && { echo "stuck merge -> abort"; git merge --abort 2>&1 | tail -2; }
-find .git -maxdepth 2 -name '*.lock' -mmin +30 -print -delete 2>/dev/null | sed 's/^/old lock removed: /'
+# 2026-12-16 watchdog: refs/heads/main.lock (depth 3) was left behind ~21:00 UTC 15 Dec -> every commit/pull failed
+# ("cannot lock ref 'HEAD' ... main.lock: File exists") and all channels stopped; maxdepth 2 never reached it.
+pgrep -x git >/dev/null 2>&1 || find .git -maxdepth 5 -name '*.lock' -mmin +15 -print -delete 2>/dev/null | sed 's/^/old lock removed: /'
 # 2. remotes (read over HTTPS, write over SSH port 443; port 22 is blocked on this network)
 git remote set-url origin https://github.com/$R.git
 git remote set-url --push origin ssh://git@ssh.github.com:443/$R.git

@@ -118,7 +118,13 @@ def _push(msg, paths):
         git("add", "-A", "--", p, check=False)
     if not git("diff", "--cached", "--quiet", check=False).returncode:
         return
-    git("-c", "user.name=kanal-worker", "-c", "user.email=worker@kanal.local", "commit", "-qm", f"[{CH}] {msg}")
+    # 2026-12-16 watchdog: a stale .git/refs/heads/main.lock made this commit raise in every run, so every channel
+    # worker died at its first status update and nothing was made for 14 h. Git trouble must never stop videos:
+    # log it and carry on (results are committed on the next run once pc_git_heal.sh has cleared the lock).
+    if git("-c", "user.name=kanal-worker", "-c", "user.email=worker@kanal.local", "commit", "-qm", f"[{CH}] {msg}",
+           check=False).returncode:
+        log("git commit failed (will retry next run)")
+        return
     for _ in range(5):
         if not git("push", "-q", "origin", "HEAD:main", check=False).returncode:
             return
