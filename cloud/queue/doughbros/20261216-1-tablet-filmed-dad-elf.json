@@ -1,0 +1,1075 @@
+{
+ "id": "20261216-1-tablet-filmed-dad-elf",
+ "plot": "The morning after the red light appeared, the Dough Bros find it is Mia's tablet taped in the pantry, filming all night to catch the family's Christmas elf doll Sprinkles moving — so it caught Dad moving the elf at midnight and the bros at two; Bup's dry crust can't press the touchscreen, so Crispy lifts damp Pim to stop it, but before deleting Dad's part Lolly watches the end and Mia, at six, whispers that she has known since last year and only pretends for Dad; the bros keep the tape, Mia sees only Crispy's glowing eyes at two and believes in magic again, then tapes a note: 'come back tonight, I'll stay awake.'",
+ "script": {
+  "title": "Mia's Tablet Filmed Dad Moving the Elf",
+  "set": {
+   "place": "pantry",
+   "time": "morning"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "tablet",
+    "type": "box",
+    "color": [
+     0.05,
+     0.05,
+     0.08
+    ],
+    "on": null,
+    "at": [
+     -6,
+     15,
+     0.2
+    ],
+    "visible": true,
+    "scale": 0.8
+   },
+   {
+    "id": "redlight",
+    "type": "ball",
+    "color": "red",
+    "on": null,
+    "at": [
+     -6,
+     14.5,
+     1.4
+    ],
+    "visible": true,
+    "scale": 0.2
+   },
+   {
+    "id": "elf",
+    "type": "cone",
+    "color": "red",
+    "on": null,
+    "at": [
+     2,
+     15,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.8
+   },
+   {
+    "id": "flour",
+    "type": "box",
+    "color": [
+     0.95,
+     0.94,
+     0.9
+    ],
+    "on": null,
+    "at": [
+     5,
+     15,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.2
+   },
+   {
+    "id": "note",
+    "type": "box",
+    "color": [
+     1.0,
+     0.98,
+     0.85
+    ],
+    "on": null,
+    "at": [
+     -1,
+     13,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.35
+   }
+  ],
+  "beats": [
+   {
+    "who": "lolly",
+    "say": "Crispy, wait! That red light is still blinking. It saw everything!",
+    "cam": "two:lolly,crispy",
+    "do": [
+     [
+      "lolly",
+      "to:-2,9"
+     ],
+     [
+      "crispy",
+      "to:-4,11"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Then I'll stare right back. Cameras don't scare a rock.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:-5,12"
+     ],
+     [
+      "pim",
+      "enter:right"
+     ]
+    ]
+   },
+   {
+    "text": "IT WATCHED US ALL NIGHT",
+    "cam": "prop:tablet",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "redlight",
+      "bounce"
+     ],
+     [
+      "pim",
+      "to:-1,8"
+     ],
+     [
+      "zeek",
+      "to:1,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "overhead",
+    "do": [
+     [
+      "bup",
+      "to:-3,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Monday morning. The pantry. Nobody slept. The red light never blinked off.",
+    "cam": "wide",
+    "do": [
+     [
+      "redlight",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Pink sticky frames, full power. Let me read that label.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:-4,10"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Not a spy camera. Mia's tablet, taped to the cereal box.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "And it's p-pointing right at... him.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "On the next shelf sits Sprinkles, the family's Christmas elf doll.",
+    "cam": "prop:elf",
+    "do": [
+     [
+      "elf",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Every night he moves to a new spot. Mia thinks it's magic.",
+    "cam": "prop:elf",
+    "do": [
+     [
+      "elf",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "So Mia set her tablet to catch Sprinkles moving by himself.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-2,10"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Sweet girl. But who really moved Sprinkles last night?",
+    "cam": "two:lolly,bup",
+    "do": [
+     [
+      "lolly",
+      "to:-1,10"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "D-Dad did. At midnight. In his socks. I saw him.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "text": "DAD IS ON THE VIDEO",
+    "cam": "close:lolly",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "And at two, all five of us walked right past it.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Six hours of tape. Dad, the elf, and five talking snacks.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Also, M-Mia came in at six. She whispered to the tablet.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-2,9"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Pim, you were half asleep. You dream whispers every night.",
+    "cam": "two:bup,pim",
+    "do": [
+     [
+      "bup",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Okay. B-but they were very real whispers.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Upstairs, an alarm clock rings. Little feet hit the floor.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "eyes_big"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "lolly",
+    "say": "If Mia watches this at breakfast, her elf magic dies. Forever.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "And if she sees us, our secret dies with it.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Okay. One move. I press stop, and we hide the tape.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-5,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup climbs the cereal box and slaps the screen. Nothing.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "bup",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He slaps it again. Harder. The screen doesn't even notice him.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "bup",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "text": "BREAD VS SCREEN",
+    "cam": "close:bup",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Of course! Screens feel a tiny electric charge from fingers.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Dry old bread carries no charge. You're invisible to it, Bup.",
+    "cam": "two:zeek,bup",
+    "do": [
+     [
+      "zeek",
+      "to:-4,12"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "I've been called stale before. Never invisible. That hurts.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "So who here is soft, a little wet, and very squishy?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:-3,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Very slowly, everyone turns to look at the bean.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:pim"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "N-no. Nope. Not the bean. The bean stays down here.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "I'll lift you, Pim. Tallest bean in the whole house.",
+    "cam": "two:crispy,pim",
+    "do": [
+     [
+      "crispy",
+      "to:-5,12"
+     ],
+     [
+      "pim",
+      "to:-5,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Crispy carries Pim up. Pim taps the glass. The screen wakes!",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ],
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "text": "IT WORKS!",
+    "cam": "close:pim",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "pim",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Stop, then delete. Quick, before those little feet reach the pantry!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:-3,12"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Wait. We only delete Dad. Let me find his part first.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:-4,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly scrolls. Midnight: Dad in socks, carrying Sprinkles, giggling quietly.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Two o'clock: the picture is black. Only two glowing dots.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "My eyes. That's all a camera ever sees of me.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "And s-six o'clock. See? Whispers. I told you.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-4,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Footsteps on the stairs. Step. Step. Mia is almost here.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "eyes_big"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "On the screen, Mia sits in her pajamas and leans close.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She whispers: 'Tablet, I know Daddy moves Sprinkles. Since last year.'",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "'But Daddy loves it so much. So I keep pretending. Shh.'",
+    "cam": "two:lolly,crispy",
+    "do": [
+     [
+      "crispy",
+      "to:-3,13"
+     ]
+    ]
+   },
+   {
+    "text": "SHE ALREADY KNEW",
+    "cam": "close:lolly",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "lolly",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "She's not keeping the magic for herself. She's keeping it for him.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Same thing we tried to do for her. Funny little humans.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "So Dad stays. But what about the two glowing dots?",
+    "cam": "two:bup,crispy",
+    "do": [
+     [
+      "bup",
+      "to:-2,13"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Leave them. Some magic should stay on the tape.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim taps stop. Everyone dives behind the big flour bag.",
+    "cam": "wide",
+    "do": [
+     [
+      "pim",
+      "to:3,12"
+     ],
+     [
+      "crispy",
+      "to:4,13"
+     ],
+     [
+      "bup",
+      "to:5,12"
+     ],
+     [
+      "lolly",
+      "to:6,13"
+     ],
+     [
+      "zeek",
+      "to:7,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mia runs in, grabs her tablet, and scrolls fast.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She skips Dad. She stops at two o'clock. Two glowing eyes.",
+    "cam": "prop:elf",
+    "do": [
+     [
+      "elf",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Her mouth falls open. 'Wait... Sprinkles has eyes that glow?'",
+    "cam": "two:pim,zeek",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ],
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She hugs the tablet and whispers, 'Maybe it IS real magic.'",
+    "cam": "overhead",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "We just gave a girl her magic back. Best morning ever.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "First time anyone was happy to see my eyes in the dark.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "C-can we please go back to bed now?",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "But before school, Mia tapes a tiny note to the pantry door.",
+    "cam": "prop:note",
+    "do": [
+     [
+      "note",
+      "show"
+     ],
+     [
+      "note",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "'Dear glowing eyes: come back tonight. I'll stay awake. Promise.'",
+    "cam": "prop:note",
+    "do": [
+     [
+      "note",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "text": "SHE'S WAITING FOR US",
+    "cam": "close:crispy",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "crispy",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "Mia's Tablet Filmed Dad Moving the Elf 🎄",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"If Mia watches this, her elf magic dies. Forever.\" — Lolly\nMia's tablet filmed the pantry all night: Dad moving the Christmas elf at midnight, and five talking snacks at two. Now Mia is coming downstairs, and bread can't even press a touchscreen.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "christmas elf",
+   "christmas magic",
+   "tablet",
+   "lolly",
+   "crispy",
+   "pim",
+   "bup",
+   "zeek",
+   "cartoon series",
+   "holiday story"
+  ],
+  "thumb_text": "CAUGHT ON TAPE?",
+  "thumb_beat": 20,
+  "localizations": {
+   "es": {
+    "title": "La tablet de Mia grabó a papá moviendo al elfo 🎄",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Si Mia ve esto, su magia del elfo muere. Para siempre.\" — Lolly\nLa tablet de Mia grabó la despensa toda la noche: a papá moviendo al elfo de Navidad a medianoche y a cinco panes que hablan a las dos. Ahora Mia baja las escaleras, y el pan ni siquiera puede tocar una pantalla.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "O tablet da Mia filmou o papai movendo o elfo 🎄",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Se a Mia assistir isso, a magia do elfo acaba. Para sempre.\" — Lolly\nO tablet da Mia filmou a despensa a noite toda: o papai movendo o elfo de Natal à meia-noite e cinco pãezinhos falantes às duas. Agora a Mia está descendo a escada, e pão nem consegue tocar numa tela.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "جهاز ميا صوّر أبي وهو يحرّك القزم 🎄",
+    "description": "ما الذي سيحدث برأيك في الجزء القادم؟ أخبرني في التعليقات.\n\"إذا شاهدت ميا هذا، سيموت سحر القزم عندها. إلى الأبد.\" — لولي\nصوّر جهاز ميا اللوحي المخزن طوال الليل: أبي يحرّك قزم عيد الميلاد عند منتصف الليل، وخمس قطع خبز تتكلم في الثانية. والآن ميا تنزل الدرج، والخبز لا يستطيع حتى لمس الشاشة.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "La tablette de Mia a filmé papa bouger le lutin 🎄",
+    "description": "À ton avis, que se passe-t-il dans la prochaine partie ? Dis-le-moi en commentaire.\n« Si Mia regarde ça, la magie du lutin meurt. Pour toujours. » — Lolly\nLa tablette de Mia a filmé le garde-manger toute la nuit : papa qui déplace le lutin de Noël à minuit, et cinq petits pains qui parlent à deux heures. Mia descend l'escalier, et le pain ne peut même pas toucher un écran.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "ミアのタブレットがパパがエルフを動かすところを撮った 🎄",
+    "description": "次のパートで何が起きると思う？コメントで教えてね。\n「ミアがこれを見たら、エルフの魔法は終わり。永遠に。」— ロリー\nミアのタブレットが一晩中パントリーを撮影していた。真夜中にクリスマスのエルフを動かすパパ、そして2時にしゃべるパンたち。ミアが階段を下りてくる。でもパンはタッチ画面すら押せない。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "미아의 태블릿이 아빠가 엘프 옮기는 걸 찍었다 🎄",
+    "description": "다음 편에서 무슨 일이 일어날 것 같아? 댓글로 알려줘.\n\"미아가 이걸 보면 엘프의 마법은 끝이야. 영원히.\" — 롤리\n미아의 태블릿이 밤새 팬트리를 찍었다. 자정에 크리스마스 엘프를 옮기는 아빠, 그리고 새벽 2시에 말하는 빵 다섯 개. 미아가 계단을 내려오는데, 빵은 터치스크린도 못 누른다.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Mias Tablet filmte Papa, wie er den Elf bewegt 🎄",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es in die Kommentare.\n„Wenn Mia das sieht, stirbt ihre Elfenmagie. Für immer.“ — Lolly\nMias Tablet hat die ganze Nacht die Speisekammer gefilmt: Papa, der um Mitternacht den Weihnachtself versetzt, und um zwei fünf sprechende Brote. Jetzt kommt Mia die Treppe herunter, und Brot kann nicht mal einen Touchscreen drücken.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 22,
+   "top": "IT SAW EVERYTHING",
+   "title": "The Red Light Watched Us All Night 😳 #shorts",
+   "description": "A tablet filmed the pantry for six hours. Guess who walked past it. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny animation",
+    "christmas elf",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "La luz roja nos vigiló toda la noche 😳 #shorts",
+     "description": "Una tablet grabó la despensa seis horas. Adivina quién pasó delante. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "A luz vermelha vigiou a gente a noite toda 😳 #shorts",
+     "description": "Um tablet filmou a despensa por seis horas. Adivinha quem passou na frente. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "الضوء الأحمر راقبنا طوال الليل 😳 #shorts",
+     "description": "جهاز لوحي صوّر المخزن ست ساعات. خمّن من مرّ أمامه. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "La lumière rouge nous a observés toute la nuit 😳 #shorts",
+     "description": "Une tablette a filmé le garde-manger pendant six heures. Devine qui est passé devant. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "赤いライトが一晩中ぼくらを見ていた 😳 #shorts",
+     "description": "タブレットが6時間パントリーを撮影。前を通ったのは誰？本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "빨간 불빛이 밤새 우리를 지켜봤다 😳 #shorts",
+     "description": "태블릿이 6시간 동안 팬트리를 찍었다. 누가 지나갔을까? 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Das rote Licht hat uns die ganze Nacht beobachtet 😳 #shorts",
+     "description": "Ein Tablet filmte sechs Stunden die Speisekammer. Rate, wer vorbeilief. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 22,
+   "dur": 25,
+   "top": "CAN BREAD TAP IT?",
+   "title": "Can Bread Press a Touchscreen? 📱 #shorts",
+   "description": "Bup slaps the screen. Twice. Nothing. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "touchscreen",
+    "3d animation"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿Puede el pan tocar una pantalla táctil? 📱 #shorts",
+     "description": "Bup golpea la pantalla. Dos veces. Nada. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Pão consegue apertar uma tela touch? 📱 #shorts",
+     "description": "O Bup bate na tela. Duas vezes. Nada. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "هل يستطيع الخبز لمس شاشة اللمس؟ 📱 #shorts",
+     "description": "بوب يضرب الشاشة. مرتين. لا شيء. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Le pain peut-il appuyer sur un écran tactile ? 📱 #shorts",
+     "description": "Bup tape sur l'écran. Deux fois. Rien. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "パンでタッチ画面は押せる？ 📱 #shorts",
+     "description": "バップが画面をたたく。2回。反応なし。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "빵으로 터치스크린을 누를 수 있을까? 📱 #shorts",
+     "description": "버프가 화면을 두 번 친다. 반응 없음. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Kann Brot einen Touchscreen drücken? 📱 #shorts",
+     "description": "Bup haut auf den Bildschirm. Zweimal. Nichts. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
