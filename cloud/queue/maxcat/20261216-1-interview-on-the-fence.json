@@ -1,0 +1,1332 @@
+{
+ "id": "20261216-1-interview-on-the-fence",
+ "plot": "Max has a video job interview for the corner bakery's window-cat job, but the only Wi-Fi is a free 'Hollis Bakery Guest' network that works on top of the garden fence, so every gag goes wrong (bow tie on top and nothing below, Dog's practice questions, a frozen screen, Bird as an antenna, talking on mute while Dog's nose fills the screen, Mouse's cue card read aloud, a flashlight campfire face) until the battery dies on 'Can you start tomorrow?'; Max shouts YES and Mrs. Hollis pops up over the fence: she lives right behind it, the Wi-Fi was hers, and she hires him for standing on her fence that long.",
+ "script": {
+  "title": "The Interview on the Fence",
+  "set": {
+   "place": "garden",
+   "time": "sunset"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "hollis": {
+    "name": "Mrs. Hollis",
+    "voice": "af_nicole",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.95,
+     0.6,
+     0.65
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     10,
+     14
+    ]
+   }
+  },
+  "props": [
+   {
+    "id": "tablet",
+    "type": "box",
+    "color": [
+     0.12,
+     0.12,
+     0.16
+    ],
+    "at": [
+     -1.0,
+     6.5,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.3
+   },
+   {
+    "id": "bowtie",
+    "type": "gift",
+    "color": [
+     0.85,
+     0.1,
+     0.15
+    ],
+    "at": [
+     6.0,
+     13.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.2
+   },
+   {
+    "id": "ball",
+    "type": "ball",
+    "color": "red",
+    "at": [
+     5.0,
+     9.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "cards",
+    "type": "box",
+    "color": [
+     0.97,
+     0.97,
+     0.95
+    ],
+    "at": [
+     5.0,
+     11.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "light",
+    "type": "star",
+    "color": "gold",
+    "at": [
+     6.0,
+     11.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "bread",
+    "type": "cake",
+    "color": [
+     0.75,
+     0.5,
+     0.25
+    ],
+    "at": [
+     9.0,
+     13.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.3
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "One bar! Two bars! Nobody move! Nobody breathe!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:1,8"
+     ],
+     [
+      "tablet",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Max! Why are you running at the fence with Grandma's tablet?",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:4,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Job interview. Ten minutes. The Wi-Fi only works out here.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "max",
+      "to:3,10"
+     ],
+     [
+      "tablet",
+      "bounce"
+     ]
+    ],
+    "text": "INTERVIEW IN 10 MINUTES",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "Grandma's Wi-Fi never reached the garden. Not once.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:5,11"
+     ],
+     [
+      "tablet",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Okay. Networks. Grandma Home. Zero bars. Useless.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Hollis Bakery Guest. Full bars. No password!",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "spin"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Who is Hollis? Is Hollis a kind of bread?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:4,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Don't know. Don't care. Free Wi-Fi is a gift from the sky.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The full bars lived in one spot. On top of the fence.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "max",
+      "to:7,12"
+     ],
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "tablet",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Got it. Four bars. I live on this fence now.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Wait. Is the interview for a fence?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:6,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's for the corner bakery. Window cat. My dream job.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "You sit in our window all day already. For free.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Exactly. Now I want to get paid for it.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Max! A tie! You need a tie for an interview!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:left"
+     ],
+     [
+      "bird",
+      "to:5,13"
+     ],
+     [
+      "bowtie",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Bow tie on top. Nothing on the bottom. Like all grown-ups.",
+    "cam": "close:max",
+    "do": [
+     [
+      "bowtie",
+      "bounce"
+     ],
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Grown-ups really don't wear pants on video calls?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Nobody does, Dog. That is the secret of the internet.",
+    "cam": "two:bird,dog",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog, quick practice. Ask me a hard question.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "dog",
+      "to:6,10.5"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Okay. Serious face. Do you... like balls?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "ball",
+      "show"
+     ],
+     [
+      "ball",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Everybody likes balls, Dog. Next question.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Can I have your sandwich?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ],
+     [
+      "ball",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That is not an interview question. That's just lunch.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Five o'clock. The sun was sinking. The tablet rang.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "spin"
+     ],
+     [
+      "ball",
+      "hide"
+     ]
+    ],
+    "text": "INCOMING CALL",
+    "hold": 0.4
+   },
+   {
+    "who": "hollis",
+    "say": "Hello? Max? Can you hear me? I'm Mrs. Hollis.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Yes! Hello! I can hear you! Very well! Hello!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then the picture froze. Max's mouth stayed wide open.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ],
+    "text": "FROZEN",
+    "hold": 0.4
+   },
+   {
+    "who": "bird",
+    "say": "Max, you're frozen. You look like a surprised potato.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:6,13.5"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "If this call drops, I lose the job. Nobody. Move.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I'll help. Birds are basically antennas. Watch this.",
+    "cam": "two:bird,max",
+    "do": [
+     [
+      "bird",
+      "to:7,12.8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bird sat on Max's head. Four bars came back.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Oh, there you are. Why is there a bird on you?",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Team player. I bring my team everywhere I go.",
+    "cam": "close:max",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Woof! Is that the bread lady? Woof woof!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "dog",
+      "to:6,11"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Is that your dog? Funny. I hear him twice.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "The internet has an echo. Everybody knows that.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Max? Your mouth is moving, but nothing comes out.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "You're on mute! The little microphone! Tap it!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ]
+    ],
+    "text": "YOU'RE ON MUTE",
+    "hold": 0.4
+   },
+   {
+    "who": "narr",
+    "say": "Max tapped it. The tablet flipped around in his paws.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "spin"
+     ],
+     [
+      "dog",
+      "to:7,11.2"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Now I see... a nose. A very big, very wet nose.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Hi! I'm the nose! Do you have bread?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog. Out of the shot. Please. I am begging you.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "dog",
+      "to:5,10"
+     ],
+     [
+      "tablet",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "First question. Why do you want to work at a bakery?",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I love bread. I mean, I love people. With bread.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "He loves bread more than people. I can confirm.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog, you are muted. In real life. Shh.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max! I made cue cards! Smart answers! Big letters!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:5,11"
+     ],
+     [
+      "cards",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Tell me one thing you're really good at.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mouse held up the first card. The wind took it.",
+    "cam": "prop:cards",
+    "do": [
+     [
+      "cards",
+      "spin"
+     ],
+     [
+      "cards",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Wait! Read this one! Quick, quick!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I am really good at... SAY SOMETHING SMART.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ],
+    "text": "SAY SOMETHING SMART",
+    "hold": 0.5
+   },
+   {
+    "who": "mouse",
+    "say": "That card was a note for YOU! Not to read out loud!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Hmm. Honest. I like honest.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then the sun dropped behind the houses. The garden went dark.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:max"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Max? I can't see you. Just a bow tie in the dark.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I got this! Flashlight! Big helper coming through!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:6.5,11.3"
+     ],
+     [
+      "light",
+      "show"
+     ],
+     [
+      "light",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog held the flashlight right under Max's chin.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "light",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Oh my. You look like a campfire story.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "A friendly campfire story. With a very nice bow tie.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Max! Battery! Three percent! THREE!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ]
+    ],
+    "text": "3% BATTERY",
+    "hold": 0.4
+   },
+   {
+    "who": "max",
+    "say": "Three percent. One question left. Everybody freeze. Real freeze.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Last question, Max. Can you start tomorrow?",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And the screen went black.",
+    "cam": "prop:tablet",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ],
+    "text": "BATTERY DEAD",
+    "hold": 0.6
+   },
+   {
+    "who": "max",
+    "say": "No! No, no, no! Come back! I said yes!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "She didn't hear it. The yes never left the tablet.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Then she hears it the old way. YES! I START TOMORROW!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Yes is good! No need to shout, dear.",
+    "cam": "two:max,hollis",
+    "do": [
+     [
+      "hollis",
+      "enter:right"
+     ],
+     [
+      "hollis",
+      "to:9,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "A head popped up over the fence. Right next to Max.",
+    "cam": "close:hollis",
+    "do": [
+     [
+      "all",
+      "look:hollis"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Mrs. Hollis?! Wait. How are you HERE?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "I live right here. Behind this fence. For eleven years.",
+    "cam": "close:hollis",
+    "do": [
+     [
+      "hollis",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Hollis Bakery Guest is my Wi-Fi. It stops at the fence.",
+    "cam": "two:hollis,max",
+    "do": [
+     [
+      "tablet",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "That's why she heard Dog twice. Tablet and fence!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "So I stood on a fence to call the lady behind it.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "For twenty minutes. In the cold. In a bow tie.",
+    "cam": "close:hollis",
+    "do": [
+     [
+      "hollis",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Nobody wants a job that badly. You're hired.",
+    "cam": "two:hollis,max",
+    "do": [
+     [
+      "bread",
+      "show"
+     ],
+     [
+      "bread",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Hired! Wait. What do I actually do in the window?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "hollis",
+    "say": "Sit. Look cute. Make people want bread. And get off my fence.",
+    "cam": "close:hollis",
+    "do": [
+     [
+      "hollis",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Sit and look cute. I have trained my whole life.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ],
+     [
+      "bread",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Sometimes what you're looking for is right over the fence.",
+    "cam": "two:max,hollis",
+    "do": [
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Next time: Max's first day in the bakery window. Crumbs.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Max Has a Job Interview… on Top of the Fence 😭",
+  "description": "\"Four bars. I live on this fence now.\" 🐱\nMax's dream job interview is on a video call, but the only Wi-Fi works on top of the garden fence. A frozen screen, a bird antenna, Dog's nose on camera and 3% battery. Then the screen goes black.\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "job interview fail",
+   "video call fail",
+   "wifi problems",
+   "funny animals",
+   "cat comedy",
+   "dog comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "work from home"
+  ],
+  "thumb_text": "CAN YOU HEAR ME?",
+  "thumb_beat": 25,
+  "localizations": {
+   "es": {
+    "title": "Max tiene una entrevista de trabajo… sobre la valla 😭",
+    "description": "\"Cuatro rayitas. Ahora vivo en esta valla.\" 🐱\nLa entrevista del trabajo soñado de Max es por videollamada, pero el único wifi funciona encima de la valla del jardín. Pantalla congelada, un pájaro de antena, la nariz de Dog en cámara y 3 % de batería. Y la pantalla se pone negra.\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "Max tem uma entrevista de emprego… em cima da cerca 😭",
+    "description": "\"Quatro barrinhas. Agora eu moro nesta cerca.\" 🐱\nA entrevista do emprego dos sonhos do Max é por videochamada, mas o único Wi-Fi funciona em cima da cerca do quintal. Tela congelada, um pássaro de antena, o nariz do Dog na câmera e 3% de bateria. E a tela apaga.\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "ماكس عنده مقابلة عمل… فوق السياج 😭",
+    "description": "\"أربع شرطات. أنا أسكن على هذا السياج الآن.\" 🐱\nمقابلة وظيفة أحلام ماكس عبر مكالمة فيديو، لكن الواي فاي الوحيد يعمل فوق سياج الحديقة. شاشة متجمدة، وطائر يصبح هوائيًا، وأنف Dog أمام الكاميرا، وبطارية 3%. ثم تنطفئ الشاشة.\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "Max passe un entretien d'embauche… sur la clôture 😭",
+    "description": "\"Quatre barres. J'habite sur cette clôture maintenant.\" 🐱\nL'entretien pour le job de rêve de Max se fait en visio, mais le seul Wi-Fi capte en haut de la clôture du jardin. Écran figé, un oiseau antenne, le nez de Dog à l'écran et 3 % de batterie. Puis l'écran devient noir.\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "マックス、フェンスの上で就職面接 😭",
+    "description": "「電波4本。今日からこのフェンスに住む。」🐱\nマックスの夢の仕事の面接はビデオ通話。でもWi-Fiが届くのは庭のフェンスの上だけ。画面フリーズ、鳥のアンテナ、カメラいっぱいのDogの鼻、そしてバッテリー3%。そして画面が真っ暗に。\n#MaxTheCuriousCat #ネコとイヌ #おもしろペット"
+   },
+   "ko": {
+    "title": "맥스, 울타리 위에서 취업 면접을 보다 😭",
+    "description": "\"신호 네 칸. 이제 이 울타리가 내 집이야.\" 🐱\n맥스의 꿈의 직장 면접은 영상 통화인데, 와이파이가 잡히는 곳은 마당 울타리 위뿐. 멈춘 화면, 안테나가 된 새, 화면을 가득 채운 Dog의 코, 그리고 배터리 3%. 그리고 화면이 꺼진다.\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "Max hat ein Vorstellungsgespräch… oben auf dem Zaun 😭",
+    "description": "\"Vier Balken. Ich wohne jetzt auf diesem Zaun.\" 🐱\nMax' Vorstellungsgespräch für seinen Traumjob ist ein Videocall, aber das einzige WLAN gibt es oben auf dem Gartenzaun. Eingefrorenes Bild, ein Vogel als Antenne, Dogs Nase vor der Kamera und 3 % Akku. Dann wird der Bildschirm schwarz.\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 36,
+   "dur": 20,
+   "top": "YOU'RE ON MUTE",
+   "title": "On Mute for the Whole Job Interview 😭 #shorts",
+   "description": "He tapped unmute. Now she only sees a nose. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "cat and dog",
+    "video call fail"
+   ],
+   "localizations": {
+    "es": {
+     "title": "En silencio toda la entrevista de trabajo 😭 #shorts",
+     "description": "Quitó el silencio. Ahora ella solo ve una nariz. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "No mudo a entrevista de emprego inteira 😭 #shorts",
+     "description": "Ele tirou do mudo. Agora ela só vê um nariz. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "كتم الصوت طوال مقابلة العمل 😭 #shorts",
+     "description": "ألغى كتم الصوت. الآن لا ترى إلا أنفًا. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "En sourdine pendant tout l'entretien 😭 #shorts",
+     "description": "Il a réactivé le micro. Maintenant elle ne voit qu'un nez. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "面接中ずっとミュートだった 😭 #shorts",
+     "description": "ミュートを解除したら、映ったのは鼻だけ。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "면접 내내 음소거였다 😭 #shorts",
+     "description": "음소거를 풀었더니 화면엔 코만 보인다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Das ganze Vorstellungsgespräch stummgeschaltet 😭 #shorts",
+     "description": "Er schaltet den Ton an. Jetzt sieht sie nur eine Nase. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 46,
+   "dur": 20,
+   "top": "JUST READ IT",
+   "title": "He Read the Cue Card Out Loud 💀 #shorts",
+   "description": "The card was a note for him. He read it anyway. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "cat and dog",
+    "job interview"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Leyó la tarjeta en voz alta 💀 #shorts",
+     "description": "La tarjeta era una nota para él. La leyó igual. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Ele leu a cola em voz alta 💀 #shorts",
+     "description": "O cartão era um bilhete para ele. Ele leu mesmo assim. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "قرأ بطاقة التلقين بصوت عالٍ 💀 #shorts",
+     "description": "كانت البطاقة ملاحظة له. وقرأها على أي حال. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Il a lu l'antisèche à voix haute 💀 #shorts",
+     "description": "La carte était une note pour lui. Il l'a lue quand même. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "カンペをそのまま読み上げた 💀 #shorts",
+     "description": "そのカードは自分へのメモだった。でも読んじゃった。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "큐카드를 그대로 소리 내어 읽었다 💀 #shorts",
+     "description": "그 카드는 자기한테 쓴 메모였다. 그래도 읽었다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Er las die Spickkarte laut vor 💀 #shorts",
+     "description": "Die Karte war ein Hinweis für ihn. Er las sie trotzdem vor. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
