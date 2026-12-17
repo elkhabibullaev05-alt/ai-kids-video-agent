@@ -1,0 +1,1408 @@
+{
+ "id": "20261217-1-max-in-dog-school",
+ "plot": "Grandma pays for one dog obedience class so Dog can earn a diploma, but Max fills in the form and writes his own name as the student, so every test goes wrong (Max sits perfectly while Dog spins, Dog 'stays' with Bird's rolling snack, Mouse's clicker makes Max eat every treat, Dog fetches Bird instead of the ball, Max rolls down the hill to the duck pond, Max eats the 'leave it' sausage) while Coach Ruth keeps praising the wrong animal; at the final 'come when called' test she calls 'Max!' and the twist planted by the form is revealed: Max was the registered student all along, he graduates with a ribbon on his scarf, Dog happily gets a sticker, and now Max sits whenever anyone says 'sit'.",
+ "script": {
+  "title": "Max in Dog School",
+  "set": {
+   "place": "park",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "ruth": {
+    "name": "Coach Ruth",
+    "voice": "af_sarah",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.3,
+     0.65,
+     0.45
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     8,
+     12
+    ]
+   }
+  },
+  "props": [
+   {
+    "id": "cones",
+    "type": "cone",
+    "color": [
+     1.0,
+     0.5,
+     0.1
+    ],
+    "at": [
+     3.0,
+     10.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.35
+   },
+   {
+    "id": "clipboard",
+    "type": "box",
+    "color": [
+     0.97,
+     0.97,
+     0.95
+    ],
+    "at": [
+     6.5,
+     11.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "ball",
+    "type": "ball",
+    "color": "red",
+    "at": [
+     4.0,
+     12.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "clicker",
+    "type": "star",
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "at": [
+     1.5,
+     7.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.15
+   },
+   {
+    "id": "treats",
+    "type": "cake",
+    "color": [
+     0.6,
+     0.4,
+     0.2
+    ],
+    "at": [
+     1.8,
+     7.2,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.2
+   },
+   {
+    "id": "sausage",
+    "type": "banana",
+    "color": [
+     0.75,
+     0.3,
+     0.2
+    ],
+    "at": [
+     4.0,
+     9.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "ribbon",
+    "type": "trophy",
+    "color": "gold",
+    "at": [
+     7.0,
+     11.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "sticker",
+    "type": "star",
+    "color": "gold",
+    "at": [
+     7.5,
+     12.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.15
+   }
+  ],
+  "beats": [
+   {
+    "who": "dog",
+    "say": "Squirrel! Leaf! Squirrel! Another leaf! Everything is a squirrel!",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:-1,8"
+     ],
+     [
+      "max",
+      "enter:right"
+     ],
+     [
+      "max",
+      "to:0,7"
+     ]
+    ],
+    "text": "DOG SCHOOL DAY",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Dog, stop pulling! If you fail dog school, no more sofa!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:2,8"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma paid forty dollars for one class. Pass it, get a diploma.",
+    "cam": "prop:cones",
+    "do": [
+     [
+      "cones",
+      "bounce"
+     ],
+     [
+      "dog",
+      "to:3,9"
+     ]
+    ],
+    "text": "ONE CLASS. ONE DIPLOMA.",
+    "hold": 0.5
+   },
+   {
+    "who": "ruth",
+    "say": "Good morning! I'm Coach Ruth. Is this my student?",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "enter:right"
+     ],
+     [
+      "ruth",
+      "to:6,11"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Him. The big one. The one licking your shoe.",
+    "cam": "two:max,ruth",
+    "do": [
+     [
+      "dog",
+      "to:5.5,10.5"
+     ],
+     [
+      "max",
+      "to:4,9"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Lovely. Fill in the form first, please. Name of student.",
+    "cam": "prop:clipboard",
+    "do": [
+     [
+      "clipboard",
+      "show"
+     ],
+     [
+      "clipboard",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max read the form very fast. Name. He wrote: Max.",
+    "cam": "prop:clipboard",
+    "do": [
+     [
+      "clipboard",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Shouldn't it say Dog? I'm the one in trouble here.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It said name. I wrote my name. Forms are easy, Dog.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Thank you. I only grade the student on my form.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "clipboard",
+      "to:ruth"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Morning! I came to watch. I brought snacks and opinions!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:left"
+     ],
+     [
+      "bird",
+      "to:4,12"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Bird came to watch me fail. That's so nice of her.",
+    "cam": "two:dog,bird",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Test one. Sit!",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "turn:front"
+     ]
+    ],
+    "text": "TEST 1: SIT",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "Max sat down instantly. Dog spun in a circle three times.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "squash"
+     ],
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Wonderful sit! Very proper. Very still. Gold star.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Was that for me? I sat. Sort of. While spinning.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Test two. Stay! Nobody moves until I say so.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "turn:front"
+     ]
+    ],
+    "text": "TEST 2: STAY",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "Max stayed. He stayed so hard his whiskers shook.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Oops! I dropped my snack. It's rolling. Oh, it's a ball.",
+    "cam": "prop:ball",
+    "do": [
+     [
+      "ball",
+      "show"
+     ],
+     [
+      "ball",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog was gone before the ball stopped bouncing.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:-5,12"
+     ],
+     [
+      "ball",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog! Stay means stay! It's right there in the name!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I stayed! I stayed with the ball! We're best friends now!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ],
+     [
+      "ball",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "What a beautiful stay over there! Ten points!",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Ten points? For that? She is very, very kind.",
+    "cam": "two:max,ruth",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ],
+     [
+      "dog",
+      "to:3,9"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max! I brought Grandma's clicker! Click means good job!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:1.5,7"
+     ],
+     [
+      "clicker",
+      "show"
+     ],
+     [
+      "clicker",
+      "to:mouse"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Click. Max got a treat. Click. Another treat.",
+    "cam": "prop:treats",
+    "do": [
+     [
+      "treats",
+      "show"
+     ],
+     [
+      "treats",
+      "to:max"
+     ],
+     [
+      "clicker",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, stop eating! The treats are for Dog!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I can't stop. Every click, my mouth just opens.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mouse clicked at Dog. Max ate the last treat anyway.",
+    "cam": "prop:treats",
+    "do": [
+     [
+      "clicker",
+      "bounce"
+     ],
+     [
+      "treats",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Halfway, everyone! Pass the last tests, or no diploma.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "turn:front"
+     ]
+    ],
+    "text": "NO DIPLOMA?",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "No diploma? Grandma's forty dollars! Dog, focus! Please!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Test three. Fetch!",
+    "cam": "prop:ball",
+    "do": [
+     [
+      "ball",
+      "to:ruth"
+     ],
+     [
+      "ball",
+      "bounce"
+     ]
+    ],
+    "text": "TEST 3: FETCH",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "Coach Ruth threw the ball. Two animals ran for it.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:5,14"
+     ],
+     [
+      "max",
+      "to:4,14"
+     ],
+     [
+      "ball",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max came back with the ball.",
+    "cam": "close:max",
+    "do": [
+     [
+      "ball",
+      "to:max"
+     ],
+     [
+      "max",
+      "to:3,9"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog came back with Bird.",
+    "cam": "two:dog,bird",
+    "do": [
+     [
+      "dog",
+      "to:4,10"
+     ],
+     [
+      "bird",
+      "to:4.5,10.5"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I am not a ball! I am a bird! Put me down!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "You were round and flying. I got very confused.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Lovely fetch! Such a gentle mouth!",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Test four. Roll over!",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "turn:front"
+     ]
+    ],
+    "text": "TEST 4: ROLL OVER",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Watch me, Dog. One roll. Nice and slow. Like this.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The park was on a hill. Max did not roll just once.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:-6,6"
+     ],
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He rolled all the way down to the duck pond.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-9,5"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'm okay! I'm okay! A duck is staring at me!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "My turn! Roll over! Here I go!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog rolled over. Once. Perfectly. For the first time ever.",
+    "cam": "two:dog,mouse",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ],
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Dog, you did it! Coach Ruth, did you see that?",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Sorry, I was watching the one by the pond. Gorgeous roll.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Nobody ever watches me when I'm good.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I watched you, Dog. Best roll in the whole park.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:2,8"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Two tests left. Pass both, and my student graduates today.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "turn:front"
+     ]
+    ],
+    "text": "2 TESTS LEFT",
+    "hold": 0.5
+   },
+   {
+    "who": "ruth",
+    "say": "Test five. Leave it!",
+    "cam": "prop:sausage",
+    "do": [
+     [
+      "sausage",
+      "show"
+     ],
+     [
+      "sausage",
+      "bounce"
+     ]
+    ],
+    "text": "TEST 5: LEAVE IT",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "Coach Ruth put one sausage on the grass. One.",
+    "cam": "prop:sausage",
+    "do": [
+     [
+      "sausage",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Leave it. I'm leaving it. Look how hard I'm leaving it.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Good boy, Dog! Don't look at it! Look at the sky!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog looked at the sky. Max looked at the sausage.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Max ate the sausage.",
+    "cam": "prop:sausage",
+    "do": [
+     [
+      "max",
+      "to:3.8,9"
+     ],
+     [
+      "sausage",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "What? She said leave it. I left it. In my tummy.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Oh dear. Minus five points.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Minus five for me? I didn't even sniff it!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Dog, you were amazing today. Max is the problem.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:3,11"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Final test! Come when called. My student runs to me.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "to:7,12"
+     ]
+    ],
+    "text": "FINAL TEST",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Dog, this is it. She calls, you run.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Coach Ruth looked down at her form. She took a deep breath.",
+    "cam": "prop:clipboard",
+    "do": [
+     [
+      "clipboard",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Come... MAX!",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "happy"
+     ]
+    ],
+    "text": "COME, MAX!",
+    "hold": 0.6
+   },
+   {
+    "who": "narr",
+    "say": "Max ran before he could even think. Right to her feet.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:6.5,11.5"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "Perfect! First try! My student passes!",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Wait. Why did she call Max? Max is not a dog.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ],
+     [
+      "all",
+      "look:max"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "It's right here on my form. Student's name: Max.",
+    "cam": "prop:clipboard",
+    "do": [
+     [
+      "clipboard",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max. You wrote your own name on the dog school form.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It said name! It didn't say whose name!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "You sat. You stayed. You fetched. Best student all year.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "ruth",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Coach Ruth pinned a gold ribbon on Max's red scarf.",
+    "cam": "prop:ribbon",
+    "do": [
+     [
+      "ribbon",
+      "show"
+     ],
+     [
+      "ribbon",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'm a cat. With a dog diploma. Grandma will be so confused.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'm proud of you, Max. Can I still have the sofa?",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:5,10"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "ruth",
+    "say": "And Dog, here's a sticker. Happiest student I ever had.",
+    "cam": "close:ruth",
+    "do": [
+     [
+      "sticker",
+      "show"
+     ],
+     [
+      "sticker",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "A sticker! A real one! Best day of my life!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max. Sit.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max sat. Instantly. Without thinking at all.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Oh no. It works on me now. Forever.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Next time: Max tries to train Dog himself. At home.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Who Put Max in Dog Obedience School? 😭",
+  "description": "\"It said name. I wrote my name. Forms are easy.\" 🐱\nGrandma paid for one dog obedience class so Dog could finally get a diploma. Then Max filled in the form. Sit, stay, fetch, roll over, leave it… and Coach Ruth keeps praising the wrong animal.\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "dog obedience school",
+   "dog training fail",
+   "puppy class",
+   "funny animals",
+   "cat comedy",
+   "dog comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat",
+   "funny pets"
+  ],
+  "thumb_text": "WAIT… ME?!",
+  "thumb_beat": 69,
+  "localizations": {
+   "es": {
+    "title": "¿Quién metió a Max en la escuela de perros? 😭",
+    "description": "\"Decía nombre. Puse mi nombre. Los formularios son fáciles.\" 🐱\nLa abuela pagó una clase de obediencia para que Dog por fin tuviera su diploma. Entonces Max llenó el formulario. Sentado, quieto, trae, rueda, déjalo… y la entrenadora Ruth sigue felicitando al animal equivocado.\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "Quem colocou o Max na escola de adestramento? 😭",
+    "description": "\"Pedia o nome. Escrevi o meu nome. Formulários são fáceis.\" 🐱\nA vovó pagou uma aula de adestramento para o Dog finalmente ganhar um diploma. Aí o Max preencheu a ficha. Senta, fica, pega, rola, deixa… e a treinadora Ruth continua elogiando o bicho errado.\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "من سجّل ماكس في مدرسة تدريب الكلاب؟ 😭",
+    "description": "\"كان مكتوبًا الاسم. فكتبت اسمي. الاستمارات سهلة.\" 🐱\nدفعت الجدة ثمن حصة تدريب واحدة كي يحصل Dog أخيرًا على شهادة. ثم ملأ ماكس الاستمارة. اجلس، ابقَ، أحضر، تدحرج، اتركه… والمدرّبة روث تمدح الحيوان الخطأ في كل مرة.\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "Qui a inscrit Max à l'école des chiens ? 😭",
+    "description": "\"C'était écrit nom. J'ai mis mon nom. Les formulaires, c'est facile.\" 🐱\nMamie a payé un cours d'obéissance pour que Dog ait enfin son diplôme. Puis Max a rempli le formulaire. Assis, pas bouger, rapporte, roule, laisse… et la coach Ruth félicite toujours le mauvais animal.\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "マックスを犬のしつけ教室に入れたのは誰？ 😭",
+    "description": "「名前って書いてあったから、自分の名前を書いた。書類なんて簡単。」🐱\nおばあちゃんはDogに卒業証書をもらわせるため、しつけ教室を1回だけ申し込んだ。でも申込書を書いたのはマックス。おすわり、まて、とってこい、ごろん、ダメ…ルース先生はずっと違う動物をほめている。\n#MaxTheCuriousCat #ネコとイヌ #おもしろペット"
+   },
+   "ko": {
+    "title": "누가 맥스를 강아지 훈련 학교에 보냈어? 😭",
+    "description": "\"이름 쓰라길래 내 이름 썼지. 서류는 쉬워.\" 🐱\n할머니는 Dog가 드디어 수료증을 받도록 훈련 수업 한 번을 결제했다. 그런데 신청서를 맥스가 썼다. 앉아, 기다려, 가져와, 굴러, 놔둬… 루스 코치는 계속 엉뚱한 동물을 칭찬한다.\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "Wer hat Max in der Hundeschule angemeldet? 😭",
+    "description": "\"Da stand Name. Ich hab meinen Namen geschrieben. Formulare sind einfach.\" 🐱\nOma hat eine Stunde Hundeschule bezahlt, damit Dog endlich ein Diplom bekommt. Dann hat Max das Formular ausgefüllt. Sitz, bleib, apport, roll dich, aus… und Trainerin Ruth lobt immer das falsche Tier.\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 24,
+   "dur": 18,
+   "top": "CLICK = GOOD JOB",
+   "title": "Every Click, the Cat Eats Another Treat 😭 #shorts",
+   "description": "The treats were for Dog. The clicker had other plans. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny cat",
+    "cat and dog",
+    "dog training"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Cada clic, el gato se come otro premio 😭 #shorts",
+     "description": "Los premios eran para Dog. El clicker tenía otros planes. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "A cada clique, o gato come outro petisco 😭 #shorts",
+     "description": "Os petiscos eram para o Dog. O clicker tinha outros planos. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "مع كل نقرة، القط يأكل مكافأة أخرى 😭 #shorts",
+     "description": "كانت المكافآت لـ Dog. لكن للنقّارة رأي آخر. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "À chaque clic, le chat mange une friandise 😭 #shorts",
+     "description": "Les friandises étaient pour Dog. Le clicker en a décidé autrement. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "クリックするたびに猫がおやつを食べる 😭 #shorts",
+     "description": "おやつはDogのためだったのに。クリッカーの思わぬ効果。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "클릭할 때마다 고양이가 간식을 먹는다 😭 #shorts",
+     "description": "간식은 Dog 거였는데. 클리커는 다른 계획이 있었다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Bei jedem Klick frisst die Katze ein Leckerli 😭 #shorts",
+     "description": "Die Leckerlis waren für Dog. Der Klicker hatte andere Pläne. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 31,
+   "dur": 18,
+   "top": "FETCH!",
+   "title": "Fetch! Dog Brought Back… the Bird 💀 #shorts",
+   "description": "One ball, two animals, one very confused bird. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "funny dog",
+    "cat and dog",
+    "dog fetch fail"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¡Trae! Dog volvió con… el pájaro 💀 #shorts",
+     "description": "Una pelota, dos animales y un pájaro muy confundido. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Pega! O Dog trouxe de volta… o pássaro 💀 #shorts",
+     "description": "Uma bola, dois bichos e um pássaro muito confuso. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "أحضرها! Dog عاد ومعه… الطائر 💀 #shorts",
+     "description": "كرة واحدة، حيوانان، وطائر محتار جدًا. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Rapporte ! Dog a rapporté… l'oiseau 💀 #shorts",
+     "description": "Une balle, deux animaux et un oiseau très confus. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "とってこい！Dogが持ってきたのは…鳥 💀 #shorts",
+     "description": "ボール1個、動物2匹、そして大混乱の鳥。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "가져와! Dog가 물어 온 건… 새 💀 #shorts",
+     "description": "공 하나, 동물 둘, 그리고 아주 당황한 새. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Apport! Dog brachte… den Vogel zurück 💀 #shorts",
+     "description": "Ein Ball, zwei Tiere und ein sehr verwirrter Vogel. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
