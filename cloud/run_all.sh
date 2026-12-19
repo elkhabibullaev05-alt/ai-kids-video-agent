@@ -32,6 +32,14 @@ if [ "$(cat /root/kanal/.ytdlp_day 2>/dev/null)" != "$(date -u +%F)" ]; then
   timeout 300 pip install --break-system-packages -q -U "yt-dlp[default]" >> /root/kanal/makers_setup.log 2>&1 && \
     date -u +%F > /root/kanal/.ytdlp_day
 fi
+# 2026-12-19 watchdog: the worker stopped on 16 Dec because the laptop's C: drive filled up (WSL's disk lives on C:
+# and render work folders were never removed). Once a day delete render work folders untouched for 3+ days
+# (finished or abandoned jobs; a job still queued just re-renders) and old /tmp files.
+if [ "$(cat /root/kanal/.clean_day 2>/dev/null)" != "$(date -u +%F)" ]; then
+  find /root/kanal/*/work -mindepth 1 -maxdepth 1 -type d -mtime +3 -exec rm -rf {} + 2>/dev/null
+  find /tmp -mindepth 1 -maxdepth 1 -mtime +2 \( -name '*.mp4' -o -name '*.wav' -o -name '*.png' -o -name 'tmp*' \) -exec rm -rf {} + 2>/dev/null
+  mkdir -p /root/kanal && date -u +%F > /root/kanal/.clean_day && echo "$(date -u) cleaned, free: $(df -h / | awk 'NR==2{print $4}')" >> /root/kanal/clean.log
+fi
 PAR=${KANAL_PAR:-3}  # 2026-11-06: 10 channels now (makers are mostly ffmpeg, lighter than Blender)
 # 2026-11-09: while the owner plays a game (Call of Duty etc.) the laptop runs out of memory and Windows kills WSL
 # mid-render (jobs restarted every 20 min, git objects left empty). During a game: only 1 channel at a time.
