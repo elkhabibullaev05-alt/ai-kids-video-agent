@@ -12,6 +12,18 @@ if ! timeout 15 bash -c 'exec 3<>/dev/tcp/www.googleapis.com/443' 2>/dev/null &&
    ! timeout 15 bash -c 'exec 3<>/dev/tcp/github.com/443' 2>/dev/null; then
   mkdir -p /root/kanal; echo "$(date -u) internet yo'q - kutilmoqda" >> /root/kanal/offline.log; exit 0
 fi
+# 2026-12-19 watchdog: the worker stopped on 16 Dec because the laptop's C: drive filled up (WSL's disk lives on C:
+# and render work folders were never removed). Once a day delete render work folders untouched for 3+ days
+# (finished or abandoned jobs; a job still queued just re-renders) and old /tmp files.
+# 2026-12-20 watchdog: moved BEFORE git pull (a full disk also breaks the pull, so the fix could never arrive) and
+# also runs at once whenever less than 3 GB is free (then folders untouched for 1+ day go too).
+FREE_KB=$(df -Pk / 2>/dev/null | awk 'NR==2{print $4}')
+if [ "$(cat /root/kanal/.clean_day 2>/dev/null)" != "$(date -u +%F)" ] || [ "${FREE_KB:-9999999}" -lt 3000000 ]; then
+  AGE=3; [ "${FREE_KB:-9999999}" -lt 3000000 ] && AGE=1
+  find /root/kanal/*/work -mindepth 1 -maxdepth 1 -type d -mtime +$AGE -exec rm -rf {} + 2>/dev/null
+  find /tmp -mindepth 1 -maxdepth 1 -mtime +$((AGE-1)) \( -name '*.mp4' -o -name '*.wav' -o -name '*.png' -o -name 'tmp*' -o -name 'kanal_res' \) -exec rm -rf {} + 2>/dev/null
+  mkdir -p /root/kanal && date -u +%F > /root/kanal/.clean_day && echo "$(date -u) cleaned (age $AGE), free: $(df -h / | awk 'NR==2{print $4}')" >> /root/kanal/clean.log
+fi
 # 2026-11-06: owner can pause all channel work (e.g. so a big game download gets the whole internet):
 # cloud/pause_until holds an ISO UTC time; until then nothing starts. Pulled here so a pause pushed from outside arrives.
 # 2026-12-16 watchdog: a stale .git/refs/heads/main.lock blocked every pull/commit for 14 h -> clear old git locks first
@@ -31,14 +43,6 @@ fi
 if [ "$(cat /root/kanal/.ytdlp_day 2>/dev/null)" != "$(date -u +%F)" ]; then
   timeout 300 pip install --break-system-packages -q -U "yt-dlp[default]" >> /root/kanal/makers_setup.log 2>&1 && \
     date -u +%F > /root/kanal/.ytdlp_day
-fi
-# 2026-12-19 watchdog: the worker stopped on 16 Dec because the laptop's C: drive filled up (WSL's disk lives on C:
-# and render work folders were never removed). Once a day delete render work folders untouched for 3+ days
-# (finished or abandoned jobs; a job still queued just re-renders) and old /tmp files.
-if [ "$(cat /root/kanal/.clean_day 2>/dev/null)" != "$(date -u +%F)" ]; then
-  find /root/kanal/*/work -mindepth 1 -maxdepth 1 -type d -mtime +3 -exec rm -rf {} + 2>/dev/null
-  find /tmp -mindepth 1 -maxdepth 1 -mtime +2 \( -name '*.mp4' -o -name '*.wav' -o -name '*.png' -o -name 'tmp*' \) -exec rm -rf {} + 2>/dev/null
-  mkdir -p /root/kanal && date -u +%F > /root/kanal/.clean_day && echo "$(date -u) cleaned, free: $(df -h / | awk 'NR==2{print $4}')" >> /root/kanal/clean.log
 fi
 PAR=${KANAL_PAR:-3}  # 2026-11-06: 10 channels now (makers are mostly ffmpeg, lighter than Blender)
 # 2026-11-09: while the owner plays a game (Call of Duty etc.) the laptop runs out of memory and Windows kills WSL
