@@ -210,3 +210,15 @@ Source: cloud/growth/viral_2026-11-15.md. Shorts are the main product: 15–30 s
 
 ## maxcat — general-audience comedy 2026-11-15 (owner approved; NEWEST, overrides every older maxcat/kids rule)
 Max is NOT a kids channel any more (channels.json kids=false): write for teens/adults/families, never "for kids" framing, no learning songs/colours. Source: cloud/growth/viral_2026-11-15.md (cat Reels 10–20 s single gags reach millions). Each job = a 3:10–3:40 sitcom episode of Max (cat) + Dog built from 8–10 SELF-CONTAINED 10–20 s gags (each with its own setup and surprise ending, so any of them works alone as a Short): adult/family situations — the owner working from home, a diet, a date, the neighbour, a delivery, the vet bill, Monday morning. Beat 0 = action already happening (no intro, no greeting). Titles: "Who Told Max He Could <X>? 😭", "Max Did <X>… Wait for the End 💀" (≤ 60 chars). Little dialogue, short on-screen text lines. 2 Shorts per job = the 2 best gags (10–20 s, start beat = the gag's first beat, loop-friendly). Max and Dog keep the same look and colours in every episode. Clean humor, no violence/gore, no real brands or people.
+
+
+## vidIQ outliers 2026-12-21 (weekly vidIQ run; findings in cloud/vidiq/maxcat.md, doughbros.md) — small additions, older rules still apply
+- **maxcat** (Shorts 'curious cat cartoon'): breakouts are 12–24 s single gags with a question/suspense title + 1 emoji ("Who Drew on the Wall?!😱" 1.1M 16 s, "Will the Cat Come Out? 🐱 …" 6.2x 38 s, "Funny Cat With a Water Balloon #cat" 21 s) and "<type A> vs <type B>" comparison skits ("Keep-up moms vs look-at-that moms" 13x).
+  - Shorts `dur` 12–20 s (keep the short end; never over 20). Frame 1 = Max already mid-gag with the object visible.
+  - Add two title forms to the rotation (at most 1 of each per job): suspense "Will Max <do X>? 🐱 #shorts" and comparison "Cats vs Dogs When <situation> 😭 #shorts". Shorts titles end "#cat #shorts" (one extra searchable tag, nothing more).
+  - `thumb_text` 2–3 words naming the object/problem; the thumb beat shows Max's face + that object.
+- **doughbros** (Shorts 'funny cartoon'): the feed is meme/brainrot clips 11–25 s with 😂 titles — never copy those characters, names or clips. Usable parts: shorter Shorts and a relatable "Why does everyone…" hook.
+  - Shorts `dur` 15–24 s (was 22–28 in recent jobs). Second 1 = the transformation/squash moment, as the 2026-11-15 rule says.
+  - Shorts descriptions end with 3 hashtags `#shorts #funny #animation` (no "for kids" tags — channel is 13+).
+  - At most 1 Short per job may use a relatable form "Why Does Every <thing> Do This? 😂 #shorts"; the "Would YOU…?" Short stays first.
+- No upload counts change.
