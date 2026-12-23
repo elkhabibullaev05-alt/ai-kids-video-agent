@@ -63,6 +63,19 @@ echo "disk free: $(df -h / | awk 'NR==2{print $4}')"
 # Parallel + ExecutionTimeLimit 12 h; if the task now stops the running instance (StopExisting / short limit), WSL
 # dies with it. Show the task settings and the WSL uptime here, and put the setup.ps1 values back when they differ.
 echo "WSL uptime: $(awk '{printf "%d min", $1/60}' /proc/uptime)"
+# 2026-12-24 watchdog: WSL still restarts every 1-4 h (19:49 UTC 12-23) and kills the Blender renders. Keep a boot log
+# on disk (survives the restart) + memory, so the next report shows how often and whether memory ran out.
+UP=$(awk '{print int($1)}' /proc/uptime); BOOT=$(date -u -d "-$UP sec" +%FT%H:%M 2>/dev/null)
+mkdir -p /root/kanal; grep -q "^$BOOT" /root/kanal/boots.log 2>/dev/null || echo "$BOOT boot" >> /root/kanal/boots.log
+echo "WSL boots (last 6, UTC): $(tail -6 /root/kanal/boots.log 2>/dev/null | awk '{print $1}' | tr '\n' ' ')"
+echo "memory: $(free -m 2>/dev/null | awk '/^Mem:/{print "total "$2" MB, used "$3", free "$7" avail"} /^Swap:/{print "; swap used "$3"/"$2" MB"}' | tr -d '\n')"
+dmesg 2>/dev/null | grep -iE "out of memory|oom-kill|killed process" | tail -3 | sed 's/^/  oom: /'
+# render progress of 3D jobs (frames already on disk survive a restart: the render resumes)
+for wd in /root/kanal/*/work/*/frames; do
+  [ -d "$wd" ] || continue; n=$(ls "$wd" 2>/dev/null | grep -c '^f_'); [ "$n" -gt 0 ] || continue
+  tot=$(python3 -c "import json,sys;print(int(json.load(open(sys.argv[1]))['duration']*json.load(open(sys.argv[1])).get('fps',12)))" "${wd%/frames}/timeline.json" 2>/dev/null)
+  echo "render progress: $(echo "$wd" | cut -d/ -f4,6) $n/${tot:-?} frames, last $(date -u -r "$(ls -t "$wd"/f_* | head -1)" +%H:%M 2>/dev/null)"
+done
 PS=/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe
 if [ -x "$PS" ]; then
   timeout 60 "$PS" -NoProfile -NonInteractive -Command '

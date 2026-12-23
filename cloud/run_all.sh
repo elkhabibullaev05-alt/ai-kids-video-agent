@@ -20,7 +20,16 @@ fi
 FREE_KB=$(df -Pk / 2>/dev/null | awk 'NR==2{print $4}')
 if [ "$(cat /root/kanal/.clean_day 2>/dev/null)" != "$(date -u +%F)" ] || [ "${FREE_KB:-9999999}" -lt 3000000 ]; then
   AGE=3; [ "${FREE_KB:-9999999}" -lt 3000000 ] && AGE=1
-  find /root/kanal/*/work -mindepth 1 -maxdepth 1 -type d -mtime +$AGE -exec rm -rf {} + 2>/dev/null
+  # 2026-12-24 watchdog: the old test (-mtime on the job folder itself) also hit renders IN PROGRESS: Blender writes
+  # into work/<job>/frames, so work/<job> keeps its creation time. Dough Bros 'dads-dumplings' (started 12-15) lost
+  # its frames on 12-23 and had to start over. Now a folder goes only if NO file inside changed for AGE days and its
+  # job is no longer waiting in cloud/queue/<ch> (a queued job keeps its frames unless the disk is nearly full).
+  for wd in /root/kanal/*/work/*/; do
+    [ -d "$wd" ] || continue; wd=${wd%/}; jb=$(basename "$wd"); chd=$(basename "$(dirname "$(dirname "$wd")")")
+    [ -n "$(find "$wd" -newermt "-$AGE days" -print -quit 2>/dev/null)" ] && continue
+    [ "$AGE" -gt 1 ] && ls cloud/queue/$chd/$jb.json >/dev/null 2>&1 && continue
+    rm -rf "$wd" && echo "$(date -u) removed $wd" >> /root/kanal/clean.log
+  done
   find /tmp -mindepth 1 -maxdepth 1 -mtime +$((AGE-1)) \( -name '*.mp4' -o -name '*.wav' -o -name '*.png' -o -name 'tmp*' -o -name 'kanal_res' \) -exec rm -rf {} + 2>/dev/null
   mkdir -p /root/kanal && date -u +%F > /root/kanal/.clean_day && echo "$(date -u) cleaned (age $AGE), free: $(df -h / | awk 'NR==2{print $4}')" >> /root/kanal/clean.log
 fi
@@ -118,6 +127,10 @@ start_pool() {  # $1 = max parallel, rest = channels of this pool
       # 2026-11-06: timeout — never let one hung worker hold its slot forever
       flock -n /tmp/kanal-$ch.lock timeout -k 60 5h python3 cloud/worker.py $ch >> /root/kanal/$ch/worker.log 2>&1 &
       running=$((running+1)); sleep 5
+      # 2026-12-24 watchdog: a channel with nothing to do (paused hollow/bolt, idle) exits within seconds but still
+      # used up one of the 2 Blender slots for this whole pass -> maxcat waited 4+ h with a free slot after WSL
+      # restarted. If its lock is already free again, give the slot back.
+      flock -n /tmp/kanal-$ch.lock -c true 2>/dev/null && running=$((running-1))
     fi
   done
 }
