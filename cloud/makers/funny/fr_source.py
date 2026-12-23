@@ -117,7 +117,7 @@ class Finder:
     def candidates(self, theme, skip=()):
         """CC BY clips for a theme, best first. Double-checks status.license == creativeCommon."""
         name, q, kws = theme
-        seen, good = set(skip), []
+        seen, good, loose = set(skip), [], []
         for qq, order in ((q, "relevance"), (name.lower() + " funny compilation", "viewCount")):
             try:
                 found = self._search(qq, order)
@@ -140,17 +140,25 @@ class Finder:
                     continue
                 if cd.get("regionRestriction", {}).get("blocked") and "US" in cd["regionRestriction"]["blocked"]:
                     continue
-                if not TH.clip_ok(sn.get("title"), sn.get("description"), kws):
+                strict = TH.clip_ok(sn.get("title"), sn.get("description"), kws)
+                if not strict and not TH.clip_ok(sn.get("title"), sn.get("description"), kws, loose=True):
                     continue
                 views = int(v.get("statistics", {}).get("viewCount", 0) or 0)
                 hd = cd.get("definition") == "hd"
                 year = int((sn.get("publishedAt") or "2000")[:4])
-                good.append({"id": v["id"], "title": sn.get("title", "").strip(), "channel": sn.get("channelTitle", ""),
+                (good if strict else loose).append({"id": v["id"], "title": sn.get("title", "").strip(), "channel": sn.get("channelTitle", ""),
                              "channel_id": sn.get("channelId"), "dur": d, "views": views,
                              "score": views ** 0.5 * (1.5 if hd else 1.0) * (1.3 if year >= 2016 else 1.0)})
             if len(good) >= 9:
                 break
         good.sort(key=lambda c: -c["score"])
+        # 2026-12-23 watchdog: a theme with 1-4 strict clips was thrown away (Physics Rank 0 Shorts all morning,
+        # "themes with <5 CC clips 4"). Top it up with CC BY clips that have the theme word but no "funny" word.
+        if len(good) < 5 and loose:
+            loose.sort(key=lambda c: -c["score"])
+            add = loose[:9 - len(good)]
+            good += add
+            self.log(f"topped up with {len(add)} loose CC BY clips (theme word only)")
         # at most 2 clips per source channel, so a Short is not one creator's video re-cut
         per, out = {}, []
         for c in good:

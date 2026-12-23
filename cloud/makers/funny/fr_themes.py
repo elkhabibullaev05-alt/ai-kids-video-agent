@@ -535,10 +535,14 @@ def script(rng=random):
     return {"hook": hook, "hook_text": hook_text, "end_text": end[0], "end_say": end[1], "ranks": ranks}
 
 
-def clip_ok(title, desc, kws):
+def clip_ok(title, desc, kws, loose=False):
+    """loose=True (2026-12-23 watchdog): theme keyword in the title is enough, no 'funny word' needed — used only to
+    top up a theme that found 1-4 strict clips (money/funny made 0 Shorts for hours: 'themes with <5 CC clips 4')."""
     t = " " + (title or "").lower() + " "
     if any(re.search(r"\b" + re.escape(b) + ("" if b in BAD_PREFIX else r"s?\b"), t) for b in BAD_WORDS):
         return False
     if not any(k in t for k in kws):
         return False
+    if loose:
+        return True
     return any(w in t or w in (desc or "").lower()[:300] for w in FUNNY_WORDS)
