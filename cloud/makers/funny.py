@@ -130,7 +130,9 @@ def build(clips, theme, sc, out_dir, name, work, titles, seed, rng):
             "sources": [{"rank": r, "id": c["id"], "title": c["title"], "channel": c["channel"],
                          "peak_s": c["m"]["peak"]} for r, c in zip((5, 4, 3, 2, 1), order)],
             "render": info}
-    json.dump(item, open(os.path.join(out_dir, name + ".json"), "w"), ensure_ascii=False, indent=1)
+    _jp = os.path.join(out_dir, name + ".json")  # 2026-12-23: write atomically (a killed run left an empty .json)
+    json.dump(item, open(_jp + ".tmp", "w"), ensure_ascii=False, indent=1)
+    os.replace(_jp + ".tmp", _jp)
     log("made", name, "|", title, "|", info)
     return item, order
 

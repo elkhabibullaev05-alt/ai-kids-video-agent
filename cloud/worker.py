@@ -381,7 +381,10 @@ def browser_handoff(st):
         if not it.get("file") or not os.path.exists(it["file"]):
             st["pending"].pop(0); save_state(st); continue
         res_f = os.path.join(RES, it["job"] + ".json")
-        res = json.load(open(res_f)) if os.path.exists(res_f) else {}
+        try:
+            res = json.load(open(res_f)) if os.path.exists(res_f) else {}
+        except Exception:  # 2026-12-23: an empty/broken results file must not stop every upload
+            res = {}
         long_id = (res.get("long") or {}).get("video", "")
         after, far = short_after(it, res)
         desc = it["description"].replace("{LONG_URL}", f"https://youtu.be/{long_id}" if long_id and not far else f"https://www.youtube.com/channel/{CFG['id']}")
@@ -424,7 +427,10 @@ def do_uploads(st):
     while st["pending"]:
         it = st["pending"][0]
         res_f = os.path.join(RES, it["job"] + ".json")
-        res = json.load(open(res_f)) if os.path.exists(res_f) else {}
+        try:
+            res = json.load(open(res_f)) if os.path.exists(res_f) else {}
+        except Exception:  # 2026-12-23: an empty/broken results file must not stop every upload
+            res = {}
         long_id = (res.get("long") or {}).get("video", "")
         after, far = short_after(it, res)
         desc = it["description"].replace("{LONG_URL}", f"https://youtu.be/{long_id}" if long_id and not far else f"https://www.youtube.com/channel/{CFG['id']}")
@@ -891,7 +897,18 @@ def run_maker(st):
     status("check")
     moved, added = [], 0
     for jf in sorted(glob.glob(os.path.join(out, "*.json"))):
-        it = json.load(open(jf))
+        # 2026-12-23 watchdog: Funny Rank sat in "error: Expecting value: line 1 column 1" every 20 min from ~09:30 UTC
+        # (no new Shorts made): a maker run died while writing made/<name>.json, the empty file stayed, the maker was
+        # never started again. A broken made file is moved to made/bad/ and the maker runs again next time.
+        try:
+            it = json.load(open(jf))
+            if not isinstance(it, dict) or not it.get("file") or not os.path.exists(os.path.join(out, os.path.basename(it["file"]))):
+                raise ValueError("no video file next to it")
+        except Exception as e:
+            bad = os.path.join(out, "bad"); os.makedirs(bad, exist_ok=True)
+            os.replace(jf, os.path.join(bad, os.path.basename(jf) + "." + str(int(time.time()))))
+            log("broken made file moved to made/bad:", os.path.basename(jf), str(e)[:160])
+            continue
         it["file"] = os.path.join(out, os.path.basename(it["file"]))
         if it.get("thumb"):
             it["thumb"] = os.path.join(out, os.path.basename(it["thumb"]))
@@ -1043,7 +1060,11 @@ if __name__ == "__main__":
     except Exception as e:
         log(traceback.format_exc())
         try:
-            status("error", error=str(e)[-500:]); push("error", [RES])
+            # 2026-12-23 watchdog: "Expecting value: line 1 column 1" alone did not say which file/line failed
+            tb = [f for f in traceback.extract_tb(e.__traceback__) if "/cloud/" in f.filename.replace("\\", "/")] or \
+                traceback.extract_tb(e.__traceback__)
+            where = f" @ {os.path.basename(tb[-1].filename)}:{tb[-1].lineno} {tb[-1].name}" if tb else ""
+            status("error", error=(str(e)[-440:] + where)); push("error", [RES])
         except Exception:
             pass
         sys.exit(1)
