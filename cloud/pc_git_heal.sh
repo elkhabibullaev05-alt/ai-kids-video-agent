@@ -57,6 +57,26 @@ else echo "PUSH: XATO"; sed 's/^/  /' /tmp/kp.err | head -5
   timeout 25 ssh -i /root/.ssh/kanal_deploy -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20 -o StrictHostKeyChecking=accept-new -p 443 -T git@ssh.github.com 2>&1 | head -2 | sed 's/^/  ssh test: /'
 fi
 echo "disk free: $(df -h / | awk 'NR==2{print $4}')"
+# 2026-12-23 watchdog: since the laptop came back (12-23 06:50 UTC) WSL restarted every ~20 min (worker PIDs ~742
+# with < 20 min uptime in every report) -> maxcat/doughbros Blender renders (hours) were killed mid-render and
+# restarted 14 times, Dough Bros got nothing since 12-17. setup.ps1 registers KanalWorker with MultipleInstances
+# Parallel + ExecutionTimeLimit 12 h; if the task now stops the running instance (StopExisting / short limit), WSL
+# dies with it. Show the task settings and the WSL uptime here, and put the setup.ps1 values back when they differ.
+echo "WSL uptime: $(awk '{printf "%d min", $1/60}' /proc/uptime)"
+PS=/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe
+if [ -x "$PS" ]; then
+  timeout 60 "$PS" -NoProfile -NonInteractive -Command '
+    $t = Get-ScheduledTask -TaskName KanalWorker -ErrorAction SilentlyContinue
+    if (-not $t) { "KanalWorker task: NOT FOUND"; exit }
+    $s = $t.Settings; $lim = $s.ExecutionTimeLimit
+    "KanalWorker task: state=$($t.State) instances=$($s.MultipleInstances) limit=$lim"
+    $h = 99; if ($lim -and $lim -ne "PT0S") { try { $h = [System.Xml.XmlConvert]::ToTimeSpan($lim).TotalHours } catch {} }
+    if ("$($s.MultipleInstances)" -ne "Parallel" -or $h -lt 6) {
+      $s.MultipleInstances = "Parallel"; $s.ExecutionTimeLimit = "PT12H"
+      try { Set-ScheduledTask -TaskName KanalWorker -Settings $s -ErrorAction Stop | Out-Null; "KanalWorker task: fixed -> Parallel, PT12H (setup.ps1 values)" }
+      catch { "KanalWorker task: fix failed: $($_.Exception.Message)" }
+    }' 2>&1 | tr -d '\r' | head -4
+fi
 for ch in maxcat doughbros hollow bolt roblox funny money ufc sleep doodle milo; do
   echo "--- $ch: $(python3 -c "import json;d=json.load(open('cloud/results/$ch/status.json'));print(d.get('time'),d.get('stage'),d.get('error','')[:150])" 2>/dev/null)"
   tail -4 /root/kanal/$ch/worker.log 2>/dev/null | cut -c1-220 | sed 's/^/    /'
@@ -65,7 +85,7 @@ done
 echo "--- stale locks (run_all.sh unstick_locks):"; tail -5 /root/kanal/stale_lock.log 2>/dev/null | sed "s/^/    /"
 # 2026-11-16 watchdog: funny/money/roblox silent since 15 Nov 17:50 UTC and Documents is not always connected to the
 # cloud watchdog -> also show running workers + held locks, and push this report to GitHub (cloud/results/pc_holat.txt).
-echo "--- running workers (pid, seconds, cmd):"; ps -eo pid,etimes,args 2>/dev/null | grep -E "worker\.py|makers/|yt-dlp|ffmpeg" | grep -v grep | cut -c1-160 | head -20 | sed 's/^/    /'
+echo "--- running workers (pid, seconds, cmd):"; ps -eo pid,etimes,args 2>/dev/null | grep -E "worker\.py|makers/|yt-dlp|ffmpeg|blender" | grep -v grep | cut -c1-160 | head -20 | sed 's/^/    /'
 echo "--- held channel locks:"; for lf in /tmp/kanal-*.lock; do [ -e "$lf" ] && { flock -n "$lf" -c true 2>/dev/null && echo "    $lf free" || echo "    $lf HELD"; }; done
 } > /tmp/kanal_holat.txt 2>&1
 [ -n "$OUT" ] && cp -f /tmp/kanal_holat.txt "$OUT"
