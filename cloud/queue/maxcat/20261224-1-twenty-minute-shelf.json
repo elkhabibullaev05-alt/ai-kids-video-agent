@@ -1,0 +1,1332 @@
+{
+ "id": "20261224-1-twenty-minute-shelf",
+ "plot": "Grandma's new flat-pack bookshelf says 'easy, 20 minutes, two people', so Max and Dog build it while she times them, through a box Max won't leave, an upside-down manual, screws Max pushes under the sofa and a wet tool; it stands in time but one screw is left over, Max nearly takes it all apart, and Mouse shows the bag held one spare on purpose.",
+ "script": {
+  "title": "Max vs the 20-Minute Shelf",
+  "lead_in": 0,
+  "set": {
+   "place": "house",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   }
+  },
+  "props": [
+   {
+    "id": "box",
+    "type": "box",
+    "color": [
+     0.72,
+     0.55,
+     0.35
+    ],
+    "at": [
+     1.0,
+     10.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.6
+   },
+   {
+    "id": "pieces",
+    "type": "box",
+    "color": [
+     0.85,
+     0.7,
+     0.5
+    ],
+    "at": [
+     2.0,
+     8.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.3
+   },
+   {
+    "id": "timer",
+    "type": "star",
+    "color": "red",
+    "at": [
+     -6.0,
+     10.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.15
+   },
+   {
+    "id": "manual",
+    "type": "box",
+    "color": [
+     0.97,
+     0.97,
+     0.95
+    ],
+    "at": [
+     2.5,
+     9.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.2
+   },
+   {
+    "id": "screws",
+    "type": "star",
+    "color": [
+     0.75,
+     0.75,
+     0.8
+    ],
+    "at": [
+     1.5,
+     7.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.12
+   },
+   {
+    "id": "allen",
+    "type": "key",
+    "color": [
+     0.5,
+     0.5,
+     0.55
+    ],
+    "at": [
+     2.5,
+     8.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.2
+   },
+   {
+    "id": "shelf",
+    "type": "box",
+    "color": [
+     0.8,
+     0.62,
+     0.4
+    ],
+    "at": [
+     1.0,
+     11.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.9
+   },
+   {
+    "id": "marble",
+    "type": "ball",
+    "color": "blue",
+    "at": [
+     1.0,
+     11.0,
+     0.6
+    ],
+    "visible": false,
+    "scale": 0.12
+   },
+   {
+    "id": "spare",
+    "type": "star",
+    "color": [
+     0.85,
+     0.85,
+     0.9
+    ],
+    "at": [
+     2.0,
+     8.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.15
+   },
+   {
+    "id": "books",
+    "type": "box",
+    "color": [
+     0.2,
+     0.4,
+     0.8
+    ],
+    "at": [
+     1.0,
+     11.3,
+     0.5
+    ],
+    "visible": false,
+    "scale": 0.3
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Grandma's new shelf is here! Open it! Open it now!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:0,8"
+     ],
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2,9"
+     ]
+    ],
+    "text": "EASY. 20 MINUTES.",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "I'll open it! I'm great at opening! Watch my teeth!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:1.5,9.5"
+     ],
+     [
+      "box",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog opened it from the bottom. Two hundred pieces hit the rug.",
+    "cam": "prop:pieces",
+    "do": [
+     [
+      "pieces",
+      "show"
+     ],
+     [
+      "pieces",
+      "bounce"
+     ],
+     [
+      "max",
+      "to:-1,8"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "The box says easy. Twenty minutes. Two people.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-5,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Two people? Grandma, we are a cat and a dog.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Then you two build it. I'll time you.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "to:-6,9"
+     ],
+     [
+      "timer",
+      "show"
+     ]
+    ],
+    "text": "20:00",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "Twenty minutes for a whole shelf? Can we really do it?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Max climbed into the empty box.",
+    "cam": "prop:box",
+    "do": [
+     [
+      "max",
+      "to:1,10"
+     ],
+     [
+      "box",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "This box is mine now. I live here. Build around me.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max, sweetheart, the box goes in the recycling.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Then recycle me too. I am not leaving my house.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Fine. I'll build. You supervise from your little house.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:2.5,9"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I heard building! I love building! I can't hold anything!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:3,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The manual had no words. Only drawings of a smiling little man.",
+    "cam": "prop:manual",
+    "do": [
+     [
+      "manual",
+      "show"
+     ],
+     [
+      "manual",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Look at his face. He is smiling. He is lying to us.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Step one. Put piece A on piece B. Which one is A?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "manual",
+      "to:dog"
+     ],
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Dog, you're holding the manual upside down.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:0.5,7"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "That explains why the little man is standing on his head.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "The bag says twenty-five screws. The drawings show twenty-four.",
+    "cam": "prop:screws",
+    "do": [
+     [
+      "screws",
+      "show"
+     ],
+     [
+      "screws",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Minute three. Mouse dropped one screw on the floor.",
+    "cam": "prop:screws",
+    "do": [
+     [
+      "screws",
+      "bounce"
+     ]
+    ],
+    "text": "MINUTE 3",
+    "hold": 0.4
+   },
+   {
+    "who": "narr",
+    "say": "Dog picked it up and gave it right back. Good dog.",
+    "cam": "two:dog,mouse",
+    "do": [
+     [
+      "dog",
+      "to:1,7.5"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Max pushed it under the sofa.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-1,8"
+     ],
+     [
+      "screws",
+      "to:-5,8"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max! Why would you do that?",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It was looking at me. So I pushed it. That's cat law.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Three more screws went under the sofa. Slowly. Looking at Grandma.",
+    "cam": "prop:screws",
+    "do": [
+     [
+      "screws",
+      "spin"
+     ],
+     [
+      "screws",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max. I can see you. I can see your paw.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "This paw? It does what it wants. I'm only attached to it.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Ten minutes gone! I see one side of a shelf.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-5,9"
+     ]
+    ],
+    "text": "10 MINUTES LEFT",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "One side is good! A shelf with one side is a ladder!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Okay. Out of the box. Professional cat mode.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:0.5,9.5"
+     ],
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Step five needs the tiny tool. The little bent key.",
+    "cam": "prop:allen",
+    "do": [
+     [
+      "allen",
+      "show"
+     ],
+     [
+      "allen",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "A little bent stick! For me? I'll keep it very safe.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "allen",
+      "to:dog"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog kept it safe. In his mouth. Under his tongue.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Dog, we need that tool. Please open.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:1,8"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Okay. It's a little bit wet now. Sorry.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "allen",
+      "drop:dog"
+     ],
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Minute fourteen. The shelf stood up.",
+    "cam": "prop:shelf",
+    "do": [
+     [
+      "shelf",
+      "show"
+     ],
+     [
+      "shelf",
+      "bounce"
+     ]
+    ],
+    "text": "MINUTE 14",
+    "hold": 0.4
+   },
+   {
+    "who": "bird",
+    "say": "Beautiful! But why is the pretty side facing the wall?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:3,12"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's not backwards. It's a shelf for the wall to enjoy.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Turn it around, please. I'd like to enjoy it too.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "They turned the shelf around. Max was still inside it.",
+    "cam": "wide",
+    "do": [
+     [
+      "shelf",
+      "spin"
+     ],
+     [
+      "max",
+      "to:1,11.5"
+     ],
+     [
+      "dog",
+      "to:2.5,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Hello? Why is it dark? Why is everything wood?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Bottom shelf. Little door. Push. Out you come.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "max",
+      "to:0,9.5"
+     ],
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Wobble test. If my marble rolls, the shelf is crooked.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "marble",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The marble sat on the shelf. It did not roll.",
+    "cam": "prop:marble",
+    "do": [
+     [
+      "marble",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "It didn't roll! The shelf is perfect! We're real builders!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Max looked at the marble. And the marble looked at Max.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "One tap. The marble rolled off and under the sofa too.",
+    "cam": "prop:marble",
+    "do": [
+     [
+      "marble",
+      "to:-5,8"
+     ],
+     [
+      "marble",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "That wasn't the shelf, Max. That was you.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Two minutes left! Is my shelf finished or not?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-4,9"
+     ]
+    ],
+    "text": "2 MINUTES LEFT",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "Finished! Every step! Every screw! Wait. What is that?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "On the rug, all alone, sat one shiny silver screw.",
+    "cam": "prop:spare",
+    "do": [
+     [
+      "spare",
+      "show"
+     ],
+     [
+      "spare",
+      "bounce"
+     ]
+    ],
+    "text": "ONE LEFT OVER",
+    "hold": 0.6
+   },
+   {
+    "who": "max",
+    "say": "One left over? Then something in this shelf is missing a screw!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Nobody touch it! Not a paw! Not a feather!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'll take the whole shelf apart. I can do it!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:1,10.5"
+     ],
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max grabbed the tool. Dog grabbed Max. Bird grabbed Dog.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:1.5,9.5"
+     ],
+     [
+      "bird",
+      "to:2,10.5"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Stop! Everybody stop! Remember the bag of screws?",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ],
+     [
+      "all",
+      "look:mouse"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Twenty-five in the bag. Twenty-four in the drawings.",
+    "cam": "prop:manual",
+    "do": [
+     [
+      "manual",
+      "show"
+     ],
+     [
+      "manual",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "The last page says it. One spare screw. Keep it.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The shelf was missing nothing. The screw was extra. On purpose.",
+    "cam": "prop:spare",
+    "do": [
+     [
+      "spare",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "So I almost broke a perfect shelf for nothing?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Yes. And it was the best thing I've seen all week.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The timer rang. Nineteen minutes and fifty-nine seconds.",
+    "cam": "prop:timer",
+    "do": [
+     [
+      "timer",
+      "bounce"
+     ]
+    ],
+    "text": "19:59!",
+    "hold": 0.6
+   },
+   {
+    "who": "grandma",
+    "say": "You did it! In time! My clever little builders!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma put her books on it. It didn't wobble once.",
+    "cam": "prop:shelf",
+    "do": [
+     [
+      "books",
+      "show"
+     ],
+     [
+      "grandma",
+      "to:-1,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma gave Max the spare screw. Keep it safe, she said.",
+    "cam": "prop:spare",
+    "do": [
+     [
+      "spare",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Safe. Of course. Somewhere very, very safe.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max set it on the edge of the shelf. And stared.",
+    "cam": "prop:spare",
+    "do": [
+     [
+      "spare",
+      "to:1,11.5"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max. No. Don't you dare.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max dared.",
+    "cam": "close:max",
+    "do": [
+     [
+      "spare",
+      "vanish"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'll get it! Under the sofa is my favorite place!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:-4,8"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Tomorrow: Grandma looks under the sofa. And finds everything.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Easy 20 Minutes? Max vs Grandma's New Shelf 💀",
+  "description": "\"This box is mine now. I live here. Build around me.\" 🐱\nGrandma's new bookshelf says: easy, 20 minutes, two people. They are a cat and a dog. A manual with no words, screws under the sofa… and at the end, ONE screw left over.\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "flat pack furniture",
+   "assembling furniture fail",
+   "diy fail",
+   "bookshelf",
+   "funny animals",
+   "cat comedy",
+   "dog comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat"
+  ],
+  "thumb_text": "ONE LEFT?!",
+  "thumb_beat": 51,
+  "localizations": {
+   "es": {
+    "title": "¿Fácil en 20 minutos? Max contra la estantería nueva 💀",
+    "description": "\"Esta caja ahora es mía. Vivo aquí. Construyan alrededor de mí.\" 🐱\nLa estantería nueva de la abuela dice: fácil, 20 minutos, dos personas. Pero son un gato y un perro. Un manual sin palabras, tornillos debajo del sofá… y al final sobra UN tornillo.\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "Fácil em 20 minutos? Max contra a estante nova 💀",
+    "description": "\"Essa caixa agora é minha. Eu moro aqui. Montem em volta de mim.\" 🐱\nA estante nova da vovó diz: fácil, 20 minutos, duas pessoas. Mas eles são um gato e um cachorro. Um manual sem palavras, parafusos debaixo do sofá… e no fim sobra UM parafuso.\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "سهل في ٢٠ دقيقة؟ ماكس ضد الرف الجديد 💀",
+    "description": "\"هذا الصندوق لي الآن. أنا أعيش هنا. ابنوا من حولي.\" 🐱\nرف الجدة الجديد مكتوب عليه: سهل، ٢٠ دقيقة، شخصان. لكنهما قطّ وكلب. دليل بلا كلمات، ومسامير تحت الأريكة… وفي النهاية يبقى مسمار واحد زائد.\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "Facile en 20 minutes ? Max contre la nouvelle étagère 💀",
+    "description": "« Ce carton est à moi. J'habite ici. Construisez autour de moi. » 🐱\nLa nouvelle étagère de Mamie dit : facile, 20 minutes, deux personnes. Mais c'est un chat et un chien. Une notice sans mots, des vis sous le canapé… et à la fin, il reste UNE vis.\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "20分でカンタン？マックスvs新しい本棚 💀",
+    "description": "「この箱はもうぼくの家。ぼくのまわりに組み立てて」🐱\nおばあちゃんの新しい本棚の箱には「カンタン、20分、2人で」。でも組み立てるのはネコとイヌ。文字のない説明書、ソファの下に消えるネジ…そして最後にネジが1本あまる。\n#MaxTheCuriousCat #ネコとイヌ #おもしろペット"
+   },
+   "ko": {
+    "title": "20분이면 쉽다고? 맥스 vs 새 책장 💀",
+    "description": "\"이 상자는 이제 내 거야. 여기 살 거야. 나를 두고 조립해.\" 🐱\n할머니의 새 책장 상자에는 '쉬움, 20분, 2인'. 하지만 조립하는 건 고양이와 강아지. 글자 없는 설명서, 소파 밑으로 사라지는 나사… 그리고 마지막에 나사 하나가 남는다.\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "Einfach in 20 Minuten? Max gegen das neue Regal 💀",
+    "description": "„Dieser Karton gehört jetzt mir. Ich wohne hier. Baut um mich herum.“ 🐱\nAuf Omas neuem Regal steht: einfach, 20 Minuten, zwei Personen. Aber es sind eine Katze und ein Hund. Eine Anleitung ohne Worte, Schrauben unterm Sofa… und am Ende bleibt EINE Schraube übrig.\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 7,
+   "dur": 16,
+   "top": "WHOSE BOX IS IT?",
+   "title": "Will Max Ever Get Out of the Box? 🐱 #cat #shorts",
+   "description": "Grandma needs the box for recycling. Max needs it for living. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "cat in a box"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿Saldrá Max alguna vez de la caja? 🐱 #cat #shorts",
+     "description": "La abuela necesita la caja para reciclar. Max la necesita para vivir. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Max vai sair da caixa algum dia? 🐱 #cat #shorts",
+     "description": "A vovó precisa da caixa para reciclar. O Max precisa dela para morar. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "هل سيخرج ماكس من الصندوق يومًا؟ 🐱 #cat #shorts",
+     "description": "الجدة تريد الصندوق لإعادة التدوير. وماكس يريده ليسكن فيه. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Max sortira-t-il un jour du carton ? 🐱 #cat #shorts",
+     "description": "Mamie veut recycler le carton. Max veut y habiter. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "マックスは箱から出てくる？🐱 #cat #shorts",
+     "description": "おばあちゃんは箱をリサイクルしたい。マックスは箱に住みたい。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "맥스는 상자에서 나올까? 🐱 #cat #shorts",
+     "description": "할머니는 상자를 재활용하고 싶고, 맥스는 그 안에서 살고 싶다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Kommt Max jemals aus dem Karton? 🐱 #cat #shorts",
+     "description": "Oma will den Karton recyceln. Max will darin wohnen. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 19,
+   "dur": 18,
+   "top": "YOU DROP A SCREW…",
+   "title": "Cats vs Dogs When You Drop a Screw 😭 #cat #shorts",
+   "description": "The dog brings it back. The cat has other plans. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "cats vs dogs",
+    "funny cat"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Gatos vs perros cuando se te cae un tornillo 😭 #cat #shorts",
+     "description": "El perro lo devuelve. El gato tiene otros planes. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Gatos vs cachorros quando cai um parafuso 😭 #cat #shorts",
+     "description": "O cachorro devolve. O gato tem outros planos. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "القطط ضد الكلاب عندما يسقط منك مسمار 😭 #cat #shorts",
+     "description": "الكلب يعيده إليك. أما القط فلديه خطة أخرى. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Chats vs chiens quand une vis tombe 😭 #cat #shorts",
+     "description": "Le chien la rapporte. Le chat a d'autres projets. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ネジを落としたときのネコvsイヌ 😭 #cat #shorts",
+     "description": "イヌは拾って持ってくる。ネコには別の考えがある。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "나사를 떨어뜨렸을 때 고양이 vs 강아지 😭 #cat #shorts",
+     "description": "강아지는 주워서 가져온다. 고양이는 다른 계획이 있다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Katzen vs Hunde, wenn eine Schraube runterfällt 😭 #cat #shorts",
+     "description": "Der Hund bringt sie zurück. Die Katze hat andere Pläne. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
