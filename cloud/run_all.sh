@@ -163,4 +163,19 @@ if [ -s /root/kanal/cod2/token.json ] && [ -f cloud/cod/cod_upload.py ]; then
 fi
 start_pool $PARMK $mk
 start_pool $PAR3D $d3
+# 2026-12-24 06 UTC watchdog: WSL restarted 5x in 4 h (boots exactly at task start times) and every restart killed the
+# Dough Bros / Max Blender renders (Dough Bros: nothing published since 12-17). Most likely Windows goes to sleep
+# while a render runs and the 20-min task wakes it with a fresh WSL. While any 3D render lock is held, ask Windows
+# to stay awake (SetThreadExecutionState ES_CONTINUOUS|ES_SYSTEM_REQUIRED, the same request a video player makes;
+# no power setting is changed, the request ends with the process). Max 6 h per pass, one keeper at a time.
+# The encoded command = Add-Type SetThreadExecutionState from kernel32; call it with 0x80000001; Start-Sleep 300.
+PSX=/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe
+if [ -x "$PSX" ]; then
+  ( flock -n 5 || exit 0; end=$(( $(date +%s) + 21600 ))
+    while [ $(date +%s) -lt $end ]; do
+      busy=""; for ch in $d3; do flock -n /tmp/kanal-$ch.lock -c true 2>/dev/null || busy=1; done
+      [ -n "$busy" ] || break
+      timeout 400 "$PSX" -NoProfile -NonInteractive -EncodedCommand QQBkAGQALQBUAHkAcABlACAALQBOAGEAbQBlACAAQQAgAC0ATgBhAG0AZQBzAHAAYQBjAGUAIABXACAALQBNAGUAbQBiAGUAcgBEAGUAZgBpAG4AaQB0AGkAbwBuACAAJwBbAEQAbABsAEkAbQBwAG8AcgB0ACgAIgBrAGUAcgBuAGUAbAAzADIALgBkAGwAbAAiACkAXQAgAHAAdQBiAGwAaQBjACAAcwB0AGEAdABpAGMAIABlAHgAdABlAHIAbgAgAHUAaQBuAHQAIABTAGUAdABUAGgAcgBlAGEAZABFAHgAZQBjAHUAdABpAG8AbgBTAHQAYQB0AGUAKAB1AGkAbgB0ACAAZgApADsAJwA7ACAAWwBXAC4AQQBdADoAOgBTAGUAdABUAGgAcgBlAGEAZABFAHgAZQBjAHUAdABpAG8AbgBTAHQAYQB0AGUAKAAyADEANAA3ADQAOAAzADYANAA5ACkAIAB8ACAATwB1AHQALQBOAHUAbABsADsAIABTAHQAYQByAHQALQBTAGwAZQBlAHAAIAAzADAAMAA= >/dev/null 2>&1 || sleep 60
+    done ) 5>/tmp/kanal-awake.lock &
+fi
 wait

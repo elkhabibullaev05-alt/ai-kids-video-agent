@@ -88,7 +88,15 @@ if [ -x "$PS" ]; then
       $s.MultipleInstances = "Parallel"; $s.ExecutionTimeLimit = "PT12H"
       try { Set-ScheduledTask -TaskName KanalWorker -Settings $s -ErrorAction Stop | Out-Null; "KanalWorker task: fixed -> Parallel, PT12H (setup.ps1 values)" }
       catch { "KanalWorker task: fix failed: $($_.Exception.Message)" }
-    }' 2>&1 | tr -d '\r' | head -4
+    }
+    # 2026-12-24 06 UTC watchdog: WSL boots land exactly on KanalWorker start times (:09/:29/:49) -> WSL was already
+    # gone when the task fired, i.e. Windows slept/hibernated in between and the task woke it. Show the last
+    # sleep/wake events (read only) so the next report proves or rules out sleep.
+    try { $ev = Get-WinEvent -FilterHashtable @{LogName="System"; Id=42,107,506,507,1; StartTime=(Get-Date).AddHours(-6)} -MaxEvents 8 -ErrorAction Stop |
+            Where-Object { $_.ProviderName -match "Kernel-Power|Power-Troubleshooter" }
+          "sleep/wake events (6 h): " + (($ev | ForEach-Object { $_.TimeCreated.ToUniversalTime().ToString("HH:mm") + "=" + $(switch ($_.Id) { 42 {"sleep"} 107 {"resume"} 506 {"standby"} 507 {"standby-exit"} 1 {"wake"} }) }) -join " ")
+    } catch { "sleep/wake events (6 h): none" }
+    $p = (powercfg /getactivescheme) -join ""; "power plan: $p"' 2>&1 | tr -d '\r' | head -8
 fi
 for ch in maxcat doughbros hollow bolt roblox funny money ufc sleep doodle milo; do
   echo "--- $ch: $(python3 -c "import json;d=json.load(open('cloud/results/$ch/status.json'));print(d.get('time'),d.get('stage'),d.get('error','')[:150])" 2>/dev/null)"
