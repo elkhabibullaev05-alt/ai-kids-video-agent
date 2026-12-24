@@ -80,7 +80,10 @@ fi
 # light ffmpeg "maker" channels (funny = 12 Shorts/day, money, ufc, sleep, roblox) waited for hours -> Funny Rank starved.
 MAKERS="funny money ufc sleep roblox doodle milo"
 TOP="funny money roblox"  # 2026-11-15 owner: top channels by views get the light slots first (MW4 has its own uploader below)
-PAR3D=${KANAL_PAR3D:-2}; PARMK=${KANAL_PARMK:-6}  # 2026-11-09: all 5 light makers at once — idle ones exit in seconds; with 2 slots Funny waited behind idle channels
+# 2026-12-25 watchdog: WSL died every time TWO Blender renders ran at once (12-24: Dough Bros rendered alone 17:11-17:51
+# fine, Max started 17:50 -> both stopped 17:51, WSL rebooted; 15:31-17:09 both started each pass and died before frame 1,
+# WSL rebooted every 20 min). Dough Bros has published nothing since 12-17. One 3D render at a time until memory is proven.
+PAR3D=${KANAL_PAR3D:-1}; PARMK=${KANAL_PARMK:-6}  # 2026-11-09: all 5 light makers at once — idle ones exit in seconds; with 2 slots Funny waited behind idle channels
 [ "$PAR" = "1" ] && { PAR3D=1; PARMK=4; }  # 2026-11-17: 3 -> 4 (TOP alone filled 3; light ffmpeg makers)   # a game is running: one 3D render, light makers still run
 for ch in $CHS; do
   mkdir -p /root/kanal/$ch
@@ -163,6 +166,13 @@ if [ -s /root/kanal/cod2/token.json ] && [ -f cloud/cod/cod_upload.py ]; then
 fi
 start_pool $PARMK $mk
 start_pool $PAR3D $d3
+# 2026-12-25 watchdog: memory log once a minute on disk (survives a WSL restart) -> pc_git_heal.sh shows the last
+# lines before each boot, so the report proves or rules out running out of memory.
+( flock -n 4 || exit 0; end=$(( $(date +%s) + 1140 ))
+  while [ $(date +%s) -lt $end ]; do
+    echo "$(date -u +%FT%H:%M) $(free -m | awk '/^Mem:/{print "used "$3" avail "$7} /^Swap:/{print "swap "$3}' | tr '\n' ' ') blender=$(pgrep -c blender)" >> /root/kanal/mem.log
+    sleep 60
+  done; tail -3000 /root/kanal/mem.log > /root/kanal/mem.tmp && mv -f /root/kanal/mem.tmp /root/kanal/mem.log ) 4>/tmp/kanal-mem.lock &
 # 2026-12-24 06 UTC watchdog: WSL restarted 5x in 4 h (boots exactly at task start times) and every restart killed the
 # Dough Bros / Max Blender renders (Dough Bros: nothing published since 12-17). Most likely Windows goes to sleep
 # while a render runs and the 20-min task wakes it with a fresh WSL. While any 3D render lock is held, ask Windows

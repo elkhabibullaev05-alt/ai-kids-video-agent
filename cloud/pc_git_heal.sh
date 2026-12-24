@@ -69,6 +69,7 @@ UP=$(awk '{print int($1)}' /proc/uptime); BOOT=$(date -u -d "-$UP sec" +%FT%H:%M
 mkdir -p /root/kanal; grep -q "^$BOOT" /root/kanal/boots.log 2>/dev/null || echo "$BOOT boot" >> /root/kanal/boots.log
 echo "WSL boots (last 6, UTC): $(tail -6 /root/kanal/boots.log 2>/dev/null | awk '{print $1}' | tr '\n' ' ')"
 echo "memory: $(free -m 2>/dev/null | awk '/^Mem:/{print "total "$2" MB, used "$3", free "$7" avail"} /^Swap:/{print "; swap used "$3"/"$2" MB"}' | tr -d '\n')"
+tail -4 /root/kanal/mem.log 2>/dev/null | sed "s/^/  mem.log (last before now): /"  # 2026-12-25 watchdog
 dmesg 2>/dev/null | grep -iE "out of memory|oom-kill|killed process" | tail -3 | sed 's/^/  oom: /'
 # render progress of 3D jobs (frames already on disk survive a restart: the render resumes)
 for wd in /root/kanal/*/work/*/frames; do
