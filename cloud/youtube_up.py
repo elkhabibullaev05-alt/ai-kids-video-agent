@@ -156,7 +156,9 @@ def upload(yt, path, title, description, tags, publish_at, kids, category="1", l
             break
         except HttpError as e:
             r = _reason(e)
-            if "quota" in r.lower() or "uploadLimitExceeded" in r:
+            # 2026-12-24 review: the daily upload cap also comes back as reason 'rateLimitExceeded' with "Quota exceeded
+            # for quota metric 'Video Uploads'" — it was raised as a plain error (status error, no browser handoff).
+            if "quota" in r.lower() or "uploadLimitExceeded" in r or "Video Uploads" in str(e):
                 raise Quota(r)
             if e.resp.status == 400 and body["status"].pop("containsSyntheticMedia", None) and attempt == 0:
                 continue  # API without the disclosure field → upload anyway, owner ticks it in Studio

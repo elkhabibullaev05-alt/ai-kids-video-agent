@@ -411,7 +411,13 @@ def pick_themes(titles, home, n, rng=random, skip=()):
     look = {"snow": "#winter", "ski": "#winter", "ice": "#winter", "icy": "#winter", "sled": "#winter",
             "sledding": "#winter", "frozen": "#winter", "snowboard": "#winter", "snowball": "#winter", "snowman": "#winter", "plow": "#winter",
             "skating": "#winter", "hockey": "#winter", "winter": "#winter", "jump": "#air", "trampoline": "#air",
-            "diving": "#air", "dive": "#air", "cliff": "#air", "bungee": "#air"}
+            "diving": "#air", "dive": "#air", "cliff": "#air", "bungee": "#air",
+            # 2026-12-24 review: Funny Rank ran Beach + Pool (12-23) and Cliff Jump + Kayak (12-24) inside a day, Physics
+            # Rank Dock Jump + Waterskiing 14 h apart — one 'people falling into water' look with no shared word.
+            "water": "#water", "pool": "#water", "beach": "#water", "kayak": "#water", "canoe": "#water",
+            "boat": "#water", "dock": "#water", "fishing": "#water", "swimming": "#water", "surf": "#water",
+            "surfing": "#water", "waterskiing": "#water", "lake": "#water", "river": "#water", "raft": "#water",
+            "rafting": "#water", "paddle": "#water", "splash": "#water", "jetski": "#water", "wakeboard": "#water", "tubing": "#water"}
     kw = lambda s: {x for w in _norm(s).split() if w not in gen for x in (w.rstrip("s"), look.get(w.rstrip("s")))
                     if x}
     seen = set()
