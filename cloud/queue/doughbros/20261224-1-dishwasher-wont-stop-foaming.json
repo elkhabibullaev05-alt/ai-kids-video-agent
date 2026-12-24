@@ -1,0 +1,1171 @@
+{
+ "id": "20261224-1-dishwasher-wont-stop-foaming",
+ "plot": "Mia waits up for the 'glowing eyes', runs the dishwasher with dish soap as a surprise for Mom and falls asleep on a chair; foam floods the kitchen at night, one bubble dims Crispy's ember, Bup and Zeek's try to shut the door only blows it open, until Pim notices the foam never touches the olive-oil puddle he spilled — oil pops bubbles, the foam collapses and mops the floor, Mom thanks Mia instead of blaming her, and Mia, carried upstairs, counts the pantry: 'one, two, three, four, five.'",
+ "script": {
+  "title": "The Dishwasher Won't Stop Foaming!",
+  "set": {
+   "place": "kitchen",
+   "time": "night"
+  },
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "washer",
+    "type": "box",
+    "color": [
+     0.72,
+     0.74,
+     0.78
+    ],
+    "on": null,
+    "at": [
+     3,
+     14,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.6
+   },
+   {
+    "id": "soap",
+    "type": "box",
+    "color": [
+     0.2,
+     0.8,
+     0.3
+    ],
+    "on": null,
+    "at": [
+     -5,
+     12,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.35
+   },
+   {
+    "id": "oil",
+    "type": "cone",
+    "color": [
+     0.85,
+     0.7,
+     0.2
+    ],
+    "on": null,
+    "at": [
+     -4,
+     7,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.55
+   },
+   {
+    "id": "foam1",
+    "type": "ball",
+    "color": [
+     0.96,
+     0.97,
+     1.0
+    ],
+    "on": null,
+    "at": [
+     2,
+     11,
+     0.2
+    ],
+    "visible": true,
+    "scale": 0.8
+   },
+   {
+    "id": "foam2",
+    "type": "ball",
+    "color": [
+     0.96,
+     0.97,
+     1.0
+    ],
+    "on": null,
+    "at": [
+     0,
+     12,
+     0.2
+    ],
+    "visible": false,
+    "scale": 1.1
+   },
+   {
+    "id": "foam3",
+    "type": "ball",
+    "color": [
+     0.96,
+     0.97,
+     1.0
+    ],
+    "on": null,
+    "at": [
+     6,
+     11,
+     0.2
+    ],
+    "visible": false,
+    "scale": 1.4
+   },
+   {
+    "id": "foam4",
+    "type": "ball",
+    "color": [
+     0.96,
+     0.97,
+     1.0
+    ],
+    "on": null,
+    "at": [
+     3,
+     10,
+     0.3
+    ],
+    "visible": false,
+    "scale": 1.8
+   }
+  ],
+  "beats": [
+   {
+    "who": "pim",
+    "say": "Foam! It's lifting me off the floor! Bup, grab my bandage!",
+    "cam": "two:pim,bup",
+    "do": [
+     [
+      "pim",
+      "to:3,10"
+     ],
+     [
+      "bup",
+      "to:1,9"
+     ],
+     [
+      "foam1",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Hang on, Pim! Kick your legs! Swim toward my voice!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:2,10"
+     ],
+     [
+      "pim",
+      "to:3,11"
+     ]
+    ]
+   },
+   {
+    "text": "THE DISHWASHER WON'T STOP",
+    "cam": "prop:washer",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "washer",
+      "bounce"
+     ],
+     [
+      "foam2",
+      "show"
+     ],
+     [
+      "lolly",
+      "to:-1,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "overhead",
+    "do": [
+     [
+      "crispy",
+      "to:7,9"
+     ],
+     [
+      "zeek",
+      "to:0,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Last night, Mia crept downstairs to wait for the glowing eyes.",
+    "cam": "wide",
+    "do": [
+     [
+      "foam1",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "To pass the time, she loaded the dishwasher. A surprise for Mom.",
+    "cam": "prop:soap",
+    "do": [
+     [
+      "soap",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "But she used the green dish soap. Half the bottle. Then, start.",
+    "cam": "prop:soap",
+    "do": [
+     [
+      "soap",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Now she's asleep on the kitchen chair, still holding a sponge.",
+    "cam": "two:lolly,zeek",
+    "do": [
+     [
+      "lolly",
+      "to:-2,9"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Dish soap in a dishwasher? That's not cleaning. That's a volcano.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "If Mom finds this mess, Mia gets in trouble. She was helping!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:-1,10"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Then Mom doesn't find it. We clean it before she comes down.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:0,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim paddles out of the foam and crashes into the olive oil.",
+    "cam": "prop:oil",
+    "do": [
+     [
+      "pim",
+      "to:-3,8"
+     ],
+     [
+      "oil",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Glug. A little golden puddle spreads all around his feet.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "oil",
+      "bounce"
+     ],
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "S-sorry! Now I'm oily AND soapy. Best night ever. Not.",
+    "cam": "two:pim,lolly",
+    "do": [
+     [
+      "lolly",
+      "to:-2,9"
+     ]
+    ]
+   },
+   {
+    "text": "THE FOAM IS GROWING",
+    "cam": "wide",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "foam3",
+      "show"
+     ],
+     [
+      "foam2",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Everyone. Step back from it. Especially me.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:8,10"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Especially you? Crispy, honey, it's only bubbles.",
+    "cam": "two:lolly,crispy",
+    "do": [
+     [
+      "lolly",
+      "to:5,9"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Bubbles are just water in a fancy coat. Water puts out embers.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "A fat bubble floats over and pops right on Crispy's head.",
+    "cam": "prop:foam3",
+    "do": [
+     [
+      "foam3",
+      "bounce"
+     ],
+     [
+      "crispy",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "text": "HISSSS!",
+    "cam": "close:crispy",
+    "hold": 0.8,
+    "sfx": "alarm",
+    "do": [
+     [
+      "crispy",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "His left eye just went dim! Crispy, get up on the counter!",
+    "cam": "two:bup,crispy",
+    "do": [
+     [
+      "bup",
+      "to:6,10"
+     ],
+     [
+      "crispy",
+      "to:9,13"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "If that foam reaches him, Crispy goes cold. Cold and dark.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:5,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Upstairs, a bed creaks. Mom is always the first one awake.",
+    "cam": "overhead",
+    "do": [
+     [
+      "zeek",
+      "to:2,11"
+     ],
+     [
+      "pim",
+      "to:-3,9"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Zeek, the door! We shut the door, the foam stops. Simple.",
+    "cam": "two:bup,zeek",
+    "do": [
+     [
+      "bup",
+      "to:2,12"
+     ],
+     [
+      "zeek",
+      "to:4,12"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "It's pushing out very hard. But fine. Physics says we try.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup and Zeek throw all their weight against the dishwasher door.",
+    "cam": "prop:washer",
+    "do": [
+     [
+      "washer",
+      "bounce"
+     ],
+     [
+      "bup",
+      "squash"
+     ],
+     [
+      "zeek",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Click. It shuts. One second of beautiful, perfect silence.",
+    "cam": "two:bup,zeek",
+    "do": [
+     [
+      "bup",
+      "happy"
+     ],
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "text": "WHOOMP!",
+    "cam": "prop:washer",
+    "hold": 0.8,
+    "sfx": "alarm",
+    "do": [
+     [
+      "washer",
+      "bounce"
+     ],
+     [
+      "foam4",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The door bursts open. A foam wave rolls them across the floor.",
+    "cam": "wide",
+    "do": [
+     [
+      "bup",
+      "to:-1,8"
+     ],
+     [
+      "zeek",
+      "to:1,7"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Okay. New rule. Never argue with a dishwasher.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The foam climbs the chair leg, toward Mia's dangling slippers.",
+    "cam": "prop:foam4",
+    "do": [
+     [
+      "foam4",
+      "bounce"
+     ],
+     [
+      "lolly",
+      "to:0,12"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Excuse me. Nobody. Touches. Our. Mia.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:1,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly swats bubbles off the slippers like a tiny, furious pink fan.",
+    "cam": "overhead",
+    "do": [
+     [
+      "lolly",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Off! Shoo! Get off her! And stay off!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "For every bubble she swats, ten more roll out the door.",
+    "cam": "prop:washer",
+    "do": [
+     [
+      "washer",
+      "bounce"
+     ],
+     [
+      "foam2",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Bup. It's at the counter now. My ember is flickering.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "text": "CRISPY IS GOING DARK",
+    "cam": "two:crispy,bup",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "crispy",
+      "squash"
+     ],
+     [
+      "bup",
+      "to:6,11"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Stop it now, or Crispy goes dark and Mia takes the blame!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "No door, no drain, no ideas. My brain is all bubbles.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "sad"
+     ],
+     [
+      "zeek",
+      "to:1,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Lolly looks down. Pim hasn't moved in five whole minutes.",
+    "cam": "two:lolly,pim",
+    "do": [
+     [
+      "lolly",
+      "to:-2,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He's standing in a perfect circle. And not one bubble touches it.",
+    "cam": "overhead",
+    "do": [
+     [
+      "pim",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "M-maybe I'm magic? A magic bean? I always secretly hoped.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Pim, look! The foam stops right at the edge of your feet!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "all",
+      "look:pim"
+     ]
+    ]
+   },
+   {
+    "text": "WHY WON'T IT TOUCH PIM?",
+    "cam": "close:pim",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Wait. Not magic. The oil! I spilled the olive oil right here!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "to:-3,9"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Oil breaks the skin of a bubble! Pim, you genius! Pour it!",
+    "cam": "two:zeek,pim",
+    "do": [
+     [
+      "zeek",
+      "to:-2,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim and Lolly roll the heavy bottle to the dishwasher door.",
+    "cam": "prop:oil",
+    "do": [
+     [
+      "oil",
+      "to:pim"
+     ],
+     [
+      "pim",
+      "to:2,11"
+     ],
+     [
+      "lolly",
+      "to:3,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Glug. Glug. Glug. A golden river runs straight into the foam.",
+    "cam": "prop:washer",
+    "do": [
+     [
+      "oil",
+      "spin"
+     ],
+     [
+      "washer",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "text": "PSSSSHHH...",
+    "cam": "wide",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "foam4",
+      "hide"
+     ],
+     [
+      "foam3",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The foam mountain sighs and sinks like a tired old balloon.",
+    "cam": "overhead",
+    "do": [
+     [
+      "foam2",
+      "hide"
+     ],
+     [
+      "foam1",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "My eye. It's warm again. I can see all of you.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "happy"
+     ],
+     [
+      "crispy",
+      "to:8,12"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "And look at the floor. It's shining. The foam mopped it!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Six o'clock. The bros dive into the pantry. Mom walks in.",
+    "cam": "two:bup,lolly",
+    "do": [
+     [
+      "bup",
+      "to:-6,6"
+     ],
+     [
+      "lolly",
+      "to:-5,7"
+     ],
+     [
+      "pim",
+      "to:-4,6"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "A clean, shiny floor. And Mia, fast asleep, hugging a sponge.",
+    "cam": "wide",
+    "do": [
+     [
+      "zeek",
+      "to:-3,7"
+     ],
+     [
+      "crispy",
+      "to:-7,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom smiles and whispers, 'My little helper.' No trouble at all.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "She got thanked for helping. That's exactly how it should be.",
+    "cam": "two:lolly,bup",
+    "do": [
+     [
+      "bup",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mom carries her upstairs. Over Mom's shoulder, Mia opens one eye.",
+    "cam": "overhead",
+    "do": [
+     [
+      "pim",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "She looks at the pantry and counts. 'One. Two. Three. Four. Five.'",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "SHE COUNTED FIVE",
+    "cam": "close:bup",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "The Dishwasher Won't Stop Foaming! 🫧",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"She was only trying to help. Nobody blames Mia. Not on my watch.\" — Bup\nMia waited up for the glowing eyes, ran the dishwasher with dish soap and fell asleep. Now foam is filling the kitchen, and one bubble is enough to put Crispy's fire out.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "dishwasher foam",
+   "dish soap in dishwasher",
+   "bubbles",
+   "kitchen disaster",
+   "crispy",
+   "pim",
+   "bup",
+   "lolly",
+   "zeek",
+   "cartoon series"
+  ],
+  "thumb_text": "HE'S GOING DARK",
+  "thumb_beat": 21,
+  "localizations": {
+   "es": {
+    "title": "¡El lavavajillas no para de echar espuma! 🫧",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Ella solo quería ayudar. Nadie va a culpar a Mia. No mientras yo esté aquí.\" — Bup\nMia esperó despierta a los ojos brillantes, puso el lavavajillas con jabón de platos y se quedó dormida. Ahora la espuma llena la cocina, y una sola burbuja basta para apagar el fuego de Crispy.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "A lava-louças não para de soltar espuma! 🫧",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Ela só queria ajudar. Ninguém vai culpar a Mia. Não enquanto eu estiver aqui.\" — Bup\nA Mia ficou acordada esperando os olhos brilhantes, ligou a lava-louças com detergente comum e dormiu. Agora a espuma toma a cozinha, e uma bolha basta para apagar o fogo do Crispy.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "غسّالة الصحون لا تتوقف عن الرغوة! 🫧",
+    "description": "ما الذي سيحدث برأيك في الجزء القادم؟ أخبرني في التعليقات.\n\"كانت تحاول المساعدة فقط. لن يلوم أحد ميا. ليس وأنا هنا.\" — بوب\nسهرت ميا تنتظر العيون المتوهجة، وشغّلت غسّالة الصحون بصابون الجلي ثم نامت. والآن تملأ الرغوة المطبخ، وفقاعة واحدة تكفي لإطفاء نار كريسبي.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Le lave-vaisselle n'arrête pas de mousser ! 🫧",
+    "description": "À ton avis, que se passe-t-il dans la prochaine partie ? Dis-le-moi en commentaire.\n\"Elle voulait juste aider. Personne ne grondera Mia. Pas tant que je suis là.\" — Bup\nMia a veillé pour voir les yeux brillants, a lancé le lave-vaisselle avec du liquide vaisselle et s'est endormie. Maintenant la mousse envahit la cuisine, et une seule bulle suffit à éteindre le feu de Crispy.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "食洗機の泡が止まらない！🫧",
+    "description": "次のパートでは何が起こると思う？コメントで教えてね。\n「あの子は手伝いたかっただけ。ミアのせいになんてさせない。おれがいる限り。」— バップ\n光る目を待って夜ふかししたミアは、食器用洗剤で食洗機を回して寝てしまった。キッチンは泡だらけ、泡ひとつでクリスピーの火が消えてしまう。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "식기세척기 거품이 멈추지 않아! 🫧",
+    "description": "다음 편에서는 무슨 일이 일어날까요? 댓글로 알려주세요.\n\"그냥 도와주고 싶었던 거야. 아무도 미아를 탓하게 두지 않아. 내가 있는 한.\" — 법\n빛나는 눈을 기다리던 미아가 주방세제로 식기세척기를 돌리고 잠들었어요. 이제 부엌은 거품으로 가득하고, 거품 하나면 크리스피의 불이 꺼져요.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Die Spülmaschine hört nicht auf zu schäumen! 🫧",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es mir in die Kommentare.\n\"Sie wollte nur helfen. Niemand gibt Mia die Schuld. Nicht, solange ich hier bin.\" — Bup\nMia blieb wach, um die leuchtenden Augen zu sehen, startete die Spülmaschine mit Spülmittel und schlief ein. Jetzt füllt Schaum die Küche, und eine einzige Blase reicht, um Crispys Feuer zu löschen.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 23,
+   "dur": 20,
+   "top": "WOULD YOU SHUT IT?",
+   "title": "Would YOU Shut This Foaming Dishwasher? 🫧 #shorts",
+   "description": "Two bros, one door, a whole mountain of foam. Full episode: {LONG_URL} #shorts #funny #animation",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "3d animation",
+    "dishwasher"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿TÚ cerrarías este lavavajillas lleno de espuma? 🫧 #shorts",
+     "description": "Dos panes, una puerta y una montaña de espuma. Episodio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "pt": {
+     "title": "VOCÊ fecharia essa lava-louças cheia de espuma? 🫧 #shorts",
+     "description": "Dois pães, uma porta e uma montanha de espuma. Episódio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "ar": {
+     "title": "هل كنت ستغلق هذه الغسّالة المليئة بالرغوة؟ 🫧 #shorts",
+     "description": "خبزتان، باب واحد، وجبل من الرغوة. الحلقة كاملة: {LONG_URL} #shorts #funny #animation"
+    },
+    "fr": {
+     "title": "TU fermerais ce lave-vaisselle plein de mousse ? 🫧 #shorts",
+     "description": "Deux petits pains, une porte, une montagne de mousse. Épisode complet : {LONG_URL} #shorts #funny #animation"
+    },
+    "ja": {
+     "title": "この泡だらけの食洗機、きみなら閉める？🫧 #shorts",
+     "description": "パン2つ、ドア1枚、そして泡の山。 本編はこちら： {LONG_URL} #shorts #funny #animation"
+    },
+    "ko": {
+     "title": "거품 가득한 이 식기세척기, 너라면 닫을래? 🫧 #shorts",
+     "description": "빵 둘, 문 하나, 그리고 거품 산. 전체 에피소드: {LONG_URL} #shorts #funny #animation"
+    },
+    "de": {
+     "title": "Würdest DU diese schäumende Spülmaschine schließen? 🫧 #shorts",
+     "description": "Zwei Brote, eine Tür, ein Berg aus Schaum. Ganze Folge: {LONG_URL} #shorts #funny #animation"
+    }
+   }
+  },
+  {
+   "beat": 14,
+   "dur": 22,
+   "top": "BUBBLES VS FIRE",
+   "title": "A Bubble Popped on Crispy's Fire 😱 #shorts",
+   "description": "Foam is water in a fancy coat, and Crispy is made of fire. Full episode: {LONG_URL} #shorts #funny #animation",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "3d animation",
+    "bubbles"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Una burbuja reventó sobre el fuego de Crispy 😱 #shorts",
+     "description": "La espuma es agua con abrigo elegante, y Crispy es fuego. Episodio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "pt": {
+     "title": "Uma bolha estourou no fogo do Crispy 😱 #shorts",
+     "description": "Espuma é água de casaco chique, e o Crispy é feito de fogo. Episódio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "ar": {
+     "title": "فقاعة انفجرت على نار كريسبي 😱 #shorts",
+     "description": "الرغوة ماء بمعطف أنيق، وكريسبي مصنوع من النار. الحلقة كاملة: {LONG_URL} #shorts #funny #animation"
+    },
+    "fr": {
+     "title": "Une bulle a éclaté sur le feu de Crispy 😱 #shorts",
+     "description": "La mousse, c'est de l'eau en manteau chic, et Crispy est fait de feu. Épisode complet : {LONG_URL} #shorts #funny #animation"
+    },
+    "ja": {
+     "title": "クリスピーの火の上で泡がはじけた😱 #shorts",
+     "description": "泡はおしゃれした水。そしてクリスピーは火でできている。 本編はこちら： {LONG_URL} #shorts #funny #animation"
+    },
+    "ko": {
+     "title": "크리스피의 불 위에서 거품이 터졌다 😱 #shorts",
+     "description": "거품은 멋 부린 물이고, 크리스피는 불로 되어 있어요. 전체 에피소드: {LONG_URL} #shorts #funny #animation"
+    },
+    "de": {
+     "title": "Eine Blase platzte auf Crispys Feuer 😱 #shorts",
+     "description": "Schaum ist Wasser im feinen Mantel, und Crispy ist aus Feuer. Ganze Folge: {LONG_URL} #shorts #funny #animation"
+    }
+   }
+  }
+ ]
+}
