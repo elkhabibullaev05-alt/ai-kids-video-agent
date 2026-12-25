@@ -512,6 +512,20 @@ def make_title(name, titles, rng=random, other=()):
             return True
         return any((not a or t.startswith(a)) and (not b or t.endswith(b)) for t in day)
     pats.sort(key=lambda p: (_in_day(p), _uses(p)))
+    # 2026-12-25 review: 'Fetch Fails Ranked From Bad to WORST 💀' (12-25 10:15) came 11.5 h after Funny's
+    # 'Ranking Bowling Fails From Bad to WORST 💀' — every template not used in the last day had already been used
+    # with "Fetch Fails" (6th fetch Short), so the loop fell through to a same-day template. A numbered variant of a
+    # fresh template now wins over any template seen in the last day.
+    fresh = [p for p in pats if not _in_day(p)]
+    for p in fresh:
+        t = p.format(n=name)
+        if len(t) <= 50 and _norm(t) not in used:
+            return t
+    for k in range(2, 10):
+        for p in fresh:
+            t = p.format(n=f"{name} {k}")
+            if len(t) <= 55 and _norm(t) not in used:
+                return t
     for p in pats:
         t = p.format(n=name)
         if len(t) <= 50 and _norm(t) not in used:
