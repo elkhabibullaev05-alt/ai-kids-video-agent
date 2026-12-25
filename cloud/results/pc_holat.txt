@@ -1,4 +1,4 @@
-=== kanal holati 2026-12-25 06:09 UTC, host KOMPUTER ===
+=== kanal holati 2026-12-25 07:09 UTC, host KOMPUTER ===
 warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 branch: ## main...origin/main
 local commits not on GitHub: 0
@@ -6,54 +6,54 @@ pull: warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 pull: warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 pull: warning: core.fsyncObjectFiles is deprecated; use core.fsync instead
 PUSH: OK
-disk free: 841G
-WSL uptime: 269 min
-WSL boots (last 6, UTC): 2026-12-25T01:35 2026-12-25T01:36 2026-12-25T01:37 2026-12-25T01:38 2026-12-25T01:39 2026-12-25T01:40 
-memory: total 15835 MB, used 5314, free 10520 avail; swap used 0/0 MB
-  mem.log (last before now): 2026-12-25T06:06 used 5947 avail 9887 swap 0  blender=1
-  mem.log (last before now): 2026-12-25T06:07 used 4735 avail 11099 swap 0  blender=1
-  mem.log (last before now): 2026-12-25T06:08 used 5255 avail 10580 swap 0  blender=1
-  mem.log (last before now): 2026-12-25T06:09 used 4572 avail 11263 swap 0  blender=1
-render progress: maxcat/20261217-1-max-in-dog-school 2923/2935 frames, last 06:09
+disk free: 843G
+WSL uptime: 326 min
+WSL boots (last 6, UTC): 2026-12-25T01:38 2026-12-25T01:39 2026-12-25T01:40 2026-12-25T01:41 2026-12-25T01:42 2026-12-25T01:43 
+memory: total 15835 MB, used 4475, free 11359 avail; swap used 0/0 MB
+  mem.log (last before now): 2026-12-25T07:06 used 4457 avail 11378 swap 0  blender=1
+  mem.log (last before now): 2026-12-25T07:07 used 3141 avail 12693 swap 0  blender=1
+  mem.log (last before now): 2026-12-25T07:08 used 3906 avail 11929 swap 0  blender=1
+  mem.log (last before now): 2026-12-25T07:09 used 4637 avail 11198 swap 0  blender=1
+render progress: doughbros/20261224-2-bup-loses-every-roll 157/2742 frames, last 07:09
 KanalWorker task: state=Running instances=Parallel limit=PT12H
 sleep/wake events (6 h): 
 power plan: GUID схемы питания: 381b4222-f694-41f0-9685-ff5bb260df2e  (Сбалансированная)
---- maxcat: 2026-12-25T04:50:31+00:00 render 
-    12-25 04:50:27 $ git diff --cached --quiet
-    12-25 04:50:27 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [maxcat] 20261217-1-max-in-dog-school started
-    12-25 04:50:27 $ git push -q origin HEAD:main
-    12-25 04:50:31 $ /opt/bl/blender-4.2.3-linux-x64/blender -b --factory-startup --python-exit-code 1 -P /opt/kanal/repo/maxcat/engine3d/story.py -- --tl /root/kanal/maxcat/work/20261217-1-max-in-dog-school/timeline.json --
---- doughbros: 2026-12-25T04:22:13+00:00 ok 
-    12-25 04:22:13 $ git add -A -- /opt/kanal/repo/cloud/results/doughbros
-    12-25 04:22:13 $ git diff --cached --quiet
-    12-25 04:22:13 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [doughbros] 20261224-1-dishwasher-wont-stop-foaming done
-    12-25 04:22:13 $ git push -q origin HEAD:main
+--- maxcat: 2026-12-25T06:23:08+00:00 ok 
+    12-25 06:23:08 $ git add -A -- /opt/kanal/repo/cloud/results/maxcat
+    12-25 06:23:08 $ git diff --cached --quiet
+    12-25 06:23:08 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [maxcat] 20261217-1-max-in-dog-school done
+    12-25 06:23:08 $ git push -q origin HEAD:main
+--- doughbros: 2026-12-25T06:54:47+00:00 render 
+    12-25 06:50:40 $ git push -q origin HEAD:main
+    12-25 06:50:49 $ /usr/bin/python3 /opt/kanal/repo/doughbros/engine3d/voices.py /root/kanal/doughbros/work/20261224-2-bup-loses-every-roll/script.json /root/kanal/doughbros/work/20261224-2-bup-loses-every-roll 12
+    12-25 06:54:47 TOTAL 228.5 s
+    12-25 06:54:47 $ /opt/bl/blender-4.2.3-linux-x64/blender -b --factory-startup --python-exit-code 1 -P /opt/kanal/repo/doughbros/engine3d/story.py -- --tl /root/kanal/doughbros/work/20261224-2-bup-loses-every-roll/timelin
 --- hollow: 2026-12-25T04:30:40+00:00 idle 
     12-25 04:30:40 $ git add -A -- /opt/kanal/repo/cloud/results/hollow
     12-25 04:30:40 $ git diff --cached --quiet
     12-25 04:30:40 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [hollow] idle
     12-25 04:30:40 $ git push -q origin HEAD:main
---- bolt: 2026-12-25T01:30:43+00:00 idle 
-    12-25 01:30:43 $ git add -A -- /opt/kanal/repo/cloud/results/bolt
-    12-25 01:30:43 $ git diff --cached --quiet
-    12-25 01:30:43 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [bolt] idle
-    12-25 01:30:43 $ git push -q origin HEAD:main
---- roblox: 2026-12-25T05:50:04+00:00 idle 
-    12-25 05:50:04 $ git add -A -- /opt/kanal/repo/cloud/results/roblox
-    12-25 05:50:04 $ git diff --cached --quiet
-    12-25 05:50:04 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [roblox] idle
-    12-25 05:50:04 $ git push -q origin HEAD:main
---- funny: 2026-12-25T04:30:11+00:00 render 
-    12-25 04:30:11 $ git diff --cached --quiet
-    12-25 04:30:11 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [funny] making
-    12-25 04:30:11 $ git push -q origin HEAD:main
-    12-25 04:30:15 $ /usr/bin/python3 /opt/kanal/repo/cloud/makers/funny.py --out /root/kanal/funny/made --home /root/kanal/funny --repo /opt/kanal/repo --titles /root/kanal/funny/titles.json --need-long 0 --need-short 1
-    maker: 12-25 07:02:52 run time budget reached
-    maker: 12-25 07:02:52 done: 1 Short(s); API calls: search 1, list 2
-    maker: 12-25 07:30:15 === funny maker start, need-short 1
-    maker: 12-25 07:30:16 theme: Balloon Fails
-    maker: 12-25 07:30:17 16 CC BY candidates (searches so far 1)
+--- bolt: 2026-12-25T06:30:26+00:00 idle 
+    12-25 06:30:26 $ git add -A -- /opt/kanal/repo/cloud/results/bolt
+    12-25 06:30:26 $ git diff --cached --quiet
+    12-25 06:30:26 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [bolt] idle
+    12-25 06:30:26 $ git push -q origin HEAD:main
+--- roblox: 2026-12-25T06:50:08+00:00 idle 
+    12-25 06:50:08 $ git add -A -- /opt/kanal/repo/cloud/results/roblox
+    12-25 06:50:08 $ git diff --cached --quiet
+    12-25 06:50:08 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [roblox] idle
+    12-25 06:50:08 $ git push -q origin HEAD:main
+--- funny: 2026-12-25T07:09:14+00:00 upload 
+    12-25 07:09:14 $ git diff --cached --quiet
+    12-25 07:09:14 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [funny] 1 video(s) made
+    12-25 07:09:14 $ git push -q origin HEAD:main
+    12-25 07:09:18 $ ffmpeg -y -v error -i /root/kanal/funny/ready/funny-20261225-balloon-fails-3082.mp4 -vf scale=-2:960,fps=24 -c:v libx264 -preset veryfast -crf 30 -c:a aac -b:a 96k /tmp/gem_funny_funny-20261225-balloon-f
     maker: 12-25 07:31:29 timeline 19.5s in 7 shots, voice am_puck
+    maker: 12-25 10:09:05 rendered /root/kanal/funny/made/funny-20261225-balloon-fails-3082.mp4 in 9461s
+    maker: 12-25 10:09:08 rek-ball 93 {'hook': 30, 'temp': 25, 'uzunlik': 10, 'loop': 6, 'texnik': 15, 'nom': 7} []
+    maker: 12-25 10:09:08 made funny-20261225-balloon-fails-3082 | Ranking The Most Diabolical Balloon Fails ЁЯШн | {'duration': 19.5, 'voice': 'am_puck', 'shots': 7, 'render_s': 9461, 'rek': 93}
+    maker: 12-25 10:09:08 run time budget reached
+    maker: 12-25 10:09:08 done: 1 Short(s); API calls: search 1, list 2
 --- money: 2026-12-25T04:30:13+00:00 render 
     12-25 04:30:15 $ git diff --cached --quiet
     12-25 04:30:15 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [money] making
@@ -65,41 +65,40 @@ power plan: GUID схемы питания: 381b4222-f694-41f0-9685-ff5bb260df2e  (Сбалансир
     maker: 12-25 07:30:56 theme: Backflip Fails
     maker: 12-25 07:30:57 8 CC BY candidates (searches so far 4)
     maker: 12-25 07:32:49 timeline 19.9s in 7 shots, voice am_puck
---- ufc: 2026-12-25T05:50:21+00:00 idle 
-    12-25 05:50:21 $ git add -A -- /opt/kanal/repo/cloud/results/ufc
-    12-25 05:50:21 $ git diff --cached --quiet
-    12-25 05:50:21 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [ufc] idle
-    12-25 05:50:21 $ git push -q origin HEAD:main
---- sleep: 2026-12-25T05:50:08+00:00 idle 
-    12-25 05:50:09 $ git add -A -- /opt/kanal/repo/cloud/results/sleep
-    12-25 05:50:09 $ git diff --cached --quiet
-    12-25 05:50:09 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [sleep] idle
-    12-25 05:50:10 $ git push -q origin HEAD:main
---- doodle: 2026-12-25T05:30:20+00:00 idle 
-    12-25 05:30:23 $ git add -A -- /opt/kanal/repo/cloud/results/doodle
-    12-25 05:30:23 $ git diff --cached --quiet
-    12-25 05:30:23 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [doodle] idle
-    12-25 05:30:23 $ git push -q origin HEAD:main
---- milo: 2026-12-25T05:50:14+00:00 idle 
-    12-25 05:50:16 $ git add -A -- /opt/kanal/repo/cloud/results/milo
-    12-25 05:50:16 $ git diff --cached --quiet
-    12-25 05:50:16 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [milo] idle
-    12-25 05:50:16 $ git push -q origin HEAD:main
+--- ufc: 2026-12-25T06:50:21+00:00 idle 
+    12-25 06:50:27 $ git add -A -- /opt/kanal/repo/cloud/results/ufc
+    12-25 06:50:27 $ git diff --cached --quiet
+    12-25 06:50:27 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [ufc] idle
+    12-25 06:50:27 $ git push -q origin HEAD:main
+--- sleep: 2026-12-25T06:30:18+00:00 idle 
+    12-25 06:30:19 $ git add -A -- /opt/kanal/repo/cloud/results/sleep
+    12-25 06:30:19 $ git diff --cached --quiet
+    12-25 06:30:19 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [sleep] idle
+    12-25 06:30:20 $ git push -q origin HEAD:main
+--- doodle: 2026-12-25T06:50:30+00:00 idle 
+    12-25 06:50:33 $ git add -A -- /opt/kanal/repo/cloud/results/doodle
+    12-25 06:50:33 $ git diff --cached --quiet
+    12-25 06:50:33 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [doodle] idle
+    12-25 06:50:33 $ git push -q origin HEAD:main
+--- milo: 2026-12-25T06:50:10+00:00 idle 
+    12-25 06:50:16 $ git add -A -- /opt/kanal/repo/cloud/results/milo
+    12-25 06:50:16 $ git diff --cached --quiet
+    12-25 06:50:16 $ git -c user.name=kanal-worker -c user.email=worker@kanal.local commit -qm [milo] idle
+    12-25 06:50:16 $ git push -q origin HEAD:main
 --- stale locks (run_all.sh unstick_locks):
 --- running workers (pid, seconds, cmd):
-      43434    5716 flock -n /tmp/kanal-funny.lock timeout -k 60 5h python3 cloud/worker.py funny
-      43436    5716 timeout -k 60 5h python3 cloud/worker.py funny
-      43437    5716 python3 cloud/worker.py funny
-      43508    5711 flock -n /tmp/kanal-money.lock timeout -k 60 5h python3 cloud/worker.py money
-      43510    5711 timeout -k 60 5h python3 cloud/worker.py money
-      43511    5711 python3 cloud/worker.py money
-      43575    5700 /usr/bin/python3 /opt/kanal/repo/cloud/makers/funny.py --out /root/kanal/funny/made --home /root/kanal/funny --repo /opt/kanal/repo --titles /ro
-      43621    5697 /usr/bin/python3 /opt/kanal/repo/cloud/makers/physics.py --out /root/kanal/money/made --home /root/kanal/money --repo /opt/kanal/repo --titles /
-      43624    5697 /usr/bin/python3 /opt/kanal/repo/cloud/makers/funny.py --out /root/kanal/money/made --home /root/kanal/money --repo /opt/kanal/repo --titles /ro
-      70478    4551 flock -n /tmp/kanal-maxcat.lock timeout -k 60 5h python3 cloud/worker.py maxcat
-      70480    4551 timeout -k 60 5h python3 cloud/worker.py maxcat
-      70481    4551 python3 cloud/worker.py maxcat
-      70562    4538 /opt/bl/blender-4.2.3-linux-x64/blender -b --factory-startup --python-exit-code 1 -P /opt/kanal/repo/maxcat/engine3d/story.py -- --tl /root/kana
+      43434    9175 flock -n /tmp/kanal-funny.lock timeout -k 60 5h python3 cloud/worker.py funny
+      43436    9175 timeout -k 60 5h python3 cloud/worker.py funny
+      43437    9175 python3 cloud/worker.py funny
+      43508    9170 flock -n /tmp/kanal-money.lock timeout -k 60 5h python3 cloud/worker.py money
+      43510    9170 timeout -k 60 5h python3 cloud/worker.py money
+      43511    9170 python3 cloud/worker.py money
+      43621    9156 /usr/bin/python3 /opt/kanal/repo/cloud/makers/physics.py --out /root/kanal/money/made --home /root/kanal/money --repo /opt/kanal/repo --titles /
+      43624    9155 /usr/bin/python3 /opt/kanal/repo/cloud/makers/funny.py --out /root/kanal/money/made --home /root/kanal/money --repo /opt/kanal/repo --titles /ro
+      78079    1127 flock -n /tmp/kanal-doughbros.lock timeout -k 60 5h python3 cloud/worker.py doughbros
+      78081    1127 timeout -k 60 5h python3 cloud/worker.py doughbros
+      78082    1127 python3 cloud/worker.py doughbros
+      78293     871 /opt/bl/blender-4.2.3-linux-x64/blender -b --factory-startup --python-exit-code 1 -P /opt/kanal/repo/doughbros/engine3d/story.py -- --tl /root/k
 --- held channel locks:
     /tmp/kanal-auto.lock free
     /tmp/kanal-awake.lock HELD
@@ -107,11 +106,11 @@ power plan: GUID схемы питания: 381b4222-f694-41f0-9685-ff5bb260df2e  (Сбалансир
     /tmp/kanal-codup.lock free
     /tmp/kanal-codup2.lock free
     /tmp/kanal-doodle.lock free
-    /tmp/kanal-doughbros.lock free
+    /tmp/kanal-doughbros.lock HELD
     /tmp/kanal-funny.lock HELD
     /tmp/kanal-git.lock free
     /tmp/kanal-hollow.lock free
-    /tmp/kanal-maxcat.lock HELD
+    /tmp/kanal-maxcat.lock free
     /tmp/kanal-mem.lock HELD
     /tmp/kanal-milo.lock free
     /tmp/kanal-money.lock HELD
