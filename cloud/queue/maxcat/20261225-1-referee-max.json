@@ -1,0 +1,1388 @@
+{
+ "id": "20261225-1-referee-max",
+ "plot": "At sunset in the park Dog and Rex from next door take five penalty kicks each for Grandma's old gold cup with Max as referee, who eats the coin-toss treat, sits on the ball, takes a sardine and a sock as bribes and sneezes into the whistle; at two-two Dog's winning kick flies in, but it was Mouse's halftime orange, the real ball was under Max all along, and Max gives the cup to the orange.",
+ "script": {
+  "title": "Max the Referee",
+  "lead_in": 0,
+  "set": {
+   "place": "park",
+   "time": "sunset"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     1,
+     12.5
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "rex": {
+    "name": "Rex",
+    "voice": "am_eric",
+    "speed": 1.0,
+    "pitch": -2,
+    "color": [
+     0.92,
+     0.9,
+     0.85
+    ],
+    "kind": "dog",
+    "size": 1.1,
+    "home": [
+     -5,
+     9
+    ]
+   }
+  },
+  "props": [
+   {
+    "id": "ball",
+    "type": "ball",
+    "color": "white",
+    "at": [
+     1.0,
+     9.5,
+     0.3
+    ],
+    "visible": false,
+    "scale": 0.35
+   },
+   {
+    "id": "orange",
+    "type": "ball",
+    "color": "orange",
+    "at": [
+     3.2,
+     12.0,
+     0.3
+    ],
+    "visible": false,
+    "scale": 0.35
+   },
+   {
+    "id": "cup",
+    "type": "trophy",
+    "color": "gold",
+    "at": [
+     -4.0,
+     11.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.6
+   },
+   {
+    "id": "treat",
+    "type": "cake",
+    "color": [
+     0.55,
+     0.35,
+     0.2
+    ],
+    "at": [
+     2.5,
+     8.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.15
+   },
+   {
+    "id": "sardine",
+    "type": "banana",
+    "color": [
+     0.7,
+     0.75,
+     0.82
+    ],
+    "at": [
+     -3.5,
+     8.0,
+     0.3
+    ],
+    "visible": false,
+    "scale": 0.4
+   },
+   {
+    "id": "sock",
+    "type": "box",
+    "color": [
+     0.95,
+     0.95,
+     0.9
+    ],
+    "at": [
+     4.5,
+     8.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.2
+   },
+   {
+    "id": "leaf",
+    "type": "star",
+    "color": [
+     0.6,
+     0.35,
+     0.12
+    ],
+    "at": [
+     -1.0,
+     10.5,
+     0.4
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "card",
+    "type": "box",
+    "color": "yellow",
+    "at": [
+     -1.5,
+     9.0,
+     0.6
+    ],
+    "visible": false,
+    "scale": 0.15
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Stop! Stop the game! Nobody plays without a referee!",
+    "cam": "two:dog,rex",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:3,9"
+     ],
+     [
+      "rex",
+      "enter:left"
+     ],
+     [
+      "rex",
+      "to:-1,9"
+     ]
+    ],
+    "text": "TWEEEET!",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Grandma gave me her whistle. That makes me the boss.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:0,7"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Five kicks each at sunset. The winner takes Grandma's old gold cup.",
+    "cam": "prop:cup",
+    "do": [
+     [
+      "cup",
+      "show"
+     ],
+     [
+      "cup",
+      "spin"
+     ]
+    ],
+    "text": "WHO GETS THE CUP?",
+    "hold": 0.5
+   },
+   {
+    "who": "rex",
+    "say": "I'm Rex from next door. That cup is coming home with me.",
+    "cam": "close:rex",
+    "do": [
+     [
+      "rex",
+      "to:-1.5,8.5"
+     ],
+     [
+      "rex",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "No way, Rex. That cup goes on my bed.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:2.5,8.5"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "And I'm the goalkeeper for both of you! I have wings!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "I keep the score. And I brought one orange for halftime.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "orange",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mouse put the orange by the goal. Nobody looked at it again.",
+    "cam": "prop:orange",
+    "do": [
+     [
+      "orange",
+      "bounce"
+     ],
+     [
+      "mouse",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "First, the coin toss. Who has a coin?",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:1,8"
+     ],
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I have a treat. Is a treat a coin?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "treat",
+      "show"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max tossed the treat. Max caught the treat. Max ate the treat.",
+    "cam": "prop:treat",
+    "do": [
+     [
+      "treat",
+      "bounce"
+     ],
+     [
+      "treat",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Heads. Rex kicks first. Don't look at me like that.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then the ball rolled past Max. Slowly. Round. Perfect.",
+    "cam": "prop:ball",
+    "do": [
+     [
+      "ball",
+      "show"
+     ],
+     [
+      "ball",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Round thing. Must sit on round thing. That's cat law.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:1,9.5"
+     ],
+     [
+      "max",
+      "squash"
+     ],
+     [
+      "ball",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "rex",
+    "say": "Hey! The referee is sitting on our ball!",
+    "cam": "close:rex",
+    "do": [
+     [
+      "rex",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'm keeping it warm for you. Fine. Take it.",
+    "cam": "two:max,rex",
+    "do": [
+     [
+      "max",
+      "to:-1,7.5"
+     ],
+     [
+      "ball",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Kick one. Rex ran up fast and kicked hard.",
+    "cam": "two:rex,bird",
+    "do": [
+     [
+      "rex",
+      "to:1,9"
+     ],
+     [
+      "ball",
+      "to:bird"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I'll fly up and catch it! Wait, I forgot to land!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ],
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Goal for Rex! Rex one, Dog zero.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ],
+     [
+      "ball",
+      "home"
+     ]
+    ],
+    "text": "REX 1 - DOG 0",
+    "hold": 0.4
+   },
+   {
+    "who": "dog",
+    "say": "My turn! Watch this! I'm going to kick so hard!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:1,8.5"
+     ],
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog ran at the ball. Ran past the ball. Kept running.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:7,13"
+     ],
+     [
+      "ball",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That's a miss. Rules are rules. I'm a very fair cat.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "You let Rex go first because you ate my treat!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:3,9"
+     ],
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "And I'll never forget that treat. It was delicious.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Kick two. Rex walked up holding a shiny little sardine.",
+    "cam": "prop:sardine",
+    "do": [
+     [
+      "sardine",
+      "show"
+     ],
+     [
+      "rex",
+      "to:-3,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "rex",
+    "say": "Mister Referee, this is a gift. For no reason at all.",
+    "cam": "two:rex,max",
+    "do": [
+     [
+      "sardine",
+      "give:max"
+     ],
+     [
+      "rex",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Bribes are against the rules. Just leave it on my paw.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Rex scored again. The referee did not see it. He was chewing.",
+    "cam": "prop:ball",
+    "do": [
+     [
+      "ball",
+      "to:bird"
+     ],
+     [
+      "sardine",
+      "vanish"
+     ]
+    ],
+    "text": "REX 2 - DOG 0",
+    "hold": 0.4
+   },
+   {
+    "who": "mouse",
+    "say": "Dog, listen. If Rex scores one more, the cup leaves forever!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:-2.5,6.5"
+     ],
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Then I need a plan. A smart plan. I don't have one.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Make the referee like you more. Be nice to him!",
+    "cam": "two:bird,dog",
+    "do": [
+     [
+      "bird",
+      "to:3,10.5"
+     ],
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Dog brought Max his favourite old sock. Still warm. Still wet.",
+    "cam": "prop:sock",
+    "do": [
+     [
+      "sock",
+      "show"
+     ],
+     [
+      "dog",
+      "to:max"
+     ],
+     [
+      "sock",
+      "give:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Disgusting. Beautiful. Dog gets a free kick.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "rex",
+    "say": "Not fair! The referee can't take socks!",
+    "cam": "close:rex",
+    "do": [
+     [
+      "rex",
+      "shake"
+     ],
+     [
+      "rex",
+      "to:-2,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I took a sardine. I can take a sock. Totally fair.",
+    "cam": "two:max,rex",
+    "do": [
+     [
+      "max",
+      "turn:rex"
+     ],
+     [
+      "ball",
+      "home"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog kicked so hard the ball hit a tree, then Bird's head.",
+    "cam": "prop:ball",
+    "do": [
+     [
+      "ball",
+      "bounce"
+     ],
+     [
+      "ball",
+      "to:bird"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Ow. Did I save it? Please tell me I saved it.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ],
+     [
+      "bird",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "You headed it into the goal. Rex two, Dog one.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ],
+    "text": "REX 2 - DOG 1",
+    "hold": 0.4
+   },
+   {
+    "who": "narr",
+    "say": "Then one brown leaf blew right across the field.",
+    "cam": "prop:leaf",
+    "do": [
+     [
+      "leaf",
+      "show"
+     ],
+     [
+      "leaf",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Leaf! You can't run on the field! Yellow card!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-1,10"
+     ],
+     [
+      "card",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The leaf kept going. Max chased it all the way to the bench.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:-7,11"
+     ],
+     [
+      "leaf",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "rex",
+    "say": "Ref! Hello! We are still playing a game here!",
+    "cam": "close:rex",
+    "do": [
+     [
+      "rex",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Halftime! I'm the referee. I decide when it's halftime.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:0,7"
+     ],
+     [
+      "max",
+      "turn:front"
+     ]
+    ],
+    "text": "HALFTIME",
+    "hold": 0.4
+   },
+   {
+    "who": "bird",
+    "say": "Replay time! Here's Dog's first kick in slow motion!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:1,10"
+     ],
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Dog... runs... past... the ball... and... keeps... going...",
+    "cam": "two:bird,dog",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ],
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "You didn't have to show the slow part, Bird.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Kick three. Rex ran up. And the whistle went off.",
+    "cam": "two:rex,max",
+    "do": [
+     [
+      "rex",
+      "to:1,9"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ],
+    "text": "TWEEEET!",
+    "hold": 0.3
+   },
+   {
+    "who": "max",
+    "say": "Sorry. I sneezed into it. Do it again.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Rex tried again. Max sneezed again. Seven times.",
+    "cam": "prop:ball",
+    "do": [
+     [
+      "ball",
+      "bounce"
+     ],
+     [
+      "rex",
+      "to:-1,8.5"
+     ]
+    ],
+    "text": "SNEEZE #7",
+    "hold": 0.4
+   },
+   {
+    "who": "max",
+    "say": "I'm a cat in a park full of grass. Achoo!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "On try number eight, Rex was too tired to kick. Miss!",
+    "cam": "close:rex",
+    "do": [
+     [
+      "rex",
+      "sad"
+     ],
+     [
+      "ball",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Dog kicked while Bird was still doing slow motion. Goal!",
+    "cam": "two:dog,bird",
+    "do": [
+     [
+      "dog",
+      "to:1,8.5"
+     ],
+     [
+      "ball",
+      "to:bird"
+     ],
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Two, two! Next goal wins the cup! And the sun is going!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ],
+     [
+      "mouse",
+      "to:-3,7"
+     ]
+    ],
+    "text": "REX 2 - DOG 2",
+    "hold": 0.5
+   },
+   {
+    "who": "mouse",
+    "say": "Quick snack first. I'll put our orange right here.",
+    "cam": "prop:orange",
+    "do": [
+     [
+      "orange",
+      "bounce"
+     ],
+     [
+      "mouse",
+      "to:1,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No snacks! Halftime is over! The referee says go!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:1.5,9.5"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ],
+    "text": "TWEEEET!",
+    "hold": 0.3
+   },
+   {
+    "who": "narr",
+    "say": "Max sat down to watch. On something round. Again.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ],
+     [
+      "ball",
+      "vanish"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Almost dark now. Dog ran up to the spot for the last kick.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:2,9"
+     ],
+     [
+      "rex",
+      "to:-3,9"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "This one's for the cup! And for my bed!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog kicked. It flew past Bird. Right into the goal.",
+    "cam": "prop:orange",
+    "do": [
+     [
+      "orange",
+      "to:bird"
+     ],
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "GOAL! I did it! Victory lap! Victory lap!",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:6,12"
+     ],
+     [
+      "dog",
+      "to:-5,10"
+     ],
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "rex",
+    "say": "Wait. Since when is the ball orange?",
+    "cam": "close:rex",
+    "do": [
+     [
+      "rex",
+      "eyes_big"
+     ],
+     [
+      "rex",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max stood up. The real ball was under him the whole time.",
+    "cam": "prop:ball",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "ball",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Oh. Round thing. I sat on it. Cat law.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Dog, you just scored with our halftime orange.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Does an orange goal count? Please say it counts!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ],
+     [
+      "dog",
+      "to:2,9"
+     ]
+    ]
+   },
+   {
+    "who": "rex",
+    "say": "So who wins the cup? Me or Dog?",
+    "cam": "two:rex,dog",
+    "do": [
+     [
+      "rex",
+      "to:-1,9"
+     ],
+     [
+      "all",
+      "look:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "The orange scored. So the orange wins the cup.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "cup",
+      "give:max"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ],
+    "text": "WINNER: ORANGE",
+    "hold": 0.6
+   },
+   {
+    "who": "bird",
+    "say": "Great. Then can we at least eat the winner?",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "laugh"
+     ],
+     [
+      "bird",
+      "to:1,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Next Saturday, Max wants to be the goalkeeper. Bird is very worried.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "eyes_big"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "5 Kicks, 1 Gold Cup… and Max Is the Referee 💀",
+  "description": "\"Bribes are against the rules. Just leave it on my paw.\" 🐱\nDog vs Rex from next door, five penalty kicks each, for Grandma's old gold cup. The referee is Max: he eats the coin, takes a sardine, sneezes into the whistle… all the way to the last kick at sunset.\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "cat referee",
+   "penalty shootout",
+   "backyard soccer",
+   "soccer fail",
+   "funny animals",
+   "cat comedy",
+   "dog comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat"
+  ],
+  "thumb_text": "BRIBED?!",
+  "thumb_beat": 26,
+  "localizations": {
+   "es": {
+    "title": "5 penales, 1 copa de oro… y Max es el árbitro 💀",
+    "description": "\"Los sobornos están prohibidos. Déjalo en mi pata.\" 🐱\nDog contra Rex, el perro vecino, por la vieja copa de oro de la abuela. El árbitro es Max: se come la moneda, acepta sardinas y estornuda en el silbato… hasta el último penal al atardecer.\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "5 pênaltis, 1 taça de ouro… e o Max é o juiz 💀",
+    "description": "\"Suborno é contra as regras. Só deixa na minha pata.\" 🐱\nDog contra Rex, o cachorro vizinho, pela velha taça de ouro da vovó. O juiz é o Max: ele come a moeda, aceita sardinha e espirra no apito… até o último pênalti no pôr do sol.\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "٥ ركلات جزاء وكأس ذهبية… وماكس هو الحكم 💀",
+    "description": "\"الرشوة ممنوعة. فقط اتركها على مخلبي.\" 🐱\nدوغ ضد ريكس، كلب الجيران، على كأس الجدة الذهبية القديمة. والحكم هو ماكس: يأكل العملة، ويقبل السردين، ويعطس في الصافرة… حتى آخر ركلة عند الغروب.\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "5 penaltys, 1 coupe en or… et Max est l'arbitre 💀",
+    "description": "« Les pots-de-vin, c'est interdit. Pose-le juste sur ma patte. » 🐱\nDog contre Rex, le chien d'à côté, pour la vieille coupe en or de Mamie. L'arbitre, c'est Max : il mange la pièce, accepte une sardine et éternue dans le sifflet… jusqu'au dernier penalty au coucher du soleil.\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "PK5本、金のカップ1つ…審判はマックス 💀",
+    "description": "「ワイロは禁止。ぼくの手にそっと置いといて」🐱\nおばあちゃんの古い金のカップをかけて、ドッグととなりの犬レックスがPK対決。審判はマックス：コインを食べ、イワシを受け取り、笛にくしゃみ…夕暮れの最後のキックまで。\n#MaxTheCuriousCat #ネコとイヌ #おもしろペット"
+   },
+   "ko": {
+    "title": "페널티킥 5번, 금 트로피 1개… 심판은 맥스 💀",
+    "description": "\"뇌물은 반칙이야. 그냥 내 발 위에 올려 둬.\" 🐱\n할머니의 오래된 금 트로피를 걸고 도그와 옆집 개 렉스가 승부차기를 한다. 심판은 맥스: 동전을 먹고, 정어리를 받고, 호루라기에 재채기까지… 해 질 녘 마지막 킥까지.\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "5 Elfmeter, 1 goldener Pokal… und Max ist Schiri 💀",
+    "description": "„Bestechung ist verboten. Leg's einfach auf meine Pfote.\" 🐱\nDog gegen Rex, den Hund von nebenan, um Omas alten goldenen Pokal. Schiedsrichter ist Max: Er frisst die Münze, nimmt eine Sardine an und niest in die Pfeife… bis zum letzten Elfmeter im Sonnenuntergang.\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 12,
+   "dur": 16,
+   "top": "WHOSE BALL?",
+   "title": "Will Max Give the Ball Back? 🐱 #cat #shorts",
+   "description": "Something round rolled past the referee. Cat law. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "cat referee"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿Le devolverá Max la pelota? 🐱 #cat #shorts",
+     "description": "Algo redondo rodó junto al árbitro. Ley de gatos. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Max vai devolver a bola? 🐱 #cat #shorts",
+     "description": "Uma coisa redonda passou pelo juiz. Lei dos gatos. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "هل سيعيد ماكس الكرة؟ 🐱 #cat #shorts",
+     "description": "شيء مستدير تدحرج بجانب الحكم. قانون القطط. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Max va-t-il rendre le ballon ? 🐱 #cat #shorts",
+     "description": "Un truc rond a roulé près de l'arbitre. Loi des chats. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "マックスはボールを返す？🐱 #cat #shorts",
+     "description": "丸いものが審判の前に転がってきた。ネコのおきて。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "맥스는 공을 돌려줄까? 🐱 #cat #shorts",
+     "description": "동그란 게 심판 앞으로 굴러왔다. 고양이 법칙. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Gibt Max den Ball je zurück? 🐱 #cat #shorts",
+     "description": "Etwas Rundes rollte am Schiri vorbei. Katzengesetz. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 24,
+   "dur": 17,
+   "top": "NO REASON AT ALL",
+   "title": "He Paid the Cat Referee in Sardines 💀 #cat #shorts",
+   "description": "\"This is a gift. For no reason at all.\" Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "cat and dog"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Le pagó al árbitro gato con una sardina 💀 #cat #shorts",
+     "description": "\"Es un regalo. Sin ninguna razón.\" Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Pagou o juiz gato com uma sardinha 💀 #cat #shorts",
+     "description": "\"É um presente. Sem motivo nenhum.\" Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "رشا الحكم القط بسردينة 💀 #cat #shorts",
+     "description": "\"إنها هدية. بلا أي سبب.\" الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Il a payé l'arbitre chat avec une sardine 💀 #cat #shorts",
+     "description": "« C'est un cadeau. Sans aucune raison. » Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ネコの審判にイワシでワイロ 💀 #cat #shorts",
+     "description": "「ただのプレゼントです。理由はありません」本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "고양이 심판에게 정어리를 줬다 💀 #cat #shorts",
+     "description": "\"그냥 선물이에요. 아무 이유 없어요.\" 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Er bezahlte den Katzen-Schiri mit einer Sardine 💀 #cat #shorts",
+     "description": "„Nur ein Geschenk. Ganz ohne Grund.\" Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
