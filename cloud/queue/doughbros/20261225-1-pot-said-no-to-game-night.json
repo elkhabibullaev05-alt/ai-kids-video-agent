@@ -1,0 +1,1070 @@
+{
+ "id": "20261225-1-pot-said-no-to-game-night",
+ "plot": "At sunset the five bros carry Mia's hand-carved sixth game piece across the backyard to Mr. Pot, who growls that pots don't play games; Bup's one push can't move the dirt-filled pot, Lolly sits on his rim and, when he counts the dice dots 'one, two, three... lots' the same way he counted the bros, realises the twist — the big scary pot never learned to count past three and was too proud to admit it; scared Pim teaches him with Grandma's petunia petals, Mia brings game night out to the garden, and when Mr. Pot proudly counts the players he gets to seven — someone is standing by the fence.",
+ "script": {
+  "title": "Mr. Pot Said NO to Game Night",
+  "set": {
+   "place": "garden",
+   "time": "sunset"
+  },
+  "props": [
+   {
+    "id": "potpiece",
+    "type": "cone",
+    "color": [
+     0.08,
+     0.08,
+     0.08
+    ],
+    "on": null,
+    "at": [
+     0,
+     11,
+     0.1
+    ],
+    "visible": true,
+    "scale": 0.4
+   },
+   {
+    "id": "die",
+    "type": "box",
+    "color": [
+     0.98,
+     0.98,
+     0.98
+    ],
+    "on": null,
+    "at": [
+     -1,
+     10,
+     0.2
+    ],
+    "visible": true,
+    "scale": 0.3
+   },
+   {
+    "id": "flower1",
+    "type": "ball",
+    "color": [
+     0.95,
+     0.35,
+     0.7
+    ],
+    "on": null,
+    "at": [
+     4,
+     15,
+     0.3
+    ],
+    "visible": true,
+    "scale": 0.35
+   },
+   {
+    "id": "flower2",
+    "type": "ball",
+    "color": [
+     0.6,
+     0.3,
+     0.9
+    ],
+    "on": null,
+    "at": [
+     0,
+     15.5,
+     0.3
+    ],
+    "visible": true,
+    "scale": 0.3
+   },
+   {
+    "id": "gamebox",
+    "type": "box",
+    "color": [
+     0.95,
+     0.8,
+     0.35
+    ],
+    "on": null,
+    "at": [
+     -4,
+     9,
+     0.0
+    ],
+    "visible": false,
+    "scale": 1.2
+   },
+   {
+    "id": "stranger",
+    "type": "ball",
+    "color": [
+     0.85,
+     0.72,
+     0.45
+    ],
+    "on": null,
+    "at": [
+     -7,
+     18,
+     0.4
+    ],
+    "visible": false,
+    "scale": 0.55
+   }
+  ],
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "pot": {
+    "name": "Mr. Pot",
+    "voice": "am_fenrir",
+    "speed": 0.85,
+    "pitch": -4,
+    "color": [
+     0.15,
+     0.15,
+     0.17
+    ],
+    "kind": "pot",
+    "size": 1.1,
+    "home": [
+     2,
+     14
+    ],
+    "brows": 18
+   }
+  },
+  "beats": [
+   {
+    "who": "bup",
+    "say": "Mr. Pot! Mia made you a game piece! You're invited tonight!",
+    "cam": "two:bup,pot",
+    "do": [
+     [
+      "bup",
+      "to:-1,12"
+     ],
+     [
+      "potpiece",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "No. Pots don't play games. Take your tiny piece and leave.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pim",
+      "to:-3,11"
+     ],
+     [
+      "pot",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "text": "WHY DID HE SAY NO?",
+    "cam": "prop:potpiece",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "zeek",
+      "to:0,10"
+     ],
+     [
+      "lolly",
+      "to:3,11"
+     ],
+     [
+      "potpiece",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Mia carved it herself. Who says no to a gift like that?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:3,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "wide",
+    "do": [
+     [
+      "crispy",
+      "to:6,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Last night, Mia's note said: a sixth piece, for the pot outside.",
+    "cam": "prop:potpiece",
+    "do": [
+     [
+      "potpiece",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So at sunset, five bros carried it across the whole backyard.",
+    "cam": "two:zeek,pim",
+    "do": [
+     [
+      "zeek",
+      "to:-1,10"
+     ],
+     [
+      "pim",
+      "to:-2,10"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Mr. Pot, it's one game. Roll a die, move your piece. Easy.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:0,12"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Easy? Hmph. Then count yourselves. How many of you are there?",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "turn:bup"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mr. Pot squints all three dented eyes at the line of bread.",
+    "cam": "overhead",
+    "do": [
+     [
+      "pot",
+      "eyes_big"
+     ],
+     [
+      "bup",
+      "to:-2,11"
+     ],
+     [
+      "lolly",
+      "to:2,11"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "One. Two. Three. ...Lots. That's lots of bread on my lawn.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Lots. Mm. Thanks for the head count, old friend.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:5,12"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "By my count, we are five. Five is not lots.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:-2,12"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Five, lots, whatever. Pots don't count. Pots cook. Go home.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup has had enough. He marches right up to the pot.",
+    "cam": "wide",
+    "do": [
+     [
+      "bup",
+      "to:1,12"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Fine. If you won't walk in, I'll push you in myself.",
+    "cam": "two:bup,pot",
+    "do": [
+     [
+      "bup",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He pushes. He pushes harder. Mr. Pot doesn't move one inch.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "A pot full of dirt and Grandma's petunias. Heavier than a turkey.",
+    "cam": "prop:flower1",
+    "do": [
+     [
+      "flower1",
+      "bounce"
+     ],
+     [
+      "flower2",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "text": "HE WON'T BUDGE",
+    "cam": "close:pot",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "pot",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "If he stays out here, Mia's sixth chair sits empty all night.",
+    "cam": "two:lolly,bup",
+    "do": [
+     [
+      "lolly",
+      "to:2,11"
+     ],
+     [
+      "bup",
+      "to:-1,11"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "And she'll think she did something wrong. She didn't.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The bros step back. Zeek sits down on a leaf to think.",
+    "cam": "wide",
+    "do": [
+     [
+      "zeek",
+      "to:-4,10"
+     ],
+     [
+      "pim",
+      "to:-3,9"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Hypothesis: he hates us. We did run from him for years.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "He d-did try to fry us. A lot. Mostly on Tuesdays.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "He also took fifty years of blame. Just to protect a friend.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:4,12"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "A pot like that doesn't hate anybody. Something else is wrong.",
+    "cam": "two:crispy,zeek",
+    "do": [
+     [
+      "zeek",
+      "turn:crispy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Lolly climbs up Mr. Pot and sits on his rim.",
+    "cam": "two:lolly,pot",
+    "do": [
+     [
+      "lolly",
+      "to:2,13"
+     ],
+     [
+      "lolly",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "No pushing. No shouting. Just you and me. What's really wrong?",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Nothing. Games are silly. Dice are silly. Little dots are silly.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Zeek rolls the die across the grass, to show how it works.",
+    "cam": "prop:die",
+    "do": [
+     [
+      "die",
+      "spin"
+     ],
+     [
+      "zeek",
+      "to:-1,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It wobbles, and stops on a six. Six dots, facing the sky.",
+    "cam": "prop:die",
+    "do": [
+     [
+      "die",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "See? A six. You'd move six squares. That's the whole game.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Six. Right. Obviously. I knew that. I still won't go.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "If we walk in without you, nobody ever asks you again.",
+    "cam": "two:bup,pot",
+    "do": [
+     [
+      "bup",
+      "to:0,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mr. Pot stares at the die. His eyes move. Dot. Dot. Dot.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "One, two, three... and... lots. Lots of dots.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Lolly's icing stops dripping. She has heard that word before.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Lots. You said lots when you counted us, too.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "turn:pot"
+     ]
+    ]
+   },
+   {
+    "text": "HE CAN'T COUNT PAST THREE",
+    "cam": "close:pot",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "pot",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Three eyes. So I learned three. Nobody teaches a pot numbers.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "The scary pot who can't count dice. You'd all laugh at me.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Nobody laughs. Not even Bup. And then Pim steps forward.",
+    "cam": "wide",
+    "do": [
+     [
+      "pim",
+      "to:0,11"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I'm s-scared of you, and the dark. Not of numbers.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Grandma's petunias have five petals each. Count with me.",
+    "cam": "two:pim,pot",
+    "do": [
+     [
+      "flower1",
+      "bounce"
+     ],
+     [
+      "pim",
+      "to:1,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "One petal. Two. Three. Mr. Pot stops. Pim waits. Four.",
+    "cam": "prop:flower1",
+    "do": [
+     [
+      "flower1",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Four. Five. And... one leaf more makes... six?",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "SIX!",
+    "cam": "prop:die",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "die",
+      "bounce"
+     ],
+     [
+      "all",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Mr. Pot looks at the bros and counts them slowly.",
+    "cam": "overhead",
+    "do": [
+     [
+      "pot",
+      "turn:bup"
+     ],
+     [
+      "bup",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Five bread. Not lots. Five. That's... a lot nicer, actually.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The back door opens. Mia carries the whole game outside, to him.",
+    "cam": "wide",
+    "do": [
+     [
+      "gamebox",
+      "show"
+     ],
+     [
+      "gamebox",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Game night in the garden. A pot who counts. Who'd believe it?",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "Six pieces. Six players. And I am number six.",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mr. Pot counts again, just for fun. Then his eyes go wide.",
+    "cam": "two:pot,lolly",
+    "do": [
+     [
+      "pot",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "pot",
+    "say": "...Four, five, six... seven? Who is that by the fence?",
+    "cam": "close:pot",
+    "do": [
+     [
+      "pot",
+      "shake"
+     ],
+     [
+      "stranger",
+      "show"
+     ]
+    ]
+   },
+   {
+    "text": "WHO IS NUMBER SEVEN?",
+    "cam": "prop:stranger",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "stranger",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "Mr. Pot Said NO to Game Night 🪴",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"Pots don't play games. Pots cook. ...Pots also don't ask for help.\" — Mr. Pot\nMia carved a sixth game piece for the old black pot in the garden. The Dough Bros carry it across the backyard, but Mr. Pot says no — and nobody can push him inside.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "game night",
+   "dice game",
+   "mr pot",
+   "grumpy",
+   "garden",
+   "bup",
+   "lolly",
+   "pim",
+   "zeek",
+   "crispy",
+   "cartoon series"
+  ],
+  "thumb_text": "WHAT'S HE HIDING?",
+  "thumb_beat": 13,
+  "localizations": {
+   "es": {
+    "title": "Mr. Pot dijo NO a la noche de juegos 🪴",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Las ollas no juegan. Las ollas cocinan. ...Y tampoco piden ayuda.\" — Mr. Pot\nMia talló una sexta ficha para la vieja olla negra del jardín. Los Dough Bros la llevan por todo el patio, pero Mr. Pot dice que no, y nadie logra empujarlo adentro.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "Mr. Pot disse NÃO à noite de jogos 🪴",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Panelas não jogam. Panelas cozinham. ...E também não pedem ajuda.\" — Mr. Pot\nA Mia esculpiu uma sexta peça para a velha panela preta do jardim. Os Dough Bros a levam pelo quintal inteiro, mas o Mr. Pot diz não — e ninguém consegue empurrá-lo para dentro.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "مستر بوت قال لا لسهرة الألعاب 🪴",
+    "description": "ما الذي سيحدث برأيك في الجزء القادم؟ أخبرني في التعليقات.\n\"القدور لا تلعب. القدور تطبخ... ولا تطلب المساعدة أيضًا.\" — مستر بوت\nنحتت ميا قطعة لعب سادسة للقدر الأسود القديم في الحديقة. يحملها دو بروز عبر الفناء كله، لكن مستر بوت يرفض، ولا أحد يستطيع دفعه إلى الداخل.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Mr. Pot a dit NON à la soirée jeux 🪴",
+    "description": "À ton avis, que se passe-t-il dans la prochaine partie ? Dis-le-moi en commentaire.\n\"Les marmites ne jouent pas. Elles cuisinent. ...Et elles ne demandent pas d'aide.\" — Mr. Pot\nMia a sculpté un sixième pion pour la vieille marmite noire du jardin. Les Dough Bros le portent à travers tout le jardin, mais Mr. Pot refuse — et personne n'arrive à le pousser à l'intérieur.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "ミスター・ポット、ゲームナイトに「NO」🪴",
+    "description": "次のパートでは何が起こると思う？コメントで教えてね。\n「鍋はゲームなんかしない。鍋は料理するんだ。…助けも求めない。」— ミスター・ポット\nミアが庭の古い黒い鍋のために6つ目のコマを彫った。ドウ・ブラザーズは庭を横切って届けるけど、ミスター・ポットは断り、誰も彼を家の中へ押せない。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "미스터 팟, 게임의 밤에 \"싫어\" 🪴",
+    "description": "다음 편에서는 무슨 일이 일어날까요? 댓글로 알려주세요.\n\"냄비는 게임 안 해. 냄비는 요리하지. ...도와달라고도 안 하고.\" — 미스터 팟\n미아가 정원의 낡은 검은 냄비를 위해 여섯 번째 말을 깎았어요. 도우 브로스가 마당을 가로질러 가져가지만, 미스터 팟은 거절하고 아무도 그를 안으로 밀지 못해요.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Mr. Pot sagt NEIN zum Spieleabend 🪴",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es mir in die Kommentare.\n\"Töpfe spielen nicht. Töpfe kochen. ...Und Töpfe bitten nicht um Hilfe.\" — Mr. Pot\nMia hat eine sechste Spielfigur für den alten schwarzen Topf im Garten geschnitzt. Die Dough Bros tragen sie quer durch den Garten, doch Mr. Pot sagt nein — und niemand kann ihn hineinschieben.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 18,
+   "top": "HE SAID NO?!",
+   "title": "Who Says No to a Handmade Gift? 😳 #shorts",
+   "description": "Mia carved it. He said no. Full episode: {LONG_URL} #shorts #funny #animation",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "3d animation",
+    "mr pot"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿Quién rechaza un regalo hecho a mano? 😳 #shorts",
+     "description": "Mia lo talló. Él dijo que no. Episodio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "pt": {
+     "title": "Quem recusa um presente feito à mão? 😳 #shorts",
+     "description": "A Mia esculpiu. Ele disse não. Episódio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "ar": {
+     "title": "من يرفض هدية مصنوعة باليد؟ 😳 #shorts",
+     "description": "نحتتها ميا. وقال لا. الحلقة كاملة: {LONG_URL} #shorts #funny #animation"
+    },
+    "fr": {
+     "title": "Qui refuse un cadeau fait main ? 😳 #shorts",
+     "description": "Mia l'a sculpté. Il a dit non. Épisode complet : {LONG_URL} #shorts #funny #animation"
+    },
+    "ja": {
+     "title": "手作りのプレゼントを断るのは誰？😳 #shorts",
+     "description": "ミアが彫った。彼は断った。 本編はこちら： {LONG_URL} #shorts #funny #animation"
+    },
+    "ko": {
+     "title": "손수 만든 선물을 거절하는 게 누구야? 😳 #shorts",
+     "description": "미아가 깎았어요. 그는 싫다고 했어요. 전체 에피소드: {LONG_URL} #shorts #funny #animation"
+    },
+    "de": {
+     "title": "Wer sagt Nein zu einem selbstgemachten Geschenk? 😳 #shorts",
+     "description": "Mia hat sie geschnitzt. Er sagt nein. Ganze Folge: {LONG_URL} #shorts #funny #animation"
+    }
+   }
+  },
+  {
+   "beat": 14,
+   "dur": 20,
+   "top": "HE WON'T BUDGE",
+   "title": "One Loaf vs a Pot Full of Dirt 😂 #shorts",
+   "description": "Bup pushed. The pot laughed. Full episode: {LONG_URL} #shorts #funny #animation",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "3d animation",
+    "bup"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Un pan contra una olla llena de tierra 😂 #shorts",
+     "description": "Bup empujó. La olla se rió. Episodio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "pt": {
+     "title": "Um pão contra uma panela cheia de terra 😂 #shorts",
+     "description": "O Bup empurrou. A panela riu. Episódio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "ar": {
+     "title": "رغيف واحد ضد قدر مليء بالتراب 😂 #shorts",
+     "description": "دفع بوب. وضحك القدر. الحلقة كاملة: {LONG_URL} #shorts #funny #animation"
+    },
+    "fr": {
+     "title": "Un pain contre une marmite pleine de terre 😂 #shorts",
+     "description": "Bup a poussé. La marmite a ri. Épisode complet : {LONG_URL} #shorts #funny #animation"
+    },
+    "ja": {
+     "title": "パン1個 vs 土でいっぱいの鍋 😂 #shorts",
+     "description": "バップが押した。鍋は笑った。 本編はこちら： {LONG_URL} #shorts #funny #animation"
+    },
+    "ko": {
+     "title": "빵 하나 vs 흙 가득한 냄비 😂 #shorts",
+     "description": "법이 밀었어요. 냄비는 웃었어요. 전체 에피소드: {LONG_URL} #shorts #funny #animation"
+    },
+    "de": {
+     "title": "Ein Brot gegen einen Topf voller Erde 😂 #shorts",
+     "description": "Bup hat geschoben. Der Topf hat gelacht. Ganze Folge: {LONG_URL} #shorts #funny #animation"
+    }
+   }
+  }
+ ]
+}
