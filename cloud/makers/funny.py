@@ -237,12 +237,29 @@ def main():
             continue
         name = f"funny-{dt.date.today():%Y%m%d}-{TH.slug(theme[0])}-{int(time.time()) % 10000}"
         sc = TH.script(rng)
+        # 2026-12-25 watchdog: funny AND money (physics.py runs this file) both logged "timeline …" at 13:2x/13:3x
+        # and then nothing for 2+ h with no ffmpeg running — stuck inside Python, holding the slot until the
+        # worker's 5 h timeout. A stuck render now writes every thread's stack into maker.log (so the next
+        # watchdog sees WHERE it hangs) and ends the maker after 45 min; Shorts already made are kept.
+        _fh = None
+        try:
+            import faulthandler
+            _fh = open(LOGF, "a") if LOGF else sys.stderr
+            faulthandler.dump_traceback_later(45 * 60, exit=True, file=_fh)
+        except Exception:
+            _fh = None
         try:
             res = build(got, theme, sc, args.out, name, work, titles + [m["title"] for m in made],
                         rng.randint(0, 99999), rng)
         except Exception as e:
             log("render failed", theme[0], str(e)[:500])
             res = None
+        finally:
+            try:
+                import faulthandler
+                faulthandler.cancel_dump_traceback_later()
+            except Exception:
+                pass
         shutil.rmtree(work, ignore_errors=True)
         if not res:
             why["render_fail"] += 1
