@@ -1,0 +1,1304 @@
+{
+ "id": "20261226-1-messiest-pet-photo",
+ "plot": "Max must look perfect for the town paper's Pet of the Month photo at noon, so Dog grooms him with one horse video's worth of skill (a brush stuck in his fur, a balloon that makes him a dandelion, a lick instead of a bath); he finally looks elegant, then Mouse reads the small line Dog's paw hid all along: the prize is for the MESSIEST pet, so they mess him up again in one minute and he wins.",
+ "script": {
+  "title": "Max's Pet of the Month Photo",
+  "lead_in": 0,
+  "set": {
+   "place": "house",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     1,
+     12.5
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   }
+  },
+  "props": [
+   {
+    "id": "flyer",
+    "type": "box",
+    "color": [
+     0.97,
+     0.95,
+     0.85
+    ],
+    "at": [
+     -3.0,
+     9.0,
+     0.6
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "fluff",
+    "type": "star",
+    "color": [
+     0.98,
+     0.6,
+     0.2
+    ],
+    "at": [
+     0.0,
+     8.0,
+     0.9
+    ],
+    "visible": false,
+    "scale": 0.2
+   },
+   {
+    "id": "brush",
+    "type": "key",
+    "color": [
+     0.55,
+     0.35,
+     0.2
+    ],
+    "at": [
+     2.5,
+     8.0,
+     0.3
+    ],
+    "visible": false,
+    "scale": 0.3
+   },
+   {
+    "id": "balloon",
+    "type": "ball",
+    "color": "red",
+    "at": [
+     3.0,
+     10.5,
+     0.8
+    ],
+    "visible": false,
+    "scale": 0.3
+   },
+   {
+    "id": "bow",
+    "type": "star",
+    "color": "blue",
+    "at": [
+     0.5,
+     8.0,
+     0.8
+    ],
+    "visible": false,
+    "scale": 0.15
+   },
+   {
+    "id": "camera",
+    "type": "box",
+    "color": [
+     0.15,
+     0.15,
+     0.17
+    ],
+    "at": [
+     3.5,
+     11.0,
+     0.9
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "ribbon",
+    "type": "trophy",
+    "color": "gold",
+    "at": [
+     -2.0,
+     10.0,
+     0.4
+    ],
+    "visible": false,
+    "scale": 0.35
+   },
+   {
+    "id": "towel",
+    "type": "box",
+    "color": [
+     0.98,
+     0.98,
+     0.98
+    ],
+    "at": [
+     3.0,
+     8.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Noon? The photographer comes at noon? Look at my fur!",
+    "cam": "two:max,grandma",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:0,8"
+     ],
+     [
+      "grandma",
+      "enter:right"
+     ],
+     [
+      "grandma",
+      "to:-5,9"
+     ]
+    ],
+    "text": "PHOTO AT NOON",
+    "hold": 0.5
+   },
+   {
+    "who": "grandma",
+    "say": "You're in the town paper, Max. Pet of the Month!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "flyer",
+      "show"
+     ],
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I slept on the warm radiator. My fur went sideways.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Every hair on Max pointed a different way. Some pointed up.",
+    "cam": "prop:fluff",
+    "do": [
+     [
+      "fluff",
+      "show"
+     ],
+     [
+      "fluff",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Relax. I'm a professional. I watched one grooming video.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "One video? Was it about cats?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "It was about a horse. Very similar. Four legs.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Wait! Read the flyer! What does the small line say?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:2.5,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog put his paw on the flyer. To look smart.",
+    "cam": "prop:flyer",
+    "do": [
+     [
+      "flyer",
+      "spin"
+     ],
+     [
+      "dog",
+      "to:1,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "His big paw covered the small line.",
+    "cam": "two:dog,bird",
+    "do": [
+     [
+      "bird",
+      "to:2,10.5"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Small lines are never important. Brush time!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "brush",
+      "show"
+     ],
+     [
+      "brush",
+      "to:dog"
+     ]
+    ],
+    "text": "2 HOURS LEFT",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "Hold still. Groomers need calm customers. And snacks.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:1,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog brushed once. The brush stayed in Max's fur.",
+    "cam": "prop:brush",
+    "do": [
+     [
+      "brush",
+      "to:max"
+     ],
+     [
+      "brush",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Why is there a brush living on my back now?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "That means it's working. It's holding your fur in place.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Pull it slowly. One, two, three.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:0.5,7"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog pulled fast. On one. The brush came out with half of Max.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "brush",
+      "to:dog"
+     ],
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Half of me is on that brush. Give it back!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Good news. Now we have a spare Max for the photo.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "That's not a spare Max. That's a fur ball.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "A fur ball with a lot of potential.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "One hour left! How's my handsome boy?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-4,9"
+     ]
+    ],
+    "text": "1 HOUR LEFT",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Handsome is in progress, Grandma. Please don't look.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:grandma"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Step two. Shiny fur. Rub him with the balloon!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "balloon",
+      "show"
+     ],
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bird rubbed the party balloon on Max. Every hair stood straight up.",
+    "cam": "prop:balloon",
+    "do": [
+     [
+      "balloon",
+      "to:max"
+     ],
+     [
+      "balloon",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I am a dandelion. I am a fluffy, angry dandelion.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Bird, why did you do that to him?",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:0.5,7.5"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "My aunt does it to her feathers. She looks amazing.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Your aunt is a pigeon, Bird.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:bird"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "An amazing pigeon.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then the balloon stuck to Max's head. And did not leave.",
+    "cam": "prop:balloon",
+    "do": [
+     [
+      "balloon",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Leave it! Now you have a hat! Hats are fancy!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "We have forty minutes. And a cat with a balloon hat.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ],
+    "text": "40 MINUTES",
+    "hold": 0.4
+   },
+   {
+    "who": "bird",
+    "say": "Forty minutes is plenty. My aunt only needs ten.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "If I'm in the paper like this, I'm moving to the moon.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Last trick. The bath. Horses love the bath.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:0,8"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No bath. I'm a cat. That's not a rule, that's science.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:-2,8"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Dog licked him instead. All over. Like a big wet comb.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:-1.5,8"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Now I'm fluffy AND wet. This is my worst day.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog brought a towel. It was Grandma's best white towel.",
+    "cam": "prop:towel",
+    "do": [
+     [
+      "towel",
+      "show"
+     ],
+     [
+      "towel",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Not the white one! Grandma counts the white ones!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Wait! Wet fur lies flat! Look! He's smooth!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:0,11"
+     ],
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max dried in the sun. Smooth. Shiny. Perfect. For four minutes.",
+    "cam": "prop:bow",
+    "do": [
+     [
+      "bow",
+      "show"
+     ],
+     [
+      "bow",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Oh my! Look at you! The most elegant cat in town!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Elegant. Yes. I always looked like this. Every day.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ],
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "See? Horse video. Never fails.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Can I touch the fur? Just once? It looks like silk.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:1,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Nobody touches the fur. The fur is resting.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:bird"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Ten minutes to noon. Mouse picked up the flyer at last.",
+    "cam": "prop:flyer",
+    "do": [
+     [
+      "flyer",
+      "to:mouse"
+     ],
+     [
+      "flyer",
+      "spin"
+     ]
+    ],
+    "text": "10 MINUTES",
+    "hold": 0.4
+   },
+   {
+    "who": "mouse",
+    "say": "Dog. You moved your paw. Now I can read the small line.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Small lines are never important. I said that already.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "It says this month's prize is for the MESSIEST pet.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ],
+     [
+      "all",
+      "look:mouse"
+     ]
+    ],
+    "text": "MESSIEST PET?!",
+    "hold": 0.6
+   },
+   {
+    "who": "max",
+    "say": "The messiest? I was the messiest! Two hours ago!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "You were magnificent! Sideways fur! A balloon hat!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Then mess me up! Fast! Everybody! Mess me up!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "spin"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog brushed him backwards. Bird rubbed the balloon. Mouse ruffled his ears.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:1,8"
+     ],
+     [
+      "bird",
+      "to:0.5,10"
+     ],
+     [
+      "balloon",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I knew my brushing would be useful. I knew it.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "One minute to noon. Max had never been so messy.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ],
+    "text": "1 MINUTE",
+    "hold": 0.4
+   },
+   {
+    "who": "mouse",
+    "say": "The doorbell! He's here! Everybody, stand still!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "How do I look? Tell me the truth.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "turn:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Like a hedgehog that lost an argument. You'll win.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Remember. Don't smile. Messy pets never smile.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:0,7.5"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'm a cat. I never smile anyway.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Flash. Click. One photo. Max did not blink.",
+    "cam": "prop:camera",
+    "do": [
+     [
+      "camera",
+      "show"
+     ],
+     [
+      "camera",
+      "bounce"
+     ]
+    ],
+    "text": "CLICK!",
+    "hold": 0.5
+   },
+   {
+    "who": "grandma",
+    "say": "He says it's the messiest pet he has ever seen.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Thank you. I worked very hard on it. For two hours.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Two hours of hard work. Forty seconds of messing up.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max won a gold ribbon. It stuck to the balloon.",
+    "cam": "prop:ribbon",
+    "do": [
+     [
+      "ribbon",
+      "show"
+     ],
+     [
+      "ribbon",
+      "to:max"
+     ]
+    ],
+    "text": "PET OF THE MONTH",
+    "hold": 0.6
+   },
+   {
+    "who": "bird",
+    "say": "Do you want me to take the balloon off now?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:0,11"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Never. The balloon is part of me now. We're a team.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Next month I'll groom Grandma. I already have the brush.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "brush",
+      "to:dog"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Absolutely not, sweetheart.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Tomorrow: the paper comes out. Max is on page one. Upside down.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Max Needs One Nice Photo… Dog Has a Brush 💀",
+  "description": "\"Half of me is on that brush. Give it back!\" 🐱\nMax is the town paper's Pet of the Month and the photographer comes at noon. His fur went sideways on the radiator, and Dog learned grooming from one video. About a horse. And nobody read the small line on the flyer…\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "cat grooming",
+   "pet photo",
+   "grooming fail",
+   "messy cat",
+   "funny animals",
+   "cat comedy",
+   "dog comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat"
+  ],
+  "thumb_text": "MESSIEST?!",
+  "thumb_beat": 52,
+  "localizations": {
+   "es": {
+    "title": "Max necesita UNA foto bonita… y Dog tiene un cepillo 💀",
+    "description": "\"La mitad de mí está en ese cepillo. ¡Devuélvemela!\" 🐱\nMax es la Mascota del Mes del periódico y el fotógrafo llega a mediodía. Su pelo quedó de lado en el radiador, y Dog aprendió a peinar con un solo video. De un caballo. Y nadie leyó la letra pequeña del folleto…\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "Max precisa de UMA foto bonita… e o Dog tem uma escova 💀",
+    "description": "\"Metade de mim está nessa escova. Devolve!\" 🐱\nMax é o Pet do Mês do jornal e o fotógrafo chega ao meio-dia. O pelo dele ficou de lado no aquecedor, e o Dog aprendeu a escovar com um vídeo só. De um cavalo. E ninguém leu a letra miúda do folheto…\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "ماكس يحتاج صورة جميلة واحدة… ودوغ معه فرشاة 💀",
+    "description": "\"نصفي على تلك الفرشاة. أعيدوه!\" 🐱\nماكس هو حيوان الشهر في جريدة البلدة والمصوّر يأتي ظهرًا. فروه صار مائلًا بسبب المدفأة، ودوغ تعلّم التمشيط من فيديو واحد. عن حصان. ولم يقرأ أحد السطر الصغير في الإعلان…\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "Max a besoin d'UNE belle photo… et Dog a une brosse 💀",
+    "description": "\"La moitié de moi est sur cette brosse. Rends-la !\" 🐱\nMax est l'Animal du Mois du journal et le photographe arrive à midi. Sa fourrure est partie de travers sur le radiateur, et Dog a appris le toilettage dans une seule vidéo. Sur un cheval. Et personne n'a lu la petite ligne du prospectus…\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "マックスに必要なのは素敵な写真1枚…ドッグはブラシを持っている 💀",
+    "description": "「ボクの半分がそのブラシについてる。返して！」🐱\nマックスは町の新聞の「今月のペット」。カメラマンはお昼に来る。でも毛はヒーターでボサボサ、ドッグのトリミングの勉強は動画1本だけ。しかも馬の動画。そして誰もチラシの小さな文字を読んでいなかった…\n#MaxTheCuriousCat #ネコとイヌ #おもしろペット"
+   },
+   "ko": {
+    "title": "맥스에게 필요한 건 멋진 사진 한 장… 도그는 빗을 들었다 💀",
+    "description": "\"내 털 반이 저 빗에 붙어 있어. 돌려줘!\" 🐱\n맥스가 동네 신문의 '이달의 반려동물'이 됐고 사진사는 정오에 온다. 털은 난방기 때문에 옆으로 뻗쳤고, 도그는 미용을 영상 하나로 배웠다. 말 영상으로. 그리고 아무도 전단지의 작은 글씨를 읽지 않았다…\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "Max braucht EIN schönes Foto… und Dog hat eine Bürste 💀",
+    "description": "\"Die Hälfte von mir hängt an der Bürste. Gib sie zurück!\" 🐱\nMax ist das Haustier des Monats in der Zeitung, und der Fotograf kommt um zwölf. Sein Fell ist auf der Heizung schief geworden, und Dog hat Fellpflege aus einem einzigen Video gelernt. Über ein Pferd. Und niemand hat die kleine Zeile auf dem Flyer gelesen…\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 4,
+   "dur": 17,
+   "top": "PROFESSIONAL GROOMER",
+   "title": "Dog Tried to Brush the Cat 💀 #cat #shorts",
+   "description": "He watched one grooming video. It was about a horse. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "cat grooming"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Dog intentó cepillar al gato 💀 #cat #shorts",
+     "description": "Vio un solo video de peluquería. Era de un caballo. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Dog tentou escovar o gato 💀 #cat #shorts",
+     "description": "Ele viu um vídeo de tosa. Era de um cavalo. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "دوغ حاول تمشيط القط 💀 #cat #shorts",
+     "description": "شاهد فيديو تمشيط واحدًا. كان عن حصان. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Dog a essayé de brosser le chat 💀 #cat #shorts",
+     "description": "Il a vu une seule vidéo de toilettage. C'était sur un cheval. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ドッグがネコをブラッシングしてみた 💀 #cat #shorts",
+     "description": "見たトリミング動画は1本だけ。しかも馬。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "도그가 고양이 털을 빗어 줬다 💀 #cat #shorts",
+     "description": "미용 영상 하나 봤다. 말 영상이었다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Dog wollte die Katze bürsten 💀 #cat #shorts",
+     "description": "Er hat ein einziges Pflege-Video gesehen. Über ein Pferd. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 23,
+   "dur": 16,
+   "top": "SHINY FUR TRICK",
+   "title": "Cats vs Dogs When It's Photo Day 😭 #cat #shorts",
+   "description": "Bird had one trick for shiny fur. It involved a balloon. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "cat and dog"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Gatos vs perros el día de la foto 😭 #cat #shorts",
+     "description": "Bird tenía un truco para el pelo brillante. Con un globo. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Gatos vs cachorros no dia da foto 😭 #cat #shorts",
+     "description": "O Bird tinha um truque para pelo brilhante. Com um balão. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "القطط ضد الكلاب في يوم التصوير 😭 #cat #shorts",
+     "description": "كان لدى بيرد حيلة لفرو لامع. فيها بالون. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Chats vs chiens le jour de la photo 😭 #cat #shorts",
+     "description": "Bird avait une astuce pour une fourrure brillante. Avec un ballon. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "撮影の日のネコ vs イヌ 😭 #cat #shorts",
+     "description": "バードのツヤ毛の裏ワザ。使うのは風船。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "사진 찍는 날의 고양이 vs 강아지 😭 #cat #shorts",
+     "description": "버드의 윤기 나는 털 비법. 풍선을 쓴다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Katzen vs Hunde am Fototag 😭 #cat #shorts",
+     "description": "Bird hatte einen Trick für glänzendes Fell. Mit einem Ballon. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}

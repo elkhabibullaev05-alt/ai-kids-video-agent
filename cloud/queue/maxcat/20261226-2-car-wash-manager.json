@@ -1,0 +1,1240 @@
+{
+ "id": "20261226-2-car-wash-manager",
+ "plot": "Max wants a five-dollar fish cushion, so Dog opens a backyard car wash with Max as the manager who never touches water; their only customer is Grandma's old red bicycle, the hose soaks the manager and the soap traps Bird in a bubble, and when Dog's scrubbing peels the red paint off they panic, until Max sees the sky blue underneath that Grandma said it had when she was young, they restore it and she pays ten dollars.",
+ "script": {
+  "title": "Max's Car Wash",
+  "lead_in": 0,
+  "set": {
+   "place": "garden",
+   "time": "sunset"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     1,
+     12.5
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   }
+  },
+  "props": [
+   {
+    "id": "sign",
+    "type": "box",
+    "color": [
+     0.98,
+     0.85,
+     0.2
+    ],
+    "at": [
+     -3.5,
+     10.0,
+     0.5
+    ],
+    "visible": false,
+    "scale": 0.35
+   },
+   {
+    "id": "bike",
+    "type": "wheel",
+    "color": "red",
+    "at": [
+     1.0,
+     10.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.8
+   },
+   {
+    "id": "hose",
+    "type": "cone",
+    "color": "green",
+    "at": [
+     3.0,
+     8.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.3
+   },
+   {
+    "id": "soap",
+    "type": "box",
+    "color": [
+     0.4,
+     0.8,
+     0.95
+    ],
+    "at": [
+     0.5,
+     7.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.15
+   },
+   {
+    "id": "bubbles",
+    "type": "ball",
+    "color": [
+     0.92,
+     0.95,
+     1.0
+    ],
+    "at": [
+     1.0,
+     10.0,
+     0.8
+    ],
+    "visible": false,
+    "scale": 0.5
+   },
+   {
+    "id": "sponge",
+    "type": "box",
+    "color": "yellow",
+    "at": [
+     2.0,
+     8.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.15
+   },
+   {
+    "id": "coin",
+    "type": "star",
+    "color": "gold",
+    "at": [
+     -2.0,
+     9.5,
+     0.6
+    ],
+    "visible": false,
+    "scale": 0.15
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Five dollars! That fish cushion costs five dollars! I need it!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:0,8"
+     ],
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2.5,9"
+     ]
+    ],
+    "text": "$5 FISH CUSHION",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "Easy money! We open a car wash! Right here!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "sign",
+      "show"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "A car wash? With water? I don't touch water. Ever.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "You don't touch it. You're the manager. I'm the washer.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "One problem. Nobody on their street owned a car.",
+    "cam": "wide",
+    "do": [
+     [
+      "sign",
+      "spin"
+     ],
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:-1,7"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Then we wash anything with wheels. Prices start at one button.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "One button? I need five dollars, not one button!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Buttons first. Dollars later. That's how business works.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Car wash? You can wash my old bicycle, darlings.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-5,9"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "It was blue when I was young. Then someone painted it red.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "bike",
+      "show"
+     ],
+     [
+      "grandma",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Our first customer! Dog, wash it! I will manage it!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ],
+    "text": "FIRST CUSTOMER",
+    "hold": 0.5
+   },
+   {
+    "who": "grandma",
+    "say": "Be gentle, darlings. She is almost as old as me.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog picked up the garden hose. It was not on yet.",
+    "cam": "prop:hose",
+    "do": [
+     [
+      "hose",
+      "show"
+     ],
+     [
+      "hose",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Why is nothing coming out? Is the hose shy?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Come on, hose. Nobody's watching. You can do it.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "You're standing on it! Your big paw is on the hose!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:3,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog lifted his paw. All the water came out at once.",
+    "cam": "prop:hose",
+    "do": [
+     [
+      "hose",
+      "spin"
+     ],
+     [
+      "hose",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It hit the bicycle. Then the fence. Then the manager.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ]
+    ],
+    "text": "SPLASH!",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "I am wet. The manager is wet. This was not the plan.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ],
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Now you look like a washed cat. Great for business!",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "From now on, I manage from the very top of the fence.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-3,11"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The manager sat on the fence. Dripping. Very angry.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "The manager looks like a sad little mop.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "The manager can hear you, Bird.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:bird"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Soap next. Just one small squeeze, please, Dog.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "soap",
+      "show"
+     ],
+     [
+      "mouse",
+      "to:0,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog squeezed the whole bottle. The garden turned into a cloud.",
+    "cam": "prop:bubbles",
+    "do": [
+     [
+      "bubbles",
+      "show"
+     ],
+     [
+      "bubbles",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I can't see! Am I flying or am I a bubble now?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bird flew into a bubble. Bird was now inside the bubble.",
+    "cam": "prop:bubbles",
+    "do": [
+     [
+      "bubbles",
+      "spin"
+     ],
+     [
+      "bird",
+      "to:1,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Somebody pop the bird! Carefully! He's a good bird!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'll pop him! I'm great at popping! Watch my nose!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pop. Bird landed on the bicycle seat. Very clean.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bubbles",
+      "vanish"
+     ],
+     [
+      "bird",
+      "to:1.5,9.5"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Bird, you are the cleanest customer we ever had.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Do I have to pay? I only have one feather.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "One feather is fine. We take feathers.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Half an hour, darlings! Is my bicycle shiny yet?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-4,9"
+     ]
+    ],
+    "text": "30 MINUTES",
+    "hold": 0.4
+   },
+   {
+    "who": "max",
+    "say": "Almost, Grandma! The washer is doing his best!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:grandma"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'll scrub it hard. Really hard. With my sponge.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "sponge",
+      "show"
+     ],
+     [
+      "sponge",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog scrubbed the red bicycle. And the red started coming off.",
+    "cam": "prop:bike",
+    "do": [
+     [
+      "bike",
+      "bounce"
+     ],
+     [
+      "sponge",
+      "to:bike"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Dog, stop! You're washing the paint right off!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "We broke our only customer! No five dollars! No fish!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ],
+    "text": "PAINT COMING OFF",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "I'm sorry. I just wanted it really, really clean.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Grandma will be so sad. She loves this bicycle.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Wait. Look under the red. What color is that?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:1,9"
+     ],
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Under the red paint was a bright sky blue.",
+    "cam": "prop:bike",
+    "do": [
+     [
+      "bike",
+      "spin"
+     ]
+    ],
+    "text": "BLUE?!",
+    "hold": 0.6
+   },
+   {
+    "who": "max",
+    "say": "It's like the bicycle was wearing a red sweater.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Grandma said it was blue when she was young!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Then we're not ruining it. We're giving it back!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog, scrub it all. Mouse, the small parts. Bird, the bell.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "all",
+      "look:max"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Even Max helped. With one paw. Very carefully. Still on the fence.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-2,10"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Careful with the bell! It's older than all of us!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Ten minutes left! The handlebars are still red!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:1,8.5"
+     ]
+    ],
+    "text": "10 MINUTES",
+    "hold": 0.4
+   },
+   {
+    "who": "dog",
+    "say": "Leave it to me. My tongue is a very strong sponge.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:1.5,9"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "One lick. Two licks. The last of the red came off.",
+    "cam": "prop:bike",
+    "do": [
+     [
+      "bike",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Dog, your tongue is red now. Is that okay?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:2,10"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "It tastes like an old fire truck. Not bad.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Time's up! Let me see my red bicycle.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-2,9.5"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma stopped. Her bicycle was blue again. Like fifty years ago.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "bike",
+      "spin"
+     ],
+     [
+      "grandma",
+      "eyes_big"
+     ]
+    ],
+    "text": "50 YEARS LATER",
+    "hold": 0.6
+   },
+   {
+    "who": "grandma",
+    "say": "My blue bicycle. I rode this to the sea every summer.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Was it worth five dollars? Be honest. We are professionals.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:grandma"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "It was worth ten. Here you go, little manager.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "coin",
+      "show"
+     ],
+     [
+      "coin",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Ten? Mouse, how many buttons is ten dollars?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:mouse"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "A lot of buttons, Dog. A lot.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Ten dollars! Two fish cushions! One for me, one for Dog!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ],
+    "text": "$10!",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "For me? A fish to sleep on? Best car wash ever!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Grandma rang the old bell. Ding. Max fell off the fence.",
+    "cam": "prop:bike",
+    "do": [
+     [
+      "bike",
+      "bounce"
+     ],
+     [
+      "max",
+      "to:-1,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Right into the last bucket of water.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ]
+    ],
+    "text": "SPLASH!",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "I'm fine. This is fine. Managers get wet sometimes.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Want me to lick you dry? I'm very good at it.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:-0.5,8.5"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Not today, Dog. Not ever.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Tomorrow: the fish cushions arrive. They squeak. Loudly.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Max Opened a Car Wash. Max Hates Water 💀",
+  "description": "\"I am wet. The manager is wet. This was not the plan.\" 🐱\nMax needs five dollars for a fish cushion, so Dog opens a car wash in the backyard. Nobody on the street has a car. The only customer is Grandma's old red bicycle… and the red starts coming off.\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "car wash",
+   "cat hates water",
+   "backyard car wash",
+   "funny animals",
+   "cat comedy",
+   "dog comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat"
+  ],
+  "thumb_text": "WE BROKE IT?!",
+  "thumb_beat": 39,
+  "localizations": {
+   "es": {
+    "title": "Max abrió un lavado de autos. Max odia el agua 💀",
+    "description": "\"Estoy mojado. El gerente está mojado. Este no era el plan.\" 🐱\nMax necesita cinco dólares para un cojín de pez, así que Dog abre un lavado de autos en el patio. Nadie en la calle tiene auto. El único cliente es la vieja bicicleta roja de la abuela… y el rojo empieza a salir.\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "Max abriu um lava-jato. Max odeia água 💀",
+    "description": "\"Estou molhado. O gerente está molhado. Esse não era o plano.\" 🐱\nMax precisa de cinco dólares para uma almofada de peixe, então o Dog abre um lava-jato no quintal. Ninguém na rua tem carro. O único cliente é a velha bicicleta vermelha da vovó… e o vermelho começa a sair.\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "ماكس فتح مغسلة سيارات. ماكس يكره الماء 💀",
+    "description": "\"أنا مبلّل. المدير مبلّل. لم تكن هذه الخطة.\" 🐱\nماكس يحتاج خمسة دولارات لوسادة على شكل سمكة، فيفتح دوغ مغسلة سيارات في الحديقة. لا أحد في الشارع يملك سيارة. الزبون الوحيد دراجة الجدة الحمراء القديمة… واللون الأحمر بدأ يزول.\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "Max a ouvert une station de lavage. Max déteste l'eau 💀",
+    "description": "\"Je suis mouillé. Le gérant est mouillé. Ce n'était pas le plan.\" 🐱\nMax a besoin de cinq dollars pour un coussin poisson, alors Dog ouvre une station de lavage dans le jardin. Personne dans la rue n'a de voiture. Le seul client est le vieux vélo rouge de Mamie… et le rouge commence à partir.\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "マックスが洗車屋を開店。でもマックスは水が大嫌い 💀",
+    "description": "「ボクはびしょ濡れ。店長がびしょ濡れ。こんな予定じゃなかった」🐱\n魚のクッションのために5ドルがほしいマックス。ドッグは裏庭で洗車屋を開く。でも通りには車が1台もない。お客さんはおばあちゃんの古い赤い自転車だけ…そして赤い色がはがれ始めた。\n#MaxTheCuriousCat #ネコとイヌ #おもしろペット"
+   },
+   "ko": {
+    "title": "맥스가 세차장을 열었다. 맥스는 물을 싫어한다 💀",
+    "description": "\"난 젖었어. 사장이 젖었어. 이건 계획에 없었어.\" 🐱\n맥스는 생선 쿠션을 사려고 5달러가 필요하고, 도그는 뒷마당에 세차장을 연다. 동네에 차가 한 대도 없다. 유일한 손님은 할머니의 낡은 빨간 자전거… 그런데 빨간색이 벗겨지기 시작한다.\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "Max hat eine Autowäsche eröffnet. Max hasst Wasser 💀",
+    "description": "\"Ich bin nass. Der Chef ist nass. Das war nicht der Plan.\" 🐱\nMax braucht fünf Dollar für ein Fischkissen, also eröffnet Dog eine Autowäsche im Garten. Niemand in der Straße hat ein Auto. Der einzige Kunde ist Omas altes rotes Fahrrad… und das Rot geht ab.\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 12,
+   "dur": 17,
+   "top": "THE HOSE IS SHY",
+   "title": "The Cat Manager Got Hit by the Hose 😭 #cat #shorts",
+   "description": "Rule one of Max's car wash: the manager never gets wet. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "cat hates water"
+   ],
+   "localizations": {
+    "es": {
+     "title": "La manguera mojó al gato gerente 😭 #cat #shorts",
+     "description": "Regla uno del lavado de Max: el gerente nunca se moja. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "A mangueira acertou o gato gerente 😭 #cat #shorts",
+     "description": "Regra um do lava-jato do Max: o gerente nunca se molha. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "خرطوم الماء أصاب القط المدير 😭 #cat #shorts",
+     "description": "القاعدة الأولى في مغسلة ماكس: المدير لا يتبلّل أبدًا. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Le chat gérant s'est pris le jet d'eau 😭 #cat #shorts",
+     "description": "Règle n°1 du lavage de Max : le gérant ne se mouille jamais. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ネコ店長にホースの水が直撃 😭 #cat #shorts",
+     "description": "マックスの洗車屋のルール1：店長は絶対に濡れない。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "고양이 사장이 호스 물을 맞았다 😭 #cat #shorts",
+     "description": "맥스 세차장 규칙 1: 사장은 절대 안 젖는다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Der Katzen-Chef wurde vom Schlauch erwischt 😭 #cat #shorts",
+     "description": "Regel eins in Max' Autowäsche: Der Chef wird nie nass. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 24,
+   "dur": 16,
+   "top": "ONE SMALL SQUEEZE",
+   "title": "Will Bird Get Out of the Bubble? 🐱 #cat #shorts",
+   "description": "Mouse said one small squeeze of soap. Dog heard the whole bottle. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "bubbles"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿Saldrá Bird de la burbuja? 🐱 #cat #shorts",
+     "description": "Mouse dijo un chorrito de jabón. Dog entendió toda la botella. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Bird vai sair da bolha? 🐱 #cat #shorts",
+     "description": "O Mouse disse só um pouquinho de sabão. O Dog ouviu o frasco inteiro. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "هل سيخرج بيرد من الفقاعة؟ 🐱 #cat #shorts",
+     "description": "قال ماوس ضغطة صابون صغيرة. سمعها دوغ: الزجاجة كلها. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Bird va-t-il sortir de la bulle ? 🐱 #cat #shorts",
+     "description": "Mouse a dit une petite goutte de savon. Dog a compris toute la bouteille. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "バードはシャボン玉から出られる？🐱 #cat #shorts",
+     "description": "マウスは「せっけんをちょっとだけ」と言った。ドッグは1本まるごと使った。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "버드는 비눗방울에서 나올 수 있을까? 🐱 #cat #shorts",
+     "description": "마우스는 비누를 살짝만 짜라고 했다. 도그는 한 통을 다 짰다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Kommt Bird aus der Seifenblase raus? 🐱 #cat #shorts",
+     "description": "Mouse sagte: ein kleiner Spritzer Seife. Dog hörte: die ganze Flasche. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
