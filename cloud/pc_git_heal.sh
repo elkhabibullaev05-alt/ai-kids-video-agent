@@ -106,8 +106,18 @@ if [ -x "$PS" ]; then
             Where-Object { $_.ProviderName -match "Lxss|WSL|Hyper-V-Compute|Hyper-V-Worker|vmcompute" } | Select-Object -First 6
           foreach ($e in $wv) { "wsl event: " + $e.TimeCreated.ToUniversalTime().ToString("HH:mm") + " " + $e.ProviderName + " " + $e.Id + " " + (($e.Message -replace "\s+"," ").Substring(0, [Math]::Min(140, ($e.Message -replace "\s+"," ").Length))) }
           if (-not $wv) { "wsl events (3 h): none" }
-    } catch { "wsl events (3 h): none" }' 2>&1 | tr -d '\r' | head -16
+    } catch { "wsl events (3 h): none" }
+    # 2026-12-26 12 UTC watchdog: still WSL boots 11:29/11:31/12:09 with no sleep, no WSL event, memory 3 GB used;
+    # hollow render died ~11:18, bolt ~12:07 (both EEVEE). Read only: did WINDOWS itself restart (crash/update) or
+    # did the GPU driver reset (EEVEE uses the GPU through WSL /dev/dxg)? Show Windows boot time + those events.
+    try { "windows boot: " + (Get-CimInstance Win32_OperatingSystem).LastBootUpTime.ToUniversalTime().ToString("MM-dd HH:mm") } catch {}
+    try { $ce = Get-WinEvent -FilterHashtable @{LogName="System"; Id=41,6008,1001,4101,6005,6006,1074; StartTime=(Get-Date).AddHours(-6)} -MaxEvents 8 -ErrorAction Stop
+          foreach ($e in $ce) { "win event: " + $e.TimeCreated.ToUniversalTime().ToString("HH:mm") + " " + $e.ProviderName + " " + $e.Id + " " + (($e.Message -replace "\s+"," ").Substring(0, [Math]::Min(110, ($e.Message -replace "\s+"," ").Length))) }
+    } catch { "win events (6 h): none" }' 2>&1 | tr -d '\r' | head -26
 fi
+# GPU path used by Blender EEVEE inside WSL (d3d12 = real GPU via /dev/dxg, llvmpipe = CPU)
+if [ -e /dev/dxg ]; then echo "gpu: /dev/dxg present"; else echo "gpu: no /dev/dxg"; fi
+if command -v glxinfo >/dev/null 2>&1; then echo "gl: $(timeout 20 glxinfo -B 2>/dev/null | grep -iE 'renderer string' | head -1)"; fi
 for ch in maxcat doughbros hollow bolt roblox funny money ufc sleep doodle milo; do
   echo "--- $ch: $(python3 -c "import json;d=json.load(open('cloud/results/$ch/status.json'));print(d.get('time'),d.get('stage'),d.get('error','')[:150])" 2>/dev/null)"
   tail -4 /root/kanal/$ch/worker.log 2>/dev/null | cut -c1-220 | sed 's/^/    /'
