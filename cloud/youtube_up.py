@@ -1,3 +1,4 @@
+import os
 """YouTube Data API upload (no browser, no Claude).
 token.json = authorized-user JSON made once on the owner's PC with cloud/auth.py."""
 import ssl, http.client, socket
@@ -114,8 +115,22 @@ def cross_footer(yt, kids):
     return "\n\nMore from our channels:\n" + "\n".join(f"\u25b6 {n}: https://www.youtube.com/channel/{c}" for n, c in others)
 
 
+def polish_copy(path):
+    """2026-12-26 (egasi): yuklashdan oldin video-polish (1080p, tabiiy rang, -14 LUFS). Xato bo'lsa asl fayl."""
+    import subprocess
+    out = str(path)[:-4] + "_pol.mp4"
+    try:
+        subprocess.run(["python3", "/opt/kanal/repo/skills/video-polish/scripts/polish.py", str(path), out,
+                        "--res", "1080", "--look", "natural", "--lufs", "-14"],
+                       check=True, timeout=900, capture_output=True)
+        return out if os.path.exists(out) and os.path.getsize(out) > 100_000 else path
+    except Exception:
+        return path
+
+
 def upload(yt, path, title, description, tags, publish_at, kids, category="1", localizations=None, thumb=None, synthetic=False):
     """Upload as private + scheduled (publish_at = RFC3339 UTC). Returns the video id."""
+    path = polish_copy(path)
     description = description + cross_footer(yt, kids)
     body = {
         "snippet": {"title": title[:100], "description": description[:4900], "tags": tags[:30], "categoryId": category,
