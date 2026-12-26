@@ -97,7 +97,16 @@ if [ -x "$PS" ]; then
             Where-Object { $_.ProviderName -match "Kernel-Power|Power-Troubleshooter" }
           "sleep/wake events (6 h): " + (($ev | ForEach-Object { $_.TimeCreated.ToUniversalTime().ToString("HH:mm") + "=" + $(switch ($_.Id) { 42 {"sleep"} 107 {"resume"} 506 {"standby"} 507 {"standby-exit"} 1 {"wake"} }) }) -join " ")
     } catch { "sleep/wake events (6 h): none" }
-    $p = (powercfg /getactivescheme) -join ""; "power plan: $p"' 2>&1 | tr -d '\r' | head -8
+    $p = (powercfg /getactivescheme) -join ""; "power plan: $p"
+    # 2026-12-26 09 UTC watchdog: no sleep events, memory fine (750 MB used) and still WSL boots every ~40 min in pairs
+    # (06:29/06:31, 07:09/07:11, 07:49/07:50) -> bolt/hollow renders (resumed today) never finish. Read only: show
+    # .wslconfig (vmIdleTimeout / memory) and the last WSL/Hyper-V stop events so the next report names the cause.
+    $wc = Join-Path $env:USERPROFILE ".wslconfig"; if (Test-Path $wc) { ".wslconfig: " + ((Get-Content $wc | Where-Object { $_ -match "\S" }) -join " | ") } else { ".wslconfig: none" }
+    try { $wv = Get-WinEvent -FilterHashtable @{LogName="Application","System"; StartTime=(Get-Date).AddHours(-3)} -MaxEvents 400 -ErrorAction Stop |
+            Where-Object { $_.ProviderName -match "Lxss|WSL|Hyper-V-Compute|Hyper-V-Worker|vmcompute" } | Select-Object -First 6
+          foreach ($e in $wv) { "wsl event: " + $e.TimeCreated.ToUniversalTime().ToString("HH:mm") + " " + $e.ProviderName + " " + $e.Id + " " + (($e.Message -replace "\s+"," ").Substring(0, [Math]::Min(140, ($e.Message -replace "\s+"," ").Length))) }
+          if (-not $wv) { "wsl events (3 h): none" }
+    } catch { "wsl events (3 h): none" }' 2>&1 | tr -d '\r' | head -16
 fi
 for ch in maxcat doughbros hollow bolt roblox funny money ufc sleep doodle milo; do
   echo "--- $ch: $(python3 -c "import json;d=json.load(open('cloud/results/$ch/status.json'));print(d.get('time'),d.get('stage'),d.get('error','')[:150])" 2>/dev/null)"
