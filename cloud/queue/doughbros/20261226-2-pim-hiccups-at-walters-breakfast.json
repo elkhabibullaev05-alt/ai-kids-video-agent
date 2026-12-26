@@ -1,0 +1,981 @@
+{
+ "id": "20261226-2-pim-hiccups-at-walters-breakfast",
+ "plot": "The morning after Walter whispered Crispy's name, Mom has him to breakfast right beside the bread basket where the five bros lie frozen, and Pim gets the hiccups — one hic and Mom finds out the bread is alive the weekend before her bakery opens; every hic is drowned by Walter's rough cough, Zeek's one fright cure fails because Pim is always scared, then Walter lifts Bup over his coffee to dunk him and the twist comes: he whispers 'not you, window loaf' — he has known the bread is alive since the 1976 fire and coughed on purpose to cover for them; the shock cures Pim's hiccups, Walter tells the basket the bakery needs all five on Monday, especially Crispy — and Mom turns around: 'Walter, who are you talking to?' 'The bread.'",
+ "script": {
+  "title": "Pim Got the Hiccups at Walter's Breakfast",
+  "set": {
+   "place": "kitchen",
+   "time": "morning"
+  },
+  "props": [
+   {
+    "id": "basket",
+    "type": "box",
+    "color": [
+     0.65,
+     0.45,
+     0.25
+    ],
+    "on": null,
+    "at": [
+     0,
+     7,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.2
+   },
+   {
+    "id": "mug",
+    "type": "box",
+    "color": [
+     0.92,
+     0.92,
+     0.96
+    ],
+    "on": null,
+    "at": [
+     4,
+     11,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.5
+   },
+   {
+    "id": "toast",
+    "type": "box",
+    "color": [
+     0.85,
+     0.62,
+     0.3
+    ],
+    "on": null,
+    "at": [
+     5,
+     11,
+     0.6
+    ],
+    "visible": false,
+    "scale": 0.35
+   }
+  ],
+  "chars": {
+   "bup": {
+    "name": "Bup",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.82,
+     0.6,
+     0.32
+    ],
+    "kind": "loaf",
+    "size": 1.0,
+    "home": [
+     -6,
+     6
+    ],
+    "eye_sizes": [
+     1.15,
+     0.8
+    ],
+    "stitch": true,
+    "brows": 10
+   },
+   "pim": {
+    "name": "Pim",
+    "voice": "am_puck",
+    "speed": 1.15,
+    "pitch": 2,
+    "color": [
+     0.75,
+     0.08,
+     0.08
+    ],
+    "kind": "bean",
+    "size": 0.9,
+    "home": [
+     -2.5,
+     4
+    ]
+   },
+   "zeek": {
+    "name": "Zeek",
+    "voice": "bm_lewis",
+    "speed": 1.0,
+    "pitch": 0,
+    "color": [
+     0.15,
+     0.4,
+     0.9
+    ],
+    "kind": "triangle",
+    "size": 0.9,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "lolly": {
+    "name": "Lolly",
+    "voice": "af_nicole",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     1.0,
+     0.45,
+     0.7
+    ],
+    "kind": "star",
+    "size": 0.85,
+    "home": [
+     5,
+     4
+    ]
+   },
+   "crispy": {
+    "name": "Crispy",
+    "voice": "am_onyx",
+    "speed": 0.85,
+    "pitch": -3,
+    "color": [
+     0.06,
+     0.05,
+     0.05
+    ],
+    "kind": "rock",
+    "size": 0.9,
+    "home": [
+     9,
+     8
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bm_george",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "beats": [
+   {
+    "who": "pim",
+    "say": "Hic! Bup, I can't stop! Hic! He'll hear me!",
+    "cam": "two:pim,bup",
+    "do": [
+     [
+      "pim",
+      "to:1,8"
+     ],
+     [
+      "bup",
+      "to:-1,8"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Walter's right at the table! Pim, stop hiccuping. Now!",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:-1,9"
+     ],
+     [
+      "lolly",
+      "to:3,9"
+     ]
+    ]
+   },
+   {
+    "text": "ONE HIC AND WE'RE CAUGHT",
+    "cam": "prop:basket",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "basket",
+      "bounce"
+     ],
+     [
+      "zeek",
+      "to:-2,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "New episode every day. Subscribe so you don't miss what happens next.",
+    "cam": "overhead",
+    "do": [
+     [
+      "crispy",
+      "to:5,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Last night, old Walter held Crispy and said his name out loud.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "This morning Mom invited him to breakfast. Toast, coffee, bread basket.",
+    "cam": "prop:mug",
+    "do": [
+     [
+      "mug",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "He sat by Mr. Pot until midnight. Now he's at our table.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "turn:crispy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Mia is still asleep upstairs. Game night ran very, very late.",
+    "cam": "wide",
+    "do": [
+     [
+      "lolly",
+      "to:4,8"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Nobody has said my name since 1976. How does he know it?",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "turn:lolly"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Maybe he guessed? You are very, very crispy.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:3,9"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Hic!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Walter coughs. A big, rough cough. Right on top of the hic.",
+    "cam": "prop:mug",
+    "do": [
+     [
+      "mug",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Lucky timing. His cold covered it. That won't happen twice.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:-3,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Five bros, frozen in a basket, one inch from Walter's elbow.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:pim"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Everybody, be bread. Normal, boring, breakfast bread.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "I am b-boring bread. Boring bread doesn't... hic!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Cough, cough. Walter again. Mom pours him more coffee.",
+    "cam": "prop:mug",
+    "do": [
+     [
+      "mug",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Twice. Interesting. Still, we need a cure before Mom looks over.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "If Mom finds talking bread, the bakery won't open. Ever.",
+    "cam": "two:lolly,zeek",
+    "do": [
+     [
+      "lolly",
+      "to:4,8"
+     ]
+    ]
+   },
+   {
+    "text": "THE BAKERY IS AT STAKE",
+    "cam": "prop:basket",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "basket",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Across the table, Mom reads her list for Monday's grand opening.",
+    "cam": "prop:mug",
+    "do": [
+     [
+      "mug",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Fifty years that bakery stayed dark. One slip, it stays dark.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Science says a big fright stops hiccups. Pim, look behind you!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "to:-1,7"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Zeek jumps out, glasses flashing, arms up. Boo.",
+    "cam": "two:zeek,pim",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ],
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "Zeek. I'm scared of everything. All day. Every day. Hic!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Ah. Flaw in the experiment. The subject is always frightened.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Cough. Walter covers that one too. Then he reaches for the basket.",
+    "cam": "wide",
+    "do": [
+     [
+      "basket",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Old fingers pass Lolly. Pass Crispy. And close around Bup.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "Uh, team? I'm moving. Bread shouldn't be moving.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "to:3,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Walter lifts Bup over his steaming coffee. He's going to dunk him.",
+    "cam": "prop:mug",
+    "do": [
+     [
+      "mug",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "text": "BUP'S GOING IN!",
+    "cam": "two:bup,lolly",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "bup",
+      "shake"
+     ],
+     [
+      "lolly",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Not the coffee! He'll be soggy for a week!",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:3,9"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Hold still, Bup. One wiggle, and Mom sees everything.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:5,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bup holds his breath. The steam curls up around his crust.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "sleep"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Walter stops. He looks Bup right in his mismatched eyes.",
+    "cam": "two:bup,crispy",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And he whispers: not you, window loaf. You're not for dunking.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "text": "HE KNOWS?!",
+    "cam": "close:pim",
+    "hold": 1.0,
+    "sfx": "suspicious",
+    "do": [
+     [
+      "pim",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Walter sets Bup back in the basket. He dunks plain toast instead.",
+    "cam": "prop:toast",
+    "do": [
+     [
+      "toast",
+      "show"
+     ],
+     [
+      "toast",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "The coughs. Every hic, a cough. He was covering for us!",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "He knows we're alive. He's known since the fire, hasn't he?",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "turn:bup"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "He saw me carry you out. Fifty years, and he never told.",
+    "cam": "two:bup,crispy",
+    "do": [
+     [
+      "bup",
+      "to:-1,9"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "That's how he knew your n-name. He... wait.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "My hiccups. They're gone. Totally gone!",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Pim waits. And waits. Nothing. Just one very happy little bean.",
+    "cam": "wide",
+    "do": [
+     [
+      "pim",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "A big fright cures hiccups. My experiment worked. Just late.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "Zeek, the fright was an old man nearly dunking Bup.",
+    "cam": "two:lolly,zeek",
+    "do": [
+     [
+      "lolly",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "zeek",
+    "say": "Results are results, Lolly.",
+    "cam": "close:zeek",
+    "do": [
+     [
+      "zeek",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "bup",
+    "say": "So he's not a stranger. He's a friend we never met.",
+    "cam": "close:bup",
+    "do": [
+     [
+      "bup",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "lolly",
+    "say": "A friend who saved us twice before breakfast. Three times, counting Bup.",
+    "cam": "close:lolly",
+    "do": [
+     [
+      "lolly",
+      "to:4,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Walter finishes his toast. He leans down to the basket, very close.",
+    "cam": "wide",
+    "do": [
+     [
+      "basket",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bakery opens Monday, lads. I'll need all five of you.",
+    "cam": "prop:basket",
+    "do": [
+     [
+      "basket",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Especially you, Crispy. The oven's never worked right without you.",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "crispy",
+    "say": "Without me? What does an oven need me for?",
+    "cam": "close:crispy",
+    "do": [
+     [
+      "crispy",
+      "to:5,8"
+     ]
+    ]
+   },
+   {
+    "who": "pim",
+    "say": "What does he n-need me for? I can't reach the counter.",
+    "cam": "close:pim",
+    "do": [
+     [
+      "pim",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Mom turns around, holding the coffee pot. She frowns.",
+    "cam": "prop:mug",
+    "do": [
+     [
+      "mug",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Walter, who are you talking to? And Walter smiles: the bread.",
+    "cam": "two:bup,pim",
+    "do": [
+     [
+      "all",
+      "look:bup"
+     ]
+    ]
+   },
+   {
+    "text": "MOM HEARD HIM",
+    "cam": "close:bup",
+    "hold": 1.0,
+    "sfx": "alarm",
+    "do": [
+     [
+      "bup",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "What do you think happens in the next part?",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Tell me in the comments.",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "Pim Got the Hiccups at Walter's Breakfast 😬",
+  "description": "What do you think happens in the next part? Tell me in the comments.\n\"I am boring bread. Boring bread doesn't... hic!\" — Pim\nThe morning after game night, old Walter comes to breakfast and sits right beside the bread basket. Then Pim gets the hiccups, and one hic is all it takes for Mom to find out the bread is alive.\n#series #3DAnimation #DoughBros",
+  "tags": [
+   "dough bros",
+   "3d animation",
+   "series",
+   "animated comedy",
+   "funny animation",
+   "hiccups",
+   "breakfast",
+   "old baker",
+   "kitchen comedy",
+   "pim",
+   "bup",
+   "zeek",
+   "lolly",
+   "crispy",
+   "bread basket",
+   "cartoon series"
+  ],
+  "thumb_text": "DON'T HICCUP!",
+  "thumb_beat": 15,
+  "localizations": {
+   "es": {
+    "title": "A Pim le dio hipo en el desayuno de Walter 😬",
+    "description": "¿Qué crees que pasa en la próxima parte? Cuéntamelo en los comentarios.\n\"Soy pan aburrido. El pan aburrido no... ¡hic!\" — Pim\nLa mañana después de la noche de juegos, el viejo Walter viene a desayunar y se sienta junto a la cesta del pan. Entonces a Pim le da hipo, y basta un solo hic para que mamá descubra que el pan está vivo.\n#series #3DAnimation #DoughBros"
+   },
+   "pt": {
+    "title": "O Pim ficou com soluço no café do Walter 😬",
+    "description": "O que você acha que acontece na próxima parte? Conta nos comentários.\n\"Eu sou um pão sem graça. Pão sem graça não... hic!\" — Pim\nNa manhã depois da noite de jogos, o velho Walter vem tomar café e senta bem ao lado da cesta de pão. Aí o Pim fica com soluço, e basta um hic para a mãe descobrir que o pão está vivo.\n#series #3DAnimation #DoughBros"
+   },
+   "ar": {
+    "title": "بيم أصابه الفواق على فطور والتر 😬",
+    "description": "ما الذي سيحدث برأيك في الجزء القادم؟ أخبرني في التعليقات.\n\"أنا خبز ممل. والخبز الممل لا... هِك!\" — بيم\nفي صباح ما بعد سهرة الألعاب، يأتي العجوز والتر إلى الفطور ويجلس بجانب سلة الخبز. ثم يصاب بيم بالفواق، ويكفي فواق واحد لتكتشف أمي أن الخبز حي.\n#series #3DAnimation #DoughBros"
+   },
+   "fr": {
+    "title": "Pim a le hoquet au petit-déj de Walter 😬",
+    "description": "À ton avis, que se passe-t-il dans la prochaine partie ? Dis-le-moi en commentaire.\n\"Je suis du pain banal. Le pain banal ne... hic !\" — Pim\nLe matin après la soirée jeux, le vieux Walter vient prendre le petit-déjeuner, juste à côté de la corbeille à pain. Puis Pim attrape le hoquet, et un seul hic suffit pour que maman découvre que le pain est vivant.\n#series #3DAnimation #DoughBros"
+   },
+   "ja": {
+    "title": "ウォルターの朝食中にピムがしゃっくり 😬",
+    "description": "次のパートでは何が起こると思う？コメントで教えてね。\n「ぼくはただのつまらないパン。つまらないパンは…ヒック！」— ピム\nゲームナイトの翌朝、ウォルターおじいさんが朝食に来て、パンかごのすぐ隣に座る。そこでピムがしゃっくりを始めた。たった一回のヒックで、ママにパンが生きているとバレてしまう。\n#series #3DAnimation #DoughBros"
+   },
+   "ko": {
+    "title": "월터의 아침 식사 중에 핌이 딸꾹질을 해요 😬",
+    "description": "다음 편에서는 무슨 일이 일어날까요? 댓글로 알려주세요.\n\"난 평범한 빵이야. 평범한 빵은... 딸꾹!\" — 핌\n게임의 밤 다음 날 아침, 월터 할아버지가 아침을 먹으러 와서 빵 바구니 바로 옆에 앉아요. 그런데 핌이 딸꾹질을 시작하고, 딸꾹 한 번이면 엄마가 빵이 살아 있다는 걸 알게 돼요.\n#series #3DAnimation #DoughBros"
+   },
+   "de": {
+    "title": "Pim hat Schluckauf beim Frühstück mit Walter 😬",
+    "description": "Was glaubst du, passiert im nächsten Teil? Schreib es mir in die Kommentare.\n\"Ich bin langweiliges Brot. Langweiliges Brot macht nicht... hicks!\" — Pim\nAm Morgen nach dem Spieleabend kommt der alte Walter zum Frühstück und sitzt direkt neben dem Brotkorb. Dann bekommt Pim Schluckauf, und ein einziger Hicks reicht, damit Mama merkt, dass das Brot lebt.\n#series #3DAnimation #DoughBros"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 20,
+   "top": "WORST TIME TO HICCUP",
+   "title": "Why Do Hiccups Always Start at the Worst Time? 😂 #shorts",
+   "description": "One hic and the secret is out. Full episode: {LONG_URL} #shorts #funny #animation",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "3d animation",
+    "hiccups",
+    "pim"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿Por qué el hipo siempre llega en el peor momento? 😂 #shorts",
+     "description": "Un hic y el secreto se descubre. Episodio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "pt": {
+     "title": "Por que o soluço sempre vem na pior hora? 😂 #shorts",
+     "description": "Um hic e o segredo acaba. Episódio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "ar": {
+     "title": "لماذا يأتي الفواق دائمًا في أسوأ وقت؟ 😂 #shorts",
+     "description": "فواق واحد ويُكشف السر. الحلقة كاملة: {LONG_URL} #shorts #funny #animation"
+    },
+    "fr": {
+     "title": "Pourquoi le hoquet arrive toujours au pire moment ? 😂 #shorts",
+     "description": "Un hic et le secret est éventé. Épisode complet : {LONG_URL} #shorts #funny #animation"
+    },
+    "ja": {
+     "title": "しゃっくりはなぜ最悪のタイミングで出るの？😂 #shorts",
+     "description": "ヒック一回で秘密がバレる。 本編はこちら： {LONG_URL} #shorts #funny #animation"
+    },
+    "ko": {
+     "title": "딸꾹질은 왜 항상 최악의 순간에 시작될까? 😂 #shorts",
+     "description": "딸꾹 한 번이면 비밀이 들통나요. 전체 에피소드: {LONG_URL} #shorts #funny #animation"
+    },
+    "de": {
+     "title": "Warum kommt Schluckauf immer im schlimmsten Moment? 😂 #shorts",
+     "description": "Ein Hicks und das Geheimnis ist raus. Ganze Folge: {LONG_URL} #shorts #funny #animation"
+    }
+   }
+  },
+  {
+   "beat": 26,
+   "dur": 20,
+   "top": "NOT THE COFFEE!",
+   "title": "He Picked the Wrong Bread to Dunk 😱 #shorts",
+   "description": "Bup was one second from the coffee. Full episode: {LONG_URL} #shorts #funny #animation",
+   "tags": [
+    "shorts",
+    "dough bros",
+    "series",
+    "funny",
+    "3d animation",
+    "bup",
+    "coffee"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Eligió el pan equivocado para mojar 😱 #shorts",
+     "description": "Bup estuvo a un segundo del café. Episodio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "pt": {
+     "title": "Ele escolheu o pão errado pra molhar 😱 #shorts",
+     "description": "O Bup ficou a um segundo do café. Episódio completo: {LONG_URL} #shorts #funny #animation"
+    },
+    "ar": {
+     "title": "اختار الخبز الخطأ ليغمسه 😱 #shorts",
+     "description": "كان بوب على بعد ثانية من القهوة. الحلقة كاملة: {LONG_URL} #shorts #funny #animation"
+    },
+    "fr": {
+     "title": "Il a choisi le mauvais pain à tremper 😱 #shorts",
+     "description": "Bup était à une seconde du café. Épisode complet : {LONG_URL} #shorts #funny #animation"
+    },
+    "ja": {
+     "title": "浸すパンを間違えた 😱 #shorts",
+     "description": "バップはコーヒーまであと1秒だった。 本編はこちら： {LONG_URL} #shorts #funny #animation"
+    },
+    "ko": {
+     "title": "찍어 먹을 빵을 잘못 골랐어요 😱 #shorts",
+     "description": "법은 커피까지 1초 남았었어요. 전체 에피소드: {LONG_URL} #shorts #funny #animation"
+    },
+    "de": {
+     "title": "Er hat das falsche Brot zum Tunken genommen 😱 #shorts",
+     "description": "Bup war eine Sekunde vom Kaffee entfernt. Ganze Folge: {LONG_URL} #shorts #funny #animation"
+    }
+   }
+  }
+ ]
+}
