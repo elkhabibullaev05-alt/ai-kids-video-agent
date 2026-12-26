@@ -277,8 +277,17 @@ def clip_audio(path, start, length, has_a):
 
 
 def _env(x, win):
-    e = (np.abs(x) > 0.02).astype(np.float32)
-    return np.clip(np.convolve(e, np.ones(win) / win, mode="same") * 3, 0, 1)
+    # 2026-12-27 watchdog: np.convolve with a 0.25 s window is O(n*win) and hit the 45-min faulthandler limit
+    # (funny maker killed in _env). Same result as np.convolve(e, ones(win)/win, "same") via a cumulative sum, O(n).
+    e = (np.abs(x) > 0.02).astype(np.float64)
+    n, win = len(e), max(1, int(win))
+    hi = (win - 1) // 2
+    c = np.concatenate(([0.0], np.cumsum(e)))
+    idx = np.arange(n)
+    top = np.clip(idx + hi + 1, 0, n)
+    bot = np.clip(idx + hi + 1 - win, 0, n)
+    avg = ((c[top] - c[bot]) / win).astype(np.float32)
+    return np.clip(avg * 3, 0, 1)
 
 
 # ------------------------------------------------------------------ render
