@@ -1,0 +1,1209 @@
+{
+ "id": "20261227-1-max-lives-in-the-tree",
+ "plot": "The day after Christmas Max moves into the old tree waiting in the snow for the town truck and refuses to leave; Dog drags it like a giant stick and sleds Max into a snowbank, Max's 'SAVE THE TEA' protest marches in circles, and when Bird says it goes to the dump Max climbs to the top, until Mouse finally reads Grandma's town paper: curb trees go to the park lake as homes for fish and birds, so Max delivers it himself and moves into the ornament box.",
+ "script": {
+  "title": "Max Moved Into the Tree",
+  "lead_in": 0,
+  "set": {
+   "place": "snow",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "tree",
+    "type": "cone",
+    "color": [
+     0.1,
+     0.5,
+     0.2
+    ],
+    "at": [
+     0.0,
+     10.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 1.5
+   },
+   {
+    "id": "ornament",
+    "type": "ball",
+    "color": "red",
+    "at": [
+     0.5,
+     9.4,
+     1.1
+    ],
+    "visible": true,
+    "scale": 0.15
+   },
+   {
+    "id": "notice",
+    "type": "box",
+    "color": [
+     0.95,
+     0.95,
+     0.92
+    ],
+    "at": [
+     -4.0,
+     8.5,
+     0.6
+    ],
+    "visible": false,
+    "scale": 0.2
+   },
+   {
+    "id": "sign",
+    "type": "box",
+    "color": [
+     0.98,
+     0.85,
+     0.2
+    ],
+    "at": [
+     -2.5,
+     9.0,
+     0.6
+    ],
+    "visible": false,
+    "scale": 0.35
+   },
+   {
+    "id": "box",
+    "type": "box",
+    "color": [
+     0.85,
+     0.2,
+     0.25
+    ],
+    "at": [
+     -2.0,
+     7.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.4
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Nobody touches this tree! I live here now!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:0,9.5"
+     ],
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2.5,9"
+     ]
+    ],
+    "text": "MAX MOVED IN",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "Grandma says the tree goes to the curb today.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:1.8,8.5"
+     ],
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Christmas is over? Who decided that? Not me.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "After Christmas, the old tree waited in the snow. With a cat.",
+    "cam": "wide",
+    "do": [
+     [
+      "tree",
+      "bounce"
+     ],
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:-1,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It smells like a forest. It has shiny balls. It's perfect.",
+    "cam": "close:max",
+    "do": [
+     [
+      "ornament",
+      "spin"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "It also drops needles. You have forty in your fur.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Those are decorations. I am a decorated cat.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:mouse"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max, darling, the tree truck comes this afternoon.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-5,9"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "And please read this paper from the town. It's important.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "notice",
+      "show"
+     ],
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I don't read papers, Grandma. I sit on them.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:grandma"
+     ]
+    ],
+    "text": "NO MOVING OUT",
+    "hold": 0.5
+   },
+   {
+    "who": "bird",
+    "say": "Old trees are the best! Birds sleep in them all winter!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:2,11"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "See? Even Bird agrees. The tree stays. The cat stays.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog had a plan. Dog only ever has one plan.",
+    "cam": "prop:tree",
+    "do": [
+     [
+      "dog",
+      "to:1,9.5"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "It's not a tree. It's a really big stick. I love sticks.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog grabbed the trunk and pulled. The tree slid across the snow.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:4,8"
+     ],
+     [
+      "tree",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Whee! Wait. No. Not whee! Stop the tree!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "spin"
+     ]
+    ],
+    "text": "TREE SLED",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "Fetch is so much harder when the stick talks back.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The tree went down the little hill. Max went with it.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:4,6.5"
+     ],
+     [
+      "tree",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "He's faster than the kids on real sleds!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The tree stopped in a snowbank. Max did not stop.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ]
+    ],
+    "text": "BONK!",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "I'm fine. My house is upside down. But I'm fine.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ],
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Ten out of ten. Best sled ride of the whole winter.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max! The truck comes in two hours. Say goodbye to the tree.",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-4,9"
+     ]
+    ],
+    "text": "2 HOURS LEFT",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Goodbye? Never. I need a plan. A protest. A big one.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:0,9.5"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max made a sign. It said SAVE THE TREE. Almost.",
+    "cam": "prop:sign",
+    "do": [
+     [
+      "sign",
+      "show"
+     ],
+     [
+      "sign",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Max, you wrote SAVE THE TEA. Grandma will love that.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's a two-part protest. The tea is also in danger.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:mouse"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'll march! What are we marching for? More sticks?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:1.5,8.5"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "They marched around the tree three times. In very deep snow.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "to:-1,10"
+     ],
+     [
+      "dog",
+      "to:2,10"
+     ],
+     [
+      "mouse",
+      "to:0,8"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Your protest is three animals and a tree.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "And a bird. Join us, Bird. You love old trees.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "turn:bird"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I do. But this one goes to the dump, doesn't it?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "The dump?! My home is not trash!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ],
+    "text": "THE DUMP?!",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "I like the dump. It smells amazing in there.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Not helping, Dog. Not helping at all.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:dog"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max climbed to the top of the tree and refused to move.",
+    "cam": "prop:tree",
+    "do": [
+     [
+      "max",
+      "to:0,10.5"
+     ],
+     [
+      "tree",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "If the tree goes, I go. That is my final word.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Darling, did you read the paper I gave you?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I sat on it. It was warm. That counts as reading.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:grandma"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "The truck! I can hear it on the next street!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ],
+    "text": "IT'S COMING",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Everybody hold the tree! Nobody lets go!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "dog",
+      "to:0.8,9.5"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'm holding! I'm holding it with my mouth!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog's mouth was now full of pine needles.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Thith tathtes like a forest. A pointy forest.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Mouse! The paper! What does it say? Read it fast!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:-1,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Old trees from the curb go to the park lake.",
+    "cam": "prop:notice",
+    "do": [
+     [
+      "notice",
+      "spin"
+     ],
+     [
+      "mouse",
+      "to:-1.5,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "They put them in the water. So the fish have a home.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "For the... fish?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ],
+    "text": "FOR THE FISH?!",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "Max had never heard a more beautiful word.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "And the branches by the shore become houses for birds.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "turn:bird"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "I told you! I said birds sleep in old trees!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "So my tree becomes a fish hotel. Is it a fancy hotel?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:mouse"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Five stars. The fish love it. Free breakfast too.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Then we don't wait for the truck. We deliver it ourselves.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog! Big stick. Park lake. Go, go, go!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "to:1,9"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Me and the talking stick finally agree on something!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog pulled. Max rode on top, like a king on a sled.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:5,7"
+     ],
+     [
+      "tree",
+      "to:dog"
+     ],
+     [
+      "max",
+      "to:4.5,7.5"
+     ]
+    ],
+    "text": "TO THE LAKE",
+    "hold": 0.5
+   },
+   {
+    "who": "grandma",
+    "say": "Wait, darlings! The truck can take it for you!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "to:-2,8"
+     ],
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No thank you! This is a very important pine delivery!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "At the lake, a small brown bird was already waiting.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:4,10"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "My cousin says thank you. He's moving in tonight.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Tell him the top branch is mine on weekends.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Well done, Max. You gave your old tree a brand new job.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Sometimes letting go just means finding a better place for it.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I am a very kind cat. But now where do I sleep?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Back home, Max found the empty box of ornaments.",
+    "cam": "prop:box",
+    "do": [
+     [
+      "box",
+      "show"
+     ],
+     [
+      "max",
+      "to:-2,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's small. It's shiny inside. I live here now.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ],
+    "text": "NEW HOME",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "Grandma says that box goes to the attic tomorrow.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Tomorrow is a problem for tomorrow's Max.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sleep"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Max Moved Into the Old Christmas Tree 🎄",
+  "description": "\"If the tree goes, I go. That is my final word.\" 🐱\nChristmas is over and the old tree waits in the snow for the town truck. Max lives in it now. Dog thinks it's a giant stick, the protest sign says SAVE THE TEA, and nobody has read Grandma's paper.\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "christmas tree",
+   "after christmas",
+   "cat in christmas tree",
+   "snow day",
+   "funny animals",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat"
+  ],
+  "thumb_text": "NOT MY TREE",
+  "thumb_beat": 32,
+  "localizations": {
+   "es": {
+    "title": "Max se mudó al viejo árbol de Navidad 🎄",
+    "description": "\"Si el árbol se va, yo me voy. Es mi última palabra.\" 🐱\nLa Navidad terminó y el viejo árbol espera en la nieve al camión del pueblo. Ahora Max vive en él. Dog cree que es un palo gigante, el cartel de protesta dice SALVEN EL TÉ y nadie ha leído el papel de la abuela.\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "Max se mudou para a velha árvore de Natal 🎄",
+    "description": "\"Se a árvore for, eu vou junto. É minha última palavra.\" 🐱\nO Natal acabou e a velha árvore espera na neve pelo caminhão da cidade. Agora o Max mora nela. O Dog acha que é um galho gigante, a placa de protesto diz SALVEM O CHÁ e ninguém leu o papel da vovó.\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "ماكس انتقل للعيش في شجرة الميلاد القديمة 🎄",
+    "description": "\"إذا ذهبت الشجرة، أذهب معها. هذه كلمتي الأخيرة.\" 🐱\nانتهى عيد الميلاد والشجرة القديمة تنتظر في الثلج شاحنة البلدة. ماكس يعيش فيها الآن. دوغ يظنها عصا عملاقة، ولافتة الاحتجاج تقول: أنقذوا الشاي، ولم يقرأ أحد ورقة الجدة.\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "Max a emménagé dans le vieux sapin de Noël 🎄",
+    "description": "\"Si le sapin part, je pars. C'est mon dernier mot.\" 🐱\nNoël est fini et le vieux sapin attend dans la neige le camion de la ville. Max vit dedans maintenant. Dog croit que c'est un bâton géant, la pancarte dit SAUVEZ LE THÉ, et personne n'a lu le papier de Mamie.\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "マックス、古いクリスマスツリーに引っ越す 🎄",
+    "description": "「ツリーが行くならボクも行く。これが最後の言葉だ」🐱\nクリスマスが終わり、古いツリーは雪の中で町のトラックを待っている。今はマックスがそこに住んでいる。ドッグは巨大な枝だと思い、抗議の看板には「お茶を守れ」、そして誰もおばあちゃんの紙を読んでいない。\n#MaxTheCuriousCat #ネコとイヌ #おもしろペット"
+   },
+   "ko": {
+    "title": "맥스가 낡은 크리스마스트리로 이사했다 🎄",
+    "description": "\"트리가 가면 나도 간다. 이게 내 마지막 말이야.\" 🐱\n크리스마스가 끝나고 낡은 트리는 눈 속에서 마을 트럭을 기다린다. 이제 맥스가 그 안에 산다. 도그는 거대한 막대기인 줄 알고, 시위 팻말엔 '차를 지켜라'라고 쓰여 있고, 아무도 할머니의 종이를 읽지 않았다.\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "Max ist in den alten Weihnachtsbaum gezogen 🎄",
+    "description": "\"Wenn der Baum geht, gehe ich mit. Das ist mein letztes Wort.\" 🐱\nWeihnachten ist vorbei und der alte Baum wartet im Schnee auf den Laster der Stadt. Jetzt wohnt Max darin. Dog hält ihn für einen Riesenstock, auf dem Protestschild steht RETTET DEN TEE, und niemand hat Omas Zettel gelesen.\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 12,
+   "dur": 16,
+   "top": "IT'S JUST A BIG STICK",
+   "title": "Dog Pulled the Tree… Max Was Still in It 😭 #cat #shorts",
+   "description": "Dog only ever has one plan. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "christmas tree"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Dog jaló el árbol… y Max seguía dentro 😭 #cat #shorts",
+     "description": "Dog solo tiene un plan. Siempre. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Dog puxou a árvore… e o Max ainda estava nela 😭 #cat #shorts",
+     "description": "O Dog só tem um plano. Sempre. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "دوغ سحب الشجرة… وماكس ما زال فيها 😭 #cat #shorts",
+     "description": "دوغ لديه خطة واحدة فقط دائمًا. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Dog a tiré le sapin… Max était encore dedans 😭 #cat #shorts",
+     "description": "Dog n'a jamais qu'un seul plan. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ドッグがツリーを引っぱった…マックスはまだ中に 😭 #cat #shorts",
+     "description": "ドッグの作戦はいつもひとつだけ。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "도그가 트리를 끌었다… 맥스는 아직 안에 있었다 😭 #cat #shorts",
+     "description": "도그의 계획은 언제나 하나뿐. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Dog zog den Baum… Max saß noch drin 😭 #cat #shorts",
+     "description": "Dog hat immer nur einen Plan. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 24,
+   "dur": 15,
+   "top": "SAVE THE... TEA?",
+   "title": "Will Max Save the Tree… or the Tea? 🐱 #cat #shorts",
+   "description": "One protest sign, one spelling mistake. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "protest sign"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¿Salvará Max el árbol… o el té? 🐱 #cat #shorts",
+     "description": "Un cartel de protesta, un error de ortografía. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Max vai salvar a árvore… ou o chá? 🐱 #cat #shorts",
+     "description": "Uma placa de protesto, um erro de ortografia. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "هل ينقذ ماكس الشجرة… أم الشاي؟ 🐱 #cat #shorts",
+     "description": "لافتة احتجاج واحدة وخطأ إملائي واحد. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Max va-t-il sauver le sapin… ou le thé ? 🐱 #cat #shorts",
+     "description": "Une pancarte, une faute d'orthographe. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "マックスが守るのはツリー…それともお茶？ 🐱 #cat #shorts",
+     "description": "抗議の看板ひとつ、つづり間違いひとつ。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "맥스는 트리를 지킬까… 차를 지킬까? 🐱 #cat #shorts",
+     "description": "시위 팻말 하나, 맞춤법 실수 하나. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Rettet Max den Baum… oder den Tee? 🐱 #cat #shorts",
+     "description": "Ein Protestschild, ein Rechtschreibfehler. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}

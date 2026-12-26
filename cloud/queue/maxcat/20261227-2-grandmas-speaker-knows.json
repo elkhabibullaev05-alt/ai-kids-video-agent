@@ -1,0 +1,1212 @@
+{
+ "id": "20261227-2-grandmas-speaker-knows",
+ "plot": "Grandma leaves for the shop and her new Christmas smart speaker gets everything wrong (a fish fact instead of a fish, ten hours of barking that Dog fights, a forever alarm from Bird), until Grandma's voice starts telling Max to get off the table and Dog to drop her sock; they hunt for a hidden camera and Dog covers it with his nose, but Mouse's test proves there is no camera at all — Grandma just knows them that well — and Max finally gets the speaker to add salmon to her shopping list.",
+ "script": {
+  "title": "Grandma's Speaker",
+  "lead_in": 0,
+  "set": {
+   "place": "house",
+   "time": "sunset"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "spk": {
+    "name": "Speaker",
+    "voice": "af_sarah",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "speaker",
+    "type": "box",
+    "color": [
+     0.12,
+     0.12,
+     0.16
+    ],
+    "at": [
+     0.5,
+     10.2,
+     0.6
+    ],
+    "visible": true,
+    "scale": 0.3
+   },
+   {
+    "id": "jar",
+    "type": "box",
+    "color": [
+     0.95,
+     0.7,
+     0.35
+    ],
+    "at": [
+     -3.0,
+     10.0,
+     0.6
+    ],
+    "visible": true,
+    "scale": 0.25
+   },
+   {
+    "id": "sock",
+    "type": "box",
+    "color": [
+     0.3,
+     0.45,
+     0.95
+    ],
+    "at": [
+     2.0,
+     8.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.12
+   },
+   {
+    "id": "bag",
+    "type": "gift",
+    "color": [
+     0.2,
+     0.7,
+     0.4
+    ],
+    "at": [
+     -5.0,
+     9.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.35
+   }
+  ],
+  "beats": [
+   {
+    "who": "max",
+    "say": "Hey Speaker! Open the treat jar! Right now, please!",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:0,8.5"
+     ],
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:2.5,9"
+     ]
+    ],
+    "text": "HEY SPEAKER!",
+    "hold": 0.5
+   },
+   {
+    "who": "spk",
+    "say": "Okay. Playing: Ocean Sounds for Relaxing.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "bounce"
+     ],
+     [
+      "dog",
+      "to:1.5,9.5"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Ocean? Ocean means fish. I like where this is going.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ],
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "I'm off to the shop, darlings! Be good with my new speaker!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-5,9"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "And remember, I can talk to you through it.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "grandma",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Yes, yes. Bye, Grandma. Busy cat. Very busy cat.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max was not listening. Max was looking at the treat jar.",
+    "cam": "prop:jar",
+    "do": [
+     [
+      "jar",
+      "bounce"
+     ],
+     [
+      "grandma",
+      "exit"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Ask it nicely. Machines like it when you're nice.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dear Speaker. Please give the handsome cat one fish.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "spk",
+    "say": "Here is a fun fact about fish. Fish cannot clap.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I didn't ask for a fact! I asked for a fish!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ],
+    "text": "FISH FACT",
+    "hold": 0.5
+   },
+   {
+    "who": "mouse",
+    "say": "Well, it heard the word fish. That's a start.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:-1,7"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "My turn! Speaker! Woof! WOOF!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "spk",
+    "say": "Okay. Playing: Dog Barking Sounds. Ten hours.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "bounce"
+     ]
+    ],
+    "text": "10 HOURS",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "The speaker barked. Dog barked back. The speaker barked louder.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:1,9.5"
+     ],
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Who is this dog? Where is he? Come out and face me!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dog, it's a recording. You are fighting a box.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "And I am winning. Clearly winning.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Let me try! I'm good with words! Speaker, set an alarm!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "enter:right"
+     ],
+     [
+      "bird",
+      "to:2,11"
+     ]
+    ]
+   },
+   {
+    "who": "spk",
+    "say": "Alarm set. Every one minute. Forever.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Beep. One minute later, beep. One minute later, beep.",
+    "cam": "wide",
+    "do": [
+     [
+      "max",
+      "shake"
+     ],
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "mouse",
+      "shake"
+     ]
+    ],
+    "text": "BEEP BEEP BEEP",
+    "hold": 0.5
+   },
+   {
+    "who": "bird",
+    "say": "In my defense, it was a very short sentence.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Speaker, please stop all the alarms. Please. Please.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:0,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "spk",
+    "say": "Okay. Alarms stopped. Also playing Ocean Sounds again.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Yes! The ocean is back! The fish are coming!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then the speaker said something nobody asked for.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max. Get off the kitchen table. Right now.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "spin"
+     ]
+    ],
+    "text": "GRANDMA?!",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "I am not on the table. I am... above the table.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "That's Grandma's voice! But Grandma is at the shop!",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "And Dog. Put Grandma's sock down, please.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "sock",
+      "show"
+     ],
+     [
+      "sock",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "How?! I only picked it up one second ago!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "There's a camera in that box. We find it. We cover it.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:0.5,9.5"
+     ]
+    ],
+    "text": "IT SEES US?!",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "They searched the whole living room for the speaker's eye.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:-3,8"
+     ],
+     [
+      "mouse",
+      "to:2,8"
+     ],
+     [
+      "bird",
+      "to:-1,12"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "There's a little light on top! Is that the eye?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:0.5,11"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Hello, eye. I am a very good cat. Please write that down.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I'll put my nose on it. Now it can't see a thing.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:0.6,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog's big nose covered the speaker. For a while, it was quiet.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "dog",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "It's working. My nose is a hero. A quiet hero.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Dog, darling. Is your nose on my speaker?",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "bounce"
+     ]
+    ],
+    "text": "HOW?!",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "No. This nose belongs to a totally different dog.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "She sees through a nose! Grandma has superpowers now!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Wait. Maybe that box can't see anything at all.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Then how does she know everything we do?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:mouse"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Let's test it. Everybody do something you never do.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog sat on the sofa like a person. Bird climbed the lamp.",
+    "cam": "wide",
+    "do": [
+     [
+      "dog",
+      "to:-2,9"
+     ],
+     [
+      "bird",
+      "to:-3,11"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "And I will wash the dishes. Like a responsible cat.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-0.5,8.5"
+     ],
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Max, darling. Stop licking the butter.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Ha! Wrong! I'm doing dishes! She's only guessing!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ],
+    "text": "SHE'S GUESSING!",
+    "hold": 0.5
+   },
+   {
+    "who": "mouse",
+    "say": "There's no camera. Grandma just knows us. Really, really well.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Hello, darlings! Of course I can't see you. It's a speaker.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "I just know you. Max is on the table at six.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "That's... true. I have a very busy table schedule.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "But the sock? How did she know about the sock?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "turn:max"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Dog, you take my sock every time I leave the house.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Every time? I thought I was being creative.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "So she doesn't know I'm sitting on her lamp, right?",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Bird, get off my lamp.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "spin"
+     ]
+    ],
+    "text": "GET OFF MY LAMP",
+    "hold": 0.5
+   },
+   {
+    "who": "bird",
+    "say": "Okay. That one is a little bit scary.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Grandma is at the shop. Shops have fish. I have an idea.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ],
+     [
+      "max",
+      "to:0.3,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Speaker. Tell Grandma. Buy. Salmon. For. Max.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "spk",
+    "say": "Okay. Adding salmon to Grandma's shopping list.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "bounce"
+     ]
+    ],
+    "text": "SALMON ADDED",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "For the first time ever, the speaker understood a cat.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I am a genius. I speak computer now.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Can it add birdseed too? Asking for me. For Bird.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:1.5,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Twenty minutes later, Grandma came home with one big bag.",
+    "cam": "wide",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-4,9"
+     ],
+     [
+      "bag",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Salmon for Max. And a new sock for Dog. To keep.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "bag",
+      "give:max"
+     ],
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "A sock that's mine? It's no fun if it's mine.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "The people who love you know you best. Even through a box.",
+    "cam": "two:grandma,max",
+    "do": [
+     [
+      "all",
+      "look:grandma"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Thank you, Speaker. You can play the ocean now.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "spk",
+    "say": "Okay. Playing: Ten Hours of Dog Barking.",
+    "cam": "prop:speaker",
+    "do": [
+     [
+      "speaker",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "He's back! Where are you hiding, other dog?!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Tomorrow, Dog wants to meet the dog in the box.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:0.8,9.8"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Grandma's Speaker Knows EVERYTHING Max Does 😱",
+  "description": "\"I am not on the table. I am... above the table.\" 🐱\nGrandma goes to the shop and leaves her new Christmas speaker in charge. It barks, beeps and talks about fish. Then Grandma's voice comes out of it — and she knows exactly what everyone is doing.\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "smart speaker",
+   "cat vs speaker",
+   "dog barking at speaker",
+   "after christmas",
+   "funny animals",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat"
+  ],
+  "thumb_text": "IT SEES US?!",
+  "thumb_beat": 27,
+  "localizations": {
+   "es": {
+    "title": "El altavoz de la abuela sabe TODO lo que hace Max 😱",
+    "description": "\"No estoy en la mesa. Estoy... encima de la mesa.\" 🐱\nLa abuela va a la tienda y deja a cargo su nuevo altavoz de Navidad. Ladra, pita y habla de peces. Luego sale la voz de la abuela… y sabe exactamente lo que hace cada uno.\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "A caixa de som da vovó sabe TUDO o que o Max faz 😱",
+    "description": "\"Eu não estou na mesa. Estou... acima da mesa.\" 🐱\nA vovó vai ao mercado e deixa sua nova caixa de som de Natal no comando. Ela late, apita e fala de peixes. Então sai a voz da vovó… e ela sabe exatamente o que cada um está fazendo.\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "مكبّر صوت الجدة يعرف كل ما يفعله ماكس 😱",
+    "description": "\"أنا لست على الطاولة. أنا... فوق الطاولة.\" 🐱\nتذهب الجدة إلى المتجر وتترك مكبّر الصوت الجديد هدية الميلاد مسؤولًا. ينبح ويصفّر ويتحدث عن السمك. ثم يخرج منه صوت الجدة… وهي تعرف تمامًا ما يفعله الجميع.\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "L'enceinte de Mamie sait TOUT ce que fait Max 😱",
+    "description": "\"Je ne suis pas sur la table. Je suis... au-dessus de la table.\" 🐱\nMamie part faire les courses et laisse sa nouvelle enceinte de Noël aux commandes. Elle aboie, bipe et parle de poissons. Puis la voix de Mamie en sort… et elle sait exactement ce que fait chacun.\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "おばあちゃんのスピーカー、マックスの行動を全部知ってる 😱",
+    "description": "「テーブルの上じゃないよ。テーブルの…上の方だよ」🐱\nおばあちゃんは買い物へ。クリスマスにもらった新しいスピーカーに留守番をまかせる。ほえる、鳴る、魚の話をする。そしておばあちゃんの声が聞こえてきた…みんなが何をしているか、全部お見通し。\n#MaxTheCuriousCat #ネコとイヌ #おもしろペット"
+   },
+   "ko": {
+    "title": "할머니 스피커는 맥스가 하는 걸 전부 안다 😱",
+    "description": "\"난 테이블 위에 있지 않아. 테이블… 위쪽에 있지.\" 🐱\n할머니는 가게에 가면서 크리스마스 선물로 받은 새 스피커에게 집을 맡긴다. 스피커는 짖고, 삑삑대고, 생선 얘기를 한다. 그러다 할머니 목소리가 나오고… 할머니는 모두가 뭘 하는지 정확히 안다.\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "Omas Lautsprecher weiß ALLES, was Max tut 😱",
+    "description": "\"Ich bin nicht auf dem Tisch. Ich bin… über dem Tisch.\" 🐱\nOma geht einkaufen und lässt ihren neuen Weihnachts-Lautsprecher aufpassen. Er bellt, piept und redet über Fische. Dann kommt Omas Stimme heraus – und sie weiß genau, was alle gerade tun.\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 12,
+   "dur": 16,
+   "top": "WHO IS THIS DOG?!",
+   "title": "Dog Picked a Fight With a Speaker 😭 #cat #shorts",
+   "description": "Ten hours of barking. Dog is not giving up. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny dog",
+    "smart speaker"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Dog se peleó con un altavoz 😭 #cat #shorts",
+     "description": "Diez horas de ladridos. Dog no se rinde. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O Dog brigou com uma caixa de som 😭 #cat #shorts",
+     "description": "Dez horas de latidos. O Dog não desiste. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "دوغ تشاجر مع مكبّر صوت 😭 #cat #shorts",
+     "description": "عشر ساعات من النباح. دوغ لا يستسلم. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Dog s'est battu contre une enceinte 😭 #cat #shorts",
+     "description": "Dix heures d'aboiements. Dog n'abandonne pas. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "ドッグ、スピーカーにケンカを売る 😭 #cat #shorts",
+     "description": "10時間ほえ続けるスピーカー。ドッグは負けない。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "도그가 스피커랑 싸움을 시작했다 😭 #cat #shorts",
+     "description": "10시간 짖는 소리. 도그는 포기하지 않는다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Dog hat sich mit einem Lautsprecher angelegt 😭 #cat #shorts",
+     "description": "Zehn Stunden Bellen. Dog gibt nicht auf. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 25,
+   "dur": 18,
+   "top": "SHE'S AT THE SHOP...",
+   "title": "How Does Grandma Know?! 😱 #cat #shorts",
+   "description": "Grandma is at the shop. So how can she see Max? Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "grandma"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¡¿Cómo lo sabe la abuela?! 😱 #cat #shorts",
+     "description": "La abuela está en la tienda. ¿Cómo puede ver a Max? Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Como a vovó sabe?! 😱 #cat #shorts",
+     "description": "A vovó está no mercado. Como ela vê o Max? Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "كيف عرفت الجدة؟! 😱 #cat #shorts",
+     "description": "الجدة في المتجر. فكيف ترى ماكس؟ الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Comment Mamie le sait-elle ?! 😱 #cat #shorts",
+     "description": "Mamie est au magasin. Alors comment voit-elle Max ? Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "なんでおばあちゃんにバレるの？！ 😱 #cat #shorts",
+     "description": "おばあちゃんはお店にいるのに、どうしてマックスが見えるの？本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "할머니는 어떻게 아는 거야?! 😱 #cat #shorts",
+     "description": "할머니는 가게에 있는데, 어떻게 맥스를 보는 걸까? 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Woher weiß Oma das?! 😱 #cat #shorts",
+     "description": "Oma ist im Laden. Wie kann sie Max sehen? Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
