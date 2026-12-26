@@ -417,7 +417,12 @@ def pick_themes(titles, home, n, rng=random, skip=()):
             "water": "#water", "pool": "#water", "beach": "#water", "kayak": "#water", "canoe": "#water",
             "boat": "#water", "dock": "#water", "fishing": "#water", "swimming": "#water", "surf": "#water",
             "surfing": "#water", "waterskiing": "#water", "lake": "#water", "river": "#water", "raft": "#water",
-            "rafting": "#water", "paddle": "#water", "splash": "#water", "jetski": "#water", "wakeboard": "#water", "tubing": "#water"}
+            "rafting": "#water", "paddle": "#water", "splash": "#water", "jetski": "#water", "wakeboard": "#water", "tubing": "#water",
+            # 2026-12-26 review: Funny Rank ran BMX (12-25 20:15), Skateboard (12-26 00:15), Bike (12:45) and Scooter
+            # (17:45) inside 22 h — one 'rider crashes on wheels' look with no shared word.
+            "bike": "#wheels", "bmx": "#wheels", "scooter": "#wheels", "skateboard": "#wheels", "motorcycle": "#wheels",
+            "kart": "#wheels", "atv": "#wheels", "unicycle": "#wheels", "rollerblade": "#wheels", "longboard": "#wheels",
+            "wheelie": "#wheels", "rollerskate": "#wheels", "segway": "#wheels", "hoverboard": "#wheels", "roller": "#wheels"}
     kw = lambda s: {x for w in _norm(s).split() if w not in gen for x in (w.rstrip("s"), look.get(w.rstrip("s")))
                     if x}
     seen = set()

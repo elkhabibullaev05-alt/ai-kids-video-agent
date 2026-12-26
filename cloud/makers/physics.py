@@ -84,8 +84,9 @@ def main():
                 if it.get("kind") == "short" and os.path.exists(os.path.join(a.out, it["file"])):
                     shutil.copy(os.path.join(a.out, it["file"]), pool); shutil.copy(os.path.join(a.out, f), pool)
                     made += 1
-    try:
-        if make_long(a, pool): made += 1
+    try:  # 2026-12-26 review: owner set long 0 (12-04); 12 x 19.5 s Shorts never reach 480 s, so every Tue/Fri run
+        # re-encoded 12 clips and then failed ("compilation only 241s") -> worker error. Only when a long is wanted.
+        if a.need_long and make_long(a, pool): made += 1
     except Exception as e:
         print("long compilation failed:", str(e)[:300], file=sys.stderr)
     return 0 if made else (rc if rc not in (0,) else 3)

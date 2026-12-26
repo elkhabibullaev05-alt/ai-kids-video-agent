@@ -330,19 +330,23 @@ def clear_view(c, tm, loc, tgt, side):
         a, b = Vector((l.x, l.y)), Vector((tgt.x, tgt.y)); ab = b - a; n2 = ab.length_squared or 1e-6
         for o, q in others:
             q2 = Vector((q.x, q.y)); u = (q2 - a).dot(ab) / n2
-            if 0.05 < u < 0.95 and (a + ab * u - q2).length < max(C[o]["W"], C[o]["L"]) / 2 + 0.3 \
+            if 0.05 < u < 1.1 and (a + ab * u - q2).length < max(C[o]["W"], C[o]["L"]) / 2 + 0.3 \
                     and l.z + (tgt.z - l.z) * u < q.z + C[o]["H"] + 0.2:
                 return True
         return False
     if not blocked(loc):
         return loc
     rel = loc - tgt  # orbit the camera around the hero's face, small angles first, then a little higher
-    for deg, dz in ((30, 0), (-30, 0), (55, 0), (-55, 0), (80, 0.5), (-80, 0.5), (30, 2.5), (-30, 2.5)):
+    # 2026-12-26 review: maxcat car-wash thumb showed Max from the side/back (the 80-degree orbit came before the raised
+    # views) and messiest-pet-photo had Dog standing right on Max's face (u ~0.95-1.0 was not counted as blocking).
+    # Raised front views keep the face; side views only after them; if all are blocked, film over the blocker's head.
+    for deg, dz in ((30, 0), (-30, 0), (0, 2.5), (30, 2.5), (-30, 2.5), (55, 0), (-55, 0), (0, 4.5), (55, 2.5), (-55, 2.5),
+                    (80, 0.5), (-80, 0.5)):
         a_ = math.radians(deg); ca, sa = math.cos(a_), math.sin(a_)
         l2 = tgt + Vector((rel.x * ca - rel.y * sa, rel.x * sa + rel.y * ca, rel.z + dz))
         if not blocked(l2):
             return l2
-    return loc
+    return tgt + Vector((rel.x, rel.y, rel.z + 5.5))
 
 
 def shot(name, t, t_end):
