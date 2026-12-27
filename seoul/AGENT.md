@@ -80,3 +80,5 @@ The 2026-12-26 06:00 UTC watchdog found Seoul silent since 14 Dec because two br
 If browser tools say so: call `list_connected_browsers`, and where that tool's own rules allow choosing without the owner, `select_browser` the one on
 the laptop "komputer", then check the Studio channel name is "Seoul Night Remix" before doing anything. If you may not choose, say that in the report with
 the fix: "Ortiqcha brauzerdagi Claude kengaytmasi → Disconnect".
+Watchdog 2026-12-27 07:40 UTC: "Browser 1" (Windows, deviceId 278a458b-d9ae-4402-bb2a-56289e9190bc) was selected with
+`select_browser` and served youtube.com in Uzbek UI (the owner's Chrome). Choose that one first; then still verify the Studio channel name.
