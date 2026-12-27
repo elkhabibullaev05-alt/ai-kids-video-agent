@@ -1,0 +1,1261 @@
+{
+ "id": "20261227-1-who-wrote-help-in-snow",
+ "plot": "On the first snowy morning of winter break giant tiny-tyre letters in the town hall car park say HELP; Turbo races off and skids into a snowbank, Pip is suspected for her small tyres and cleared by the smooth snow at her door, and the P's long tail leads Bolt to Nell's empty new garage, so the town ploughs down Gear Street fearing Nell is stuck; they find her trying to dig out old Wally, snowed in with no bread (clue planted: Grumpy says Wally never came for his bread), and the twist is the help was never for Nell: new in town and not knowing whose garage was whose, she wrote HELP where every car drives by and made the P an arrow; the team digs Wally out, Turbo brings warm bread, lesson: when you can't fix it alone, ask for help; cliffhanger: Bertha's depot roof creaks under the snow with her treasures inside.",
+ "script": {
+  "title": "Who Wrote HELP in the Snow?!",
+  "description": "Giant letters in the snow say HELP. Who wrote them, and who needs help? Inspector Bolt #39",
+  "set": {
+   "place": "the snowy town hall car park on Gear Street and the deep-snow end of Gear Street by old Wally's little house, the first snowy morning of winter break",
+   "press": false,
+   "podium": false,
+   "time": "day"
+  },
+  "chars": {
+   "bolt": {
+    "name": "Inspector Bolt",
+    "voice": "bm_george",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.08,
+     0.22,
+     0.62
+    ],
+    "kind": "car",
+    "size": 1.0,
+    "hat": true,
+    "home": [
+     6.0,
+     9.0
+    ]
+   },
+   "bertha": {
+    "name": "Big Bertha",
+    "voice": "af_bella",
+    "speed": 1.05,
+    "pitch": -1,
+    "color": [
+     0.98,
+     0.78,
+     0.05
+    ],
+    "kind": "bus",
+    "size": 1.0,
+    "hat": false,
+    "home": [
+     -9.0,
+     18.0
+    ]
+   },
+   "turbo": {
+    "name": "Turbo",
+    "voice": "am_puck",
+    "speed": 1.2,
+    "pitch": 1,
+    "color": [
+     0.92,
+     0.1,
+     0.08
+    ],
+    "kind": "car",
+    "size": 0.95,
+    "hat": false,
+    "home": [
+     3.0,
+     12.0
+    ]
+   },
+   "grumpy": {
+    "name": "Grumpy",
+    "voice": "am_onyx",
+    "speed": 0.9,
+    "pitch": -2,
+    "color": [
+     0.5,
+     0.52,
+     0.55
+    ],
+    "kind": "truck",
+    "size": 1.0,
+    "hat": false,
+    "home": [
+     -1.0,
+     15.5
+    ]
+   },
+   "pip": {
+    "name": "Pip",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "pitch": 4,
+    "color": [
+     0.98,
+     0.45,
+     0.7
+    ],
+    "kind": "small",
+    "size": 0.65,
+    "hat": false,
+    "home": [
+     -15.5,
+     8.0
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "am_fenrir",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "nell": {
+    "name": "Nell",
+    "voice": "bf_emma",
+    "speed": 1.08,
+    "pitch": 3,
+    "color": [
+     0.2,
+     0.7,
+     0.95
+    ],
+    "kind": "small",
+    "size": 0.6,
+    "hat": false,
+    "home": [
+     -11.0,
+     10.5
+    ]
+   },
+   "wally": {
+    "name": "Wally",
+    "voice": "bm_lewis",
+    "speed": 0.92,
+    "pitch": -1,
+    "color": [
+     0.45,
+     0.68,
+     0.52
+    ],
+    "kind": "car",
+    "size": 0.9,
+    "hat": false,
+    "home": [
+     -13.0,
+     16.0
+    ]
+   }
+  },
+  "props": [
+   {
+    "id": "bread",
+    "type": "box",
+    "color": "brown",
+    "on": "turbo",
+    "visible": false,
+    "scale": 0.55
+   }
+  ],
+  "beats": [
+   {
+    "who": "pip",
+    "say": "Bolt! Wake up! Someone wrote HELP in the snow!",
+    "cam": "two:pip,bolt",
+    "do": [
+     [
+      "pip",
+      "to:2,8"
+     ],
+     [
+      "turbo",
+      "to:-6,11"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Help? In the snow? Then someone is in trouble!",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "to:4,6"
+     ],
+     [
+      "bolt",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "SOMEONE NEEDS HELP!",
+    "hold": 1.0,
+    "cam": "overhead",
+    "do": [
+     [
+      "fx",
+      "tracks:pip-grumpy"
+     ],
+     [
+      "turbo",
+      "to:-2,9"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "narr",
+    "say": "It was the first snowy morning of winter break.",
+    "cam": "wide",
+    "do": [
+     [
+      "bertha",
+      "to:-5,15"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "In the town hall car park, four giant letters said HELP.",
+    "cam": "overhead",
+    "do": [
+     [
+      "grumpy",
+      "to:-3,12.5"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Someone's stuck! I'll find them! Turbo to the rescue!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "to:-10,9"
+     ],
+     [
+      "turbo",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Turbo, stop! Procedure. First, we read the snow.",
+    "cam": "two:bolt,turbo",
+    "do": [
+     [
+      "bolt",
+      "to:0,7"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "Hmph. Snow everywhere. Even inside my hook.",
+    "cam": "close:grumpy",
+    "do": [
+     [
+      "grumpy",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "And old Wally didn't come for his bread today.",
+    "cam": "two:grumpy,bertha",
+    "do": [
+     [
+      "grumpy",
+      "to:-2,13"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "Wally? He's always first at the bakery! Every single day!",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "to:-6,14"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "Not today. Benny is still waiting with a warm loaf.",
+    "cam": "close:grumpy",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Bolt drove slowly along the letters, looking very closely.",
+    "cam": "overhead",
+    "do": [
+     [
+      "bolt",
+      "to:-4,8"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "These tracks are thin. Tiny tyres. Much smaller than mine.",
+    "cam": "close:bolt",
+    "do": []
+   },
+   {
+    "who": "bolt",
+    "say": "And look at this. The P has a very long tail.",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Not me! My tyres are big and shiny. Look!",
+    "cam": "two:turbo,bolt",
+    "do": [
+     [
+      "turbo",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "And mine are as big as doughnuts. Definitely not me!",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then, slowly, everyone turned to the smallest car in town.",
+    "cam": "wide",
+    "do": [
+     [
+      "bolt",
+      "turn:pip"
+     ],
+     [
+      "turbo",
+      "turn:pip"
+     ],
+     [
+      "bertha",
+      "turn:pip"
+     ],
+     [
+      "grumpy",
+      "turn:pip"
+     ]
+    ]
+   },
+   {
+    "who": "pip",
+    "say": "Me? It wasn't me! I was asleep all night!",
+    "cam": "close:pip",
+    "do": [
+     [
+      "pip",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "pip",
+    "say": "I had my heater on and my fluffy blanket. Promise!",
+    "cam": "close:pip",
+    "do": [
+     [
+      "pip",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "But Pip's tyres were tiny. Just like the tracks.",
+    "cam": "two:pip,bolt",
+    "do": [
+     [
+      "pip",
+      "to:-12,9"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Pip is my friend. And every friend gets a fair check.",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "to:-8,7"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Pip, the snow at your garage door is smooth. No tracks.",
+    "cam": "two:bolt,pip",
+    "do": []
+   },
+   {
+    "who": "bolt",
+    "say": "You never went out last night. Pip, you are cleared!",
+    "cam": "two:bolt,pip",
+    "do": [
+     [
+      "pip",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "pip",
+    "say": "Phew! But then who wrote it? And who needs help?",
+    "cam": "close:pip",
+    "do": [
+     [
+      "pip",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "text": "WHO WROTE IT?",
+    "hold": 1.0,
+    "cam": "overhead",
+    "do": [
+     [
+      "fx",
+      "tracks:bolt-bertha"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "Bolt followed the P's long tail out of the car park.",
+    "cam": "wide",
+    "do": [
+     [
+      "bolt",
+      "to:8,12"
+     ],
+     [
+      "pip",
+      "to:5,10"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And there, a second line of tiny tracks went up Gear Street.",
+    "cam": "overhead",
+    "do": [
+     [
+      "fx",
+      "tracks:pip-bolt"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "These tracks go to the new little garage. Nell's garage!",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Nell is Bolt's little niece. She moved here only yesterday.",
+    "cam": "two:bolt,pip",
+    "do": [
+     [
+      "bolt",
+      "to:11,13"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Nell? Nell! The door is open. And her garage is empty!",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "NELL IS GONE?!",
+    "hold": 1.0,
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "shake"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "bertha",
+    "say": "Nell is out in this deep snow? She's so tiny!",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "to:4,14"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "If Nell is stuck in the snow, we must find her now!",
+    "cam": "two:bolt,bertha",
+    "do": [
+     [
+      "pip",
+      "to:8,10"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "I'm the fastest! I'll zoom everywhere until I find her!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "to:12,8"
+     ],
+     [
+      "turbo",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Turbo zoomed. And skidded. And spun right into a snowbank.",
+    "cam": "wide",
+    "do": [
+     [
+      "turbo",
+      "to:15,18"
+     ],
+     [
+      "turbo",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Ow. Okay. Zooming in deep snow... not my best idea.",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "Hmph. Snow is not a race. Just follow the tracks.",
+    "cam": "two:grumpy,turbo",
+    "do": [
+     [
+      "grumpy",
+      "to:11,16"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Grumpy is right. Tracks never lie. We follow them together.",
+    "cam": "close:bolt",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "The tiny tracks went all the way down Gear Street.",
+    "cam": "overhead",
+    "do": [
+     [
+      "bolt",
+      "to:-6,11"
+     ],
+     [
+      "pip",
+      "to:-8,9"
+     ],
+     [
+      "grumpy",
+      "to:-4,13.5"
+     ],
+     [
+      "turbo",
+      "to:-2,9.5"
+     ]
+    ]
+   },
+   {
+    "who": "pip",
+    "say": "Bolt, look! The snow is getting deeper and deeper!",
+    "cam": "close:pip",
+    "do": [
+     [
+      "pip",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "pip",
+    "say": "It's up to my headlights! I can't push through!",
+    "cam": "close:pip",
+    "do": [
+     [
+      "pip",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "Hmph. Stand back. My hook is also a snow plough.",
+    "cam": "two:grumpy,pip",
+    "do": [
+     [
+      "grumpy",
+      "to:-8,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grumpy pushed. The snow rolled away like a big white wave.",
+    "cam": "wide",
+    "do": [
+     [
+      "grumpy",
+      "to:-9,14"
+     ],
+     [
+      "pip",
+      "to:-9,9.5"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "And my big wheels can flatten a road. Here I come!",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "to:-6,17"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bertha rolled back and forth. Squish, squash, squish.",
+    "cam": "overhead",
+    "do": [
+     [
+      "bertha",
+      "to:-3,16"
+     ],
+     [
+      "bertha",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Shh. Everybody, quiet. Do you hear that?",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "text": "SCRAPE... SCRAPE...",
+    "hold": 1.0,
+    "cam": "wide",
+    "do": [
+     [
+      "pip",
+      "jump"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "pip",
+    "say": "Something is scraping. Behind that big snow hill!",
+    "cam": "two:pip,bolt",
+    "do": [
+     [
+      "pip",
+      "to:-10,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Behind the snow hill stood a tiny old house. Wally's house.",
+    "cam": "wide",
+    "do": [
+     [
+      "wally",
+      "enter:left"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "And at the door, pushing snow with her bumper, was Nell!",
+    "cam": "close:nell",
+    "do": [
+     [
+      "nell",
+      "enter:left"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Nell! There you are! Are you stuck? Are you hurt?",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "to:-5,7.5"
+     ]
+    ]
+   },
+   {
+    "who": "nell",
+    "say": "Uncle Bolt! I'm okay! But this snow won't move!",
+    "cam": "close:nell",
+    "do": [
+     [
+      "nell",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "nell",
+    "say": "I pushed and pushed all morning. I'm just too small.",
+    "cam": "close:nell",
+    "do": [
+     [
+      "nell",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "Oh, sweetie! So it was you who needed help!",
+    "cam": "close:bertha",
+    "do": []
+   },
+   {
+    "who": "nell",
+    "say": "No! Not me! The help was never for me!",
+    "cam": "two:nell,pip",
+    "do": [
+     [
+      "nell",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "text": "NOT FOR NELL?!",
+    "hold": 1.0,
+    "cam": "close:nell",
+    "do": [
+     [
+      "nell",
+      "eyes_big"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "grumpy",
+    "say": "And more snow is coming. Dig fast, or this road closes.",
+    "cam": "close:grumpy",
+    "do": [
+     [
+      "grumpy",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Then tell us quickly, Nell. Who is the help for?",
+    "cam": "close:bolt",
+    "do": []
+   },
+   {
+    "who": "wally",
+    "say": "It's for me. Hello. I'm Wally. I live here.",
+    "cam": "close:wally",
+    "do": []
+   },
+   {
+    "who": "wally",
+    "say": "The snow covered my door last night. I can't get out.",
+    "cam": "close:wally",
+    "do": [
+     [
+      "wally",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "And my bread box is empty. Not one crumb left.",
+    "cam": "two:wally,nell",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "So that's why Wally never came to the bakery!",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:wally"
+     ]
+    ]
+   },
+   {
+    "who": "nell",
+    "say": "I saw his door at sunrise. He called out to me.",
+    "cam": "close:nell",
+    "do": [
+     [
+      "nell",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "nell",
+    "say": "But I'm new. I didn't know whose garage was whose.",
+    "cam": "close:nell",
+    "do": [
+     [
+      "nell",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "nell",
+    "say": "So I wrote HELP where every car drives by. The town hall!",
+    "cam": "two:nell,bolt",
+    "do": [
+     [
+      "nell",
+      "to:-8,10"
+     ]
+    ]
+   },
+   {
+    "who": "nell",
+    "say": "And I made the P point the way. Down Gear Street.",
+    "cam": "close:nell",
+    "do": [
+     [
+      "nell",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "The long tail of the P! It was an arrow!",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "THE P WAS AN ARROW!",
+    "hold": 1.0,
+    "cam": "overhead",
+    "do": [
+     [
+      "fx",
+      "tracks:nell-wally"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "pip",
+    "say": "Nell, that's so clever!",
+    "cam": "two:pip,nell",
+    "do": [
+     [
+      "pip",
+      "to:-11,9"
+     ]
+    ]
+   },
+   {
+    "who": "nell",
+    "say": "Really? You don't think it was silly?",
+    "cam": "close:nell",
+    "do": []
+   },
+   {
+    "who": "pip",
+    "say": "Silly? You're a real detective! Just like Bolt!",
+    "cam": "close:pip",
+    "do": [
+     [
+      "pip",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Team! Grumpy, plough. Bertha, flatten. Pip and Nell, the door.",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grumpy ploughed. Bertha squashed. Pip and Nell pushed together.",
+    "cam": "wide",
+    "do": [
+     [
+      "grumpy",
+      "to:-12,13"
+     ],
+     [
+      "bertha",
+      "to:-7,18"
+     ],
+     [
+      "pip",
+      "to:-14,12"
+     ],
+     [
+      "nell",
+      "to:-11,12"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "And I'll be fast where fast is good. Bread, coming up!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "exit"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Turbo zoomed down the clean new road to Benny's bakery.",
+    "cam": "overhead",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "And he zoomed back with the warmest loaf in Wheelburg.",
+    "cam": "wide",
+    "do": [
+     [
+      "turbo",
+      "enter:right"
+     ],
+     [
+      "bread",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "Is that... bread? Still warm? For me?",
+    "cam": "close:wally",
+    "do": [
+     [
+      "wally",
+      "eyes_big"
+     ],
+     [
+      "turbo",
+      "to:-9,11"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Special delivery! Fast, and careful. Mostly careful.",
+    "cam": "two:turbo,wally",
+    "do": [
+     [
+      "bread",
+      "give:wally"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "I thought nobody would come in all this snow.",
+    "cam": "close:wally",
+    "do": [
+     [
+      "wally",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "Thank you, Nell. You're new here, but you saved my day.",
+    "cam": "two:wally,nell",
+    "do": []
+   },
+   {
+    "who": "bolt",
+    "say": "Nell, asking for help was the bravest thing anyone did today.",
+    "cam": "close:bolt",
+    "do": []
+   },
+   {
+    "who": "bolt",
+    "say": "When you can't fix it alone, ask for help. Loud and clear.",
+    "cam": "close:bolt",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "And everyone cheered in the snow. Even Grumpy. A little.",
+    "cam": "overhead",
+    "do": [
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "nell",
+    "say": "Uncle Bolt? Can I be your helper detective now?",
+    "cam": "close:nell",
+    "do": [
+     [
+      "nell",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Procedure says... yes. Welcome to Wheelburg, Nell.",
+    "cam": "two:bolt,nell",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "But then, from Bertha's depot, came a long, low creak.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:bertha"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "Oh no! My depot roof! There's so much snow on top!",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "And all my treasures are inside! Where can I keep them?",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "text": "BERTHA'S ROOF?!",
+    "hold": 1.0,
+    "cam": "two:bertha,bolt",
+    "do": [
+     [
+      "bertha",
+      "jump"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "What do you think Bolt will find next time? We'll find out in the next episode!",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "Who Wrote HELP in the Snow?! ❄️",
+  "description": "\"I'm new here. I didn't know whose door to knock on. So I asked the whole town.\" — Nell\nOne snowy morning, giant tiny-tyre letters in the town hall car park say HELP. Who wrote them, and who is stuck in the snow? Inspector Bolt follows the tracks. Inspector Bolt #39\n\n#series #3DAnimation #InspectorBolt",
+  "tags": [
+   "inspector bolt",
+   "cartoon cars",
+   "car cartoons for kids",
+   "kids cartoon",
+   "3d animation",
+   "series",
+   "stories for kids",
+   "wheelburg",
+   "winter cartoon",
+   "snow day",
+   "snow cartoon for kids",
+   "asking for help",
+   "helping neighbours",
+   "mystery for kids",
+   "cars mystery"
+  ],
+  "thumb_text": "IS SOMEONE STUCK?",
+  "thumb_beat": 52,
+  "localizations": {
+   "es": {
+    "title": "¿Quién escribió AYUDA en la nieve? ❄️",
+    "description": "\"Soy nueva aquí. No sabía a qué puerta llamar. Así que se lo pedí a todo el pueblo.\" — Nell\nUna mañana de nieve, unas letras gigantes de ruedas diminutas dicen HELP (AYUDA) en el aparcamiento del ayuntamiento. ¿Quién las escribió y quién está atrapado en la nieve? El Inspector Bolt sigue las huellas. Inspector Bolt #39\n\n#serie #Animación3D #InspectorBolt"
+   },
+   "pt": {
+    "title": "Quem escreveu SOCORRO na neve? ❄️",
+    "description": "\"Sou nova aqui. Não sabia em que porta bater. Então pedi para a cidade inteira.\" — Nell\nNuma manhã de neve, letras gigantes de pneus minúsculos dizem HELP (SOCORRO) no estacionamento da prefeitura. Quem escreveu e quem está preso na neve? O Inspetor Bolt segue as marcas. Inspector Bolt #39\n\n#série #Animação3D #InspectorBolt"
+   },
+   "ar": {
+    "title": "من كتب «النجدة» على الثلج؟! ❄️",
+    "description": "\"أنا جديدة هنا. لم أعرف أي باب أطرق. فطلبت المساعدة من البلدة كلها.\" — نيل\nفي صباح مثلج، حروف عملاقة من آثار عجلات صغيرة تقول HELP في موقف سيارات البلدية. من كتبها، ومن العالق في الثلج؟ المفتش بولت يتبع الآثار. Inspector Bolt #39\n\n#مسلسل #رسوم_ثلاثية_الأبعاد #InspectorBolt"
+   },
+   "fr": {
+    "title": "Qui a écrit À L'AIDE dans la neige ? ❄️",
+    "description": "\"Je suis nouvelle ici. Je ne savais pas à quelle porte frapper. Alors j'ai demandé à toute la ville.\" — Nell\nUn matin de neige, des lettres géantes faites par de toutes petites roues disent HELP sur le parking de la mairie. Qui les a écrites, et qui est coincé dans la neige ? L'inspecteur Bolt suit les traces. Inspector Bolt #39\n\n#série #Animation3D #InspectorBolt"
+   },
+   "ja": {
+    "title": "雪に「たすけて」と書いたのはだれ?!❄️",
+    "description": "「わたしは引っこしてきたばかり。どのドアをたたけばいいか分からなかったの。だから町じゅうにたのんだの。」— ネル\n雪の朝、町役場の駐車場に小さなタイヤのあとで大きく HELP と書いてある。だれが書いたの?雪の中でこまっているのはだれ?ボルト警部があとを追う。Inspector Bolt #39\n\n#シリーズ #3Dアニメ #InspectorBolt"
+   },
+   "ko": {
+    "title": "눈 위에 '도와줘'라고 쓴 건 누구?! ❄️",
+    "description": "\"난 여기 새로 왔어. 어느 문을 두드려야 할지 몰랐어. 그래서 온 마을에 부탁했지.\" — 넬\n눈 내린 아침, 시청 주차장에 작은 바퀴 자국으로 커다랗게 HELP라고 쓰여 있어요. 누가 썼을까요? 눈 속에 갇힌 건 누구일까요? 볼트 경감이 자국을 따라가요. Inspector Bolt #39\n\n#시리즈 #3D애니메이션 #InspectorBolt"
+   },
+   "de": {
+    "title": "Wer hat HILFE in den Schnee geschrieben? ❄️",
+    "description": "\"Ich bin neu hier. Ich wusste nicht, an welche Tür ich klopfen soll. Also habe ich die ganze Stadt gefragt.\" — Nell\nAn einem Schneemorgen stehen auf dem Rathausparkplatz riesige Buchstaben aus winzigen Reifenspuren: HELP. Wer hat sie geschrieben, und wer steckt im Schnee fest? Inspektor Bolt folgt den Spuren. Inspector Bolt #39\n\n#Serie #3DAnimation #InspectorBolt"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 22,
+   "top": "WHO WROTE HELP?!",
+   "title": "Giant Letters in the Snow Say HELP! ❄️ #shorts",
+   "description": "Someone wrote HELP in the snow. Who is in trouble? Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "inspector bolt",
+    "kids cartoon",
+    "cartoon cars",
+    "snow day"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¡Letras gigantes en la nieve dicen AYUDA! ❄️ #shorts",
+     "description": "Alguien escribió AYUDA en la nieve. ¿Quién está en apuros? Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Letras gigantes na neve dizem SOCORRO! ❄️ #shorts",
+     "description": "Alguém escreveu SOCORRO na neve. Quem está em apuros? Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "حروف عملاقة على الثلج تقول: النجدة! ❄️ #shorts",
+     "description": "شخص ما كتب «النجدة» على الثلج. من في ورطة؟ الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Des lettres géantes dans la neige disent À L'AIDE ! ❄️ #shorts",
+     "description": "Quelqu'un a écrit À L'AIDE dans la neige. Qui a un problème ? Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "雪に大きな文字で「たすけて」!❄️ #shorts",
+     "description": "だれかが雪に「たすけて」と書いた。こまっているのはだれ?フルエピソード:{LONG_URL}"
+    },
+    "ko": {
+     "title": "눈 위의 거대한 글자 '도와줘'! ❄️ #shorts",
+     "description": "누군가 눈 위에 '도와줘'라고 썼어요. 누가 곤란한 걸까요? 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Riesige Buchstaben im Schnee: HILFE! ❄️ #shorts",
+     "description": "Jemand hat HILFE in den Schnee geschrieben. Wer steckt in Not? Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}

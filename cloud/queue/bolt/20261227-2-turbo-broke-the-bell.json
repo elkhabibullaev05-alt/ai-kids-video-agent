@@ -1,0 +1,1172 @@
+{
+ "id": "20261227-2-turbo-broke-the-bell",
+ "plot": "The night after the big snow, Turbo is keeping Bertha's very first school bell while her depot roof is fixed and breaks its handle with a victory spin (clue planted: Bertha warned him the handle was wobbly); he hides it, fibs to Bolt with huge eyes, and sneaks to Grumpy, who sees the crack is old and sends him to old Wally; Wally once fixed this bell for a crying little car who hid it for a week, but will only fix it with its owner there, so at sunrise Turbo stops himself mid-fib and says sorry; the twist: Bertha broke the same bell on her own first day and was that scared little car; Wally fixes it with a strong new handle, Turbo rings it first and wakes half the town; lesson: telling the truth is scary for a moment, then lighter; cliffhanger: Pip finds paw prints all around her house.",
+ "script": {
+  "title": "Turbo Broke Bertha's Golden Bell!",
+  "description": "Turbo breaks Bertha's first school bell and hides it. Will he tell her the truth? Inspector Bolt #40",
+  "set": {
+   "place": "Turbo's garage with his trophy shelf, Grumpy's tow yard and old Wally's little house at the icy end of Gear Street, a cold winter night until sunrise",
+   "press": false,
+   "podium": false,
+   "time": "night"
+  },
+  "chars": {
+   "bolt": {
+    "name": "Inspector Bolt",
+    "voice": "bm_george",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.08,
+     0.22,
+     0.62
+    ],
+    "kind": "car",
+    "size": 1.0,
+    "hat": true,
+    "home": [
+     6.0,
+     9.0
+    ]
+   },
+   "bertha": {
+    "name": "Big Bertha",
+    "voice": "af_bella",
+    "speed": 1.05,
+    "pitch": -1,
+    "color": [
+     0.98,
+     0.78,
+     0.05
+    ],
+    "kind": "bus",
+    "size": 1.0,
+    "hat": false,
+    "home": [
+     -9.0,
+     18.0
+    ]
+   },
+   "turbo": {
+    "name": "Turbo",
+    "voice": "am_puck",
+    "speed": 1.2,
+    "pitch": 1,
+    "color": [
+     0.92,
+     0.1,
+     0.08
+    ],
+    "kind": "car",
+    "size": 0.95,
+    "hat": false,
+    "home": [
+     3.0,
+     12.0
+    ]
+   },
+   "grumpy": {
+    "name": "Grumpy",
+    "voice": "am_onyx",
+    "speed": 0.9,
+    "pitch": -2,
+    "color": [
+     0.5,
+     0.52,
+     0.55
+    ],
+    "kind": "truck",
+    "size": 1.0,
+    "hat": false,
+    "home": [
+     -1.0,
+     15.5
+    ]
+   },
+   "pip": {
+    "name": "Pip",
+    "voice": "af_sky",
+    "speed": 1.05,
+    "pitch": 4,
+    "color": [
+     0.98,
+     0.45,
+     0.7
+    ],
+    "kind": "small",
+    "size": 0.65,
+    "hat": false,
+    "home": [
+     -15.5,
+     8.0
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "am_fenrir",
+    "speed": 1.0,
+    "pitch": 0
+   },
+   "wally": {
+    "name": "Wally",
+    "voice": "bm_lewis",
+    "speed": 0.92,
+    "pitch": -1,
+    "color": [
+     0.45,
+     0.68,
+     0.52
+    ],
+    "kind": "car",
+    "size": 0.9,
+    "hat": false,
+    "home": [
+     -13.0,
+     16.0
+    ]
+   }
+  },
+  "props": [
+   {
+    "id": "bellroof",
+    "type": "trophy",
+    "color": "gold",
+    "on": "turbo",
+    "visible": true,
+    "scale": 0.7
+   },
+   {
+    "id": "bell",
+    "type": "trophy",
+    "color": "gold",
+    "at": [
+     -1.0,
+     6.0,
+     0.5
+    ],
+    "visible": false,
+    "scale": 0.8
+   },
+   {
+    "id": "handle",
+    "type": "key",
+    "color": "gold",
+    "at": [
+     0.0,
+     6.5,
+     0.3
+    ],
+    "visible": false,
+    "scale": 0.8
+   },
+   {
+    "id": "bellw",
+    "type": "trophy",
+    "color": "gold",
+    "at": [
+     -11.5,
+     13.0,
+     0.5
+    ],
+    "visible": false,
+    "scale": 0.8
+   }
+  ],
+  "beats": [
+   {
+    "who": "turbo",
+    "say": "Bertha's golden bell, safe with Turbo! One little victory spin!",
+    "cam": "wide",
+    "do": [
+     [
+      "turbo",
+      "to:-2,10"
+     ],
+     [
+      "turbo",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Clonk! The bell slid off his roof and hit the floor.",
+    "cam": "prop:bell",
+    "do": [
+     [
+      "bellroof",
+      "hide"
+     ],
+     [
+      "bell",
+      "show"
+     ],
+     [
+      "turbo",
+      "to:1,8.5"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "No, no, no! Her bell! The handle snapped right off!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "text": "TURBO BROKE IT!",
+    "hold": 1.0,
+    "cam": "prop:handle",
+    "do": [
+     [
+      "handle",
+      "show"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "narr",
+    "say": "It was the night after the big snow in Wheelburg.",
+    "cam": "overhead",
+    "do": [
+     [
+      "turbo",
+      "to:-1,9"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bertha's depot roof was being fixed. Friends kept her treasures.",
+    "cam": "wide",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "And Turbo got the most special one. Her very first school bell.",
+    "cam": "close:turbo",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Bertha had told him one thing. Careful, the handle is wobbly.",
+    "cam": "prop:bell",
+    "do": []
+   },
+   {
+    "who": "turbo",
+    "say": "She said wobbly! But I was too busy doing my spin!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Bertha will be so sad. Or so mad. Or both!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Okay. Think, Turbo. Hide it! Nobody will ever know!",
+    "cam": "overhead",
+    "do": [
+     [
+      "turbo",
+      "to:-5,11"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Turbo pushed the bell and the handle behind his trophy shelf.",
+    "cam": "prop:bell",
+    "do": [
+     [
+      "bell",
+      "hide"
+     ],
+     [
+      "handle",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "But a secret is heavy. Even for the fastest car in town.",
+    "cam": "wide",
+    "do": [
+     [
+      "turbo",
+      "to:3,12"
+     ]
+    ]
+   },
+   {
+    "text": "KNOCK! KNOCK!",
+    "hold": 1.0,
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "jump"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "It was Inspector Bolt, on his evening snow patrol.",
+    "cam": "wide",
+    "do": [
+     [
+      "bolt",
+      "enter:left"
+     ],
+     [
+      "bolt",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "Good evening, Turbo. All quiet? I heard a big clonk.",
+    "cam": "two:bolt,turbo",
+    "do": []
+   },
+   {
+    "who": "turbo",
+    "say": "Clonk? No clonk! Nothing clonked! Everything is super shiny!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "When Turbo fibbed, his eyes always grew very, very big.",
+    "cam": "close:turbo",
+    "do": []
+   },
+   {
+    "who": "bolt",
+    "say": "Hmm. Your eyes are telling me something different, my friend.",
+    "cam": "close:bolt",
+    "do": [
+     [
+      "bolt",
+      "to:7,10"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "I won't push. A good detective is a good listener.",
+    "cam": "close:bolt",
+    "do": []
+   },
+   {
+    "who": "bolt",
+    "say": "If you want to talk, my garage light stays on all night.",
+    "cam": "two:bolt,turbo",
+    "do": [
+     [
+      "bolt",
+      "exit"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Bolt drove away. And Turbo's secret felt even heavier.",
+    "cam": "wide",
+    "do": [
+     [
+      "turbo",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "I can't tell her. But I can fix it! Secretly!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "to:-2,13"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So Turbo crept through the snow to Grumpy's tow yard.",
+    "cam": "overhead",
+    "do": [
+     [
+      "turbo",
+      "to:-5,13"
+     ],
+     [
+      "grumpy",
+      "enter:right"
+     ],
+     [
+      "bell",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "Hmph. Night shift. Who's there? Oh. Turbo. Shiny Turbo.",
+    "cam": "close:grumpy",
+    "do": [
+     [
+      "grumpy",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Grumpy, can you fix a bell? Quietly? Super secretly?",
+    "cam": "two:turbo,grumpy",
+    "do": [
+     [
+      "bell",
+      "give:grumpy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grumpy held the bell under his lamp for a long time.",
+    "cam": "prop:bell",
+    "do": [
+     [
+      "bell",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "This crack is old. Older than you. Older than your paint.",
+    "cam": "close:grumpy",
+    "do": []
+   },
+   {
+    "who": "turbo",
+    "say": "Old? But I only broke it ten minutes ago!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "You broke it again. Somebody broke it long, long ago.",
+    "cam": "close:grumpy",
+    "do": []
+   },
+   {
+    "text": "WHO BROKE IT FIRST?",
+    "hold": 1.0,
+    "cam": "overhead",
+    "do": [
+     [
+      "turbo",
+      "jump"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "turbo",
+    "say": "Someone else broke it first? Then fix it, please! Tonight!",
+    "cam": "two:turbo,grumpy",
+    "do": [
+     [
+      "turbo",
+      "to:-3,12"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "I fix tow hooks. Not old bells. And not secrets.",
+    "cam": "close:grumpy",
+    "do": [
+     [
+      "grumpy",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "grumpy",
+    "say": "Only one car in Wheelburg fixes bells this old. Wally.",
+    "cam": "close:grumpy",
+    "do": []
+   },
+   {
+    "who": "turbo",
+    "say": "Wally? The old car in the little snow house?",
+    "cam": "close:turbo",
+    "do": []
+   },
+   {
+    "who": "grumpy",
+    "say": "Bertha comes for her bell at sunrise. So, yes. Tonight.",
+    "cam": "two:grumpy,turbo",
+    "do": [
+     [
+      "bell",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Turbo drove down Gear Street in the dark. Slowly, for once.",
+    "cam": "wide",
+    "do": [
+     [
+      "turbo",
+      "to:-9,12"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He passed Bolt's garage. The light was still on.",
+    "cam": "overhead",
+    "do": [
+     [
+      "turbo",
+      "to:-10,12.5"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Then Turbo went too fast on one icy corner. Whoosh!",
+    "cam": "wide",
+    "do": [
+     [
+      "turbo",
+      "to:-13,10"
+     ],
+     [
+      "turbo",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "He spun. Once, twice, and stopped with his nose in the snow.",
+    "cam": "overhead",
+    "do": [
+     [
+      "turbo",
+      "squash"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Hiding things is making everything harder. Even driving.",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "to:-10,12"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Wally? Are you awake? Sorry, it's really late...",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "A little old car opened one sleepy headlight.",
+    "cam": "close:wally",
+    "do": [
+     [
+      "wally",
+      "enter:left"
+     ],
+     [
+      "wally",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "Turbo? The bread delivery car? Come in from the cold.",
+    "cam": "close:wally",
+    "do": []
+   },
+   {
+    "who": "turbo",
+    "say": "Can you fix this? It's Bertha's. And I broke it.",
+    "cam": "two:turbo,wally",
+    "do": [
+     [
+      "bellw",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Wally looked at the bell. Then he smiled a slow, warm smile.",
+    "cam": "prop:bellw",
+    "do": [
+     [
+      "bellw",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "Well, well. I know this bell. I fixed it once before.",
+    "cam": "close:wally",
+    "do": [
+     [
+      "wally",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Before? Who broke it? Was it Grumpy? Was it Bolt?",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "A little car brought it to me. She was crying.",
+    "cam": "close:wally",
+    "do": []
+   },
+   {
+    "who": "wally",
+    "say": "She was so scared. She hid it for a whole week.",
+    "cam": "two:wally,turbo",
+    "do": []
+   },
+   {
+    "who": "turbo",
+    "say": "A whole week? With a secret this heavy? Poor little car.",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "So you'll fix it? Right now? Before sunrise?",
+    "cam": "two:turbo,wally",
+    "do": [
+     [
+      "turbo",
+      "to:-11,13"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "I'll fix it gladly. But only with its owner here.",
+    "cam": "close:wally",
+    "do": [
+     [
+      "wally",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "A bell fixed in secret never rings quite right.",
+    "cam": "close:wally",
+    "do": []
+   },
+   {
+    "text": "ONLY WITH BERTHA?!",
+    "hold": 1.0,
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "eyes_big"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "turbo",
+    "say": "Then at sunrise she finds out! And she'll never trust me!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Turbo didn't sleep at all. And then the sun came up.",
+    "cam": "wide",
+    "do": [
+     [
+      "turbo",
+      "to:3,12"
+     ],
+     [
+      "turbo",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "Good morning, Turbo! I've come for my bell! Is it safe?",
+    "cam": "two:bertha,turbo",
+    "do": [
+     [
+      "bertha",
+      "enter:left"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "Your bell? It's... resting! Behind the shelf! Taking a nap!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Turbo's eyes grew huge. And then, he stopped himself.",
+    "cam": "close:turbo",
+    "do": []
+   },
+   {
+    "who": "turbo",
+    "say": "No. No more fibs. Bertha, I broke your bell. I'm sorry.",
+    "cam": "two:turbo,bertha",
+    "do": [
+     [
+      "turbo",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "I did my silly spin. You told me it was wobbly.",
+    "cam": "close:turbo",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Bertha was quiet for a moment. Then she began to laugh.",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "Oh, Turbo! That's exactly how I broke it the first time!",
+    "cam": "close:bertha",
+    "do": []
+   },
+   {
+    "text": "BERTHA BROKE IT FIRST?!",
+    "hold": 1.0,
+    "cam": "two:bertha,turbo",
+    "do": [
+     [
+      "turbo",
+      "jump"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "bertha",
+    "say": "On my very first day! I bounced too hard. Clonk!",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "I hid it for a whole week. I was so scared.",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "turbo",
+    "say": "You were the crying little car? In Wally's story?",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "Little? I was a tiny bus back then! Ha!",
+    "cam": "close:bertha",
+    "do": [
+     [
+      "bertha",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "That's why the handle was wobbly. Old glue from long ago.",
+    "cam": "two:bertha,turbo",
+    "do": []
+   },
+   {
+    "who": "narr",
+    "say": "Bolt rolled up. He had heard everything.",
+    "cam": "wide",
+    "do": [
+     [
+      "bolt",
+      "enter:right"
+     ],
+     [
+      "bolt",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bolt",
+    "say": "I heard the clonk last night, Turbo. And I waited.",
+    "cam": "close:bolt",
+    "do": []
+   },
+   {
+    "who": "bolt",
+    "say": "The truth is much better when it comes from you.",
+    "cam": "close:bolt",
+    "do": []
+   },
+   {
+    "who": "turbo",
+    "say": "It feels lighter now. Like I just lost a heavy snowball!",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "So the two friends drove to Wally's house. Together.",
+    "cam": "overhead",
+    "do": [
+     [
+      "bertha",
+      "to:-9,17"
+     ],
+     [
+      "turbo",
+      "to:-10,12"
+     ]
+    ]
+   },
+   {
+    "who": "wally",
+    "say": "Ah. The owner. Now I can fix it properly.",
+    "cam": "close:wally",
+    "do": [
+     [
+      "bellw",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Wally fixed the bell with a brand new, extra strong handle.",
+    "cam": "prop:bellw",
+    "do": [
+     [
+      "bellw",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "Turbo, you ring it first. You told the truth today.",
+    "cam": "two:bertha,turbo",
+    "do": [
+     [
+      "bellw",
+      "give:turbo"
+     ]
+    ]
+   },
+   {
+    "text": "DING! DING! DING!",
+    "hold": 1.0,
+    "cam": "prop:bellw",
+    "do": [
+     [
+      "bellw",
+      "bounce"
+     ]
+    ],
+    "sfx": "alarm"
+   },
+   {
+    "who": "narr",
+    "say": "The bell rang so loud, it woke up half of Wheelburg!",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bertha",
+    "say": "Telling the truth is like ringing a bell. Scary, then lighter.",
+    "cam": "close:bertha",
+    "do": []
+   },
+   {
+    "who": "turbo",
+    "say": "No more victory spins near treasures. Promise. Well... almost.",
+    "cam": "close:turbo",
+    "do": [
+     [
+      "turbo",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "But just then, little Pip came zooming through the snow.",
+    "cam": "wide",
+    "do": [
+     [
+      "pip",
+      "enter:right"
+     ],
+     [
+      "pip",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "pip",
+    "say": "Bolt! Bolt! There are paw prints! All around my house!",
+    "cam": "close:pip",
+    "do": [
+     [
+      "pip",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "text": "WHOSE PAW PRINTS?",
+    "hold": 1.0,
+    "cam": "two:pip,bolt",
+    "do": [
+     [
+      "pip",
+      "eyes_big"
+     ]
+    ],
+    "sfx": "suspicious"
+   },
+   {
+    "who": "narr",
+    "say": "What do you think Bolt will find next time? We'll find out in the next episode!",
+    "cam": "wide",
+    "do": []
+   }
+  ]
+ },
+ "long": {
+  "title": "Turbo Broke Bertha's Golden Bell! 🔔",
+  "description": "\"I broke it in one spin. Hiding it was the heavy part.\" — Turbo\nTurbo is keeping Bertha's very first school bell safe for one snowy night, and then the handle snaps off. Will he hide it, or tell her the truth before sunrise? Inspector Bolt #40\n\n#series #3DAnimation #InspectorBolt",
+  "tags": [
+   "inspector bolt",
+   "cartoon cars",
+   "car cartoons for kids",
+   "kids cartoon",
+   "3d animation",
+   "series",
+   "stories for kids",
+   "wheelburg",
+   "winter cartoon",
+   "telling the truth",
+   "saying sorry",
+   "honesty for kids",
+   "turbo",
+   "big bertha",
+   "cars story"
+  ],
+  "thumb_text": "HIDE IT?!",
+  "thumb_beat": 2,
+  "localizations": {
+   "es": {
+    "title": "¡Turbo rompió la campana dorada de Bertha! 🔔",
+    "description": "\"La rompí con un solo giro. Esconderla fue lo difícil.\" — Turbo\nTurbo cuida la primera campana escolar de Bertha durante una noche de nieve, y el asa se rompe. ¿La esconderá o le dirá la verdad antes del amanecer? Inspector Bolt #40\n\n#serie #Animación3D #InspectorBolt"
+   },
+   "pt": {
+    "title": "Turbo quebrou o sino dourado da Bertha! 🔔",
+    "description": "\"Eu quebrei com um giro só. Esconder foi a parte pesada.\" — Turbo\nTurbo está guardando o primeiro sino escolar da Bertha numa noite de neve, e a alça quebra. Ele vai esconder ou contar a verdade antes do amanhecer? Inspector Bolt #40\n\n#série #Animação3D #InspectorBolt"
+   },
+   "ar": {
+    "title": "توربو كسر جرس بيرثا الذهبي! 🔔",
+    "description": "\"كسرته بلفة واحدة. لكن إخفاؤه كان الجزء الثقيل.\" — توربو\nتوربو يحرس أول جرس مدرسي لبيرثا في ليلة ثلجية، ثم ينكسر المقبض. هل سيخفيه أم سيقول الحقيقة قبل شروق الشمس؟ Inspector Bolt #40\n\n#مسلسل #رسوم_ثلاثية_الأبعاد #InspectorBolt"
+   },
+   "fr": {
+    "title": "Turbo a cassé la cloche dorée de Bertha ! 🔔",
+    "description": "\"Je l'ai cassée en un seul tour. La cacher, c'était ça le plus lourd.\" — Turbo\nTurbo garde la toute première cloche d'école de Bertha pendant une nuit de neige, et la poignée se casse. Va-t-il la cacher ou dire la vérité avant le lever du soleil ? Inspector Bolt #40\n\n#série #Animation3D #InspectorBolt"
+   },
+   "ja": {
+    "title": "ターボがバーサの金のベルをこわした!🔔",
+    "description": "「こわしたのは一回転。かくすほうがずっと重かった。」— ターボ\n雪の夜、ターボはバーサのはじめての学校のベルをあずかっていたけど、持ち手がポキッ。かくす?それとも朝までに本当のことを言う?Inspector Bolt #40\n\n#シリーズ #3Dアニメ #InspectorBolt"
+   },
+   "ko": {
+    "title": "터보가 버사의 황금 종을 망가뜨렸어요! 🔔",
+    "description": "\"한 바퀴 돌다가 망가뜨렸어. 숨기는 게 더 무거웠어.\" — 터보\n눈 오는 밤, 터보는 버사의 첫 학교 종을 맡아 주다가 손잡이를 부러뜨려요. 숨길까요, 아니면 해가 뜨기 전에 솔직하게 말할까요? Inspector Bolt #40\n\n#시리즈 #3D애니메이션 #InspectorBolt"
+   },
+   "de": {
+    "title": "Turbo hat Berthas goldene Glocke kaputt gemacht! 🔔",
+    "description": "\"Kaputt war sie in einer Drehung. Das Verstecken war das Schwere.\" — Turbo\nTurbo passt eine verschneite Nacht lang auf Berthas allererste Schulglocke auf, und dann bricht der Griff ab. Versteckt er sie oder sagt er vor Sonnenaufgang die Wahrheit? Inspector Bolt #40\n\n#Serie #3DAnimation #InspectorBolt"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 20,
+   "top": "WILL HE TELL HER?",
+   "title": "Oops! Turbo Broke His Friend's Bell 😬 #shorts",
+   "description": "One spin, one clonk, one big secret. Will Turbo tell? Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "inspector bolt",
+    "kids cartoon",
+    "cartoon cars",
+    "honesty"
+   ],
+   "localizations": {
+    "es": {
+     "title": "¡Uy! Turbo rompió la campana de su amiga 😬 #shorts",
+     "description": "Un giro, un golpe, un gran secreto. ¿Lo contará Turbo? Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Ops! Turbo quebrou o sino da amiga 😬 #shorts",
+     "description": "Um giro, um clonc, um grande segredo. O Turbo vai contar? Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "أوه! توربو كسر جرس صديقته 😬 #shorts",
+     "description": "لفة واحدة، طقّة واحدة، وسر كبير. هل سيعترف توربو؟ الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Oups ! Turbo a cassé la cloche de son amie 😬 #shorts",
+     "description": "Un tour, un bong, un gros secret. Turbo va-t-il le dire ? Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "あっ!ターボが友だちのベルをこわしちゃった😬 #shorts",
+     "description": "一回転、ゴツン、そして大きなひみつ。ターボは言えるかな?フルエピソード:{LONG_URL}"
+    },
+    "ko": {
+     "title": "앗! 터보가 친구의 종을 망가뜨렸어요 😬 #shorts",
+     "description": "한 바퀴, 쿵, 그리고 커다란 비밀. 터보는 말할 수 있을까요? 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Ups! Turbo hat die Glocke seiner Freundin kaputt gemacht 😬 #shorts",
+     "description": "Eine Drehung, ein Klonk, ein großes Geheimnis. Sagt Turbo es? Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
