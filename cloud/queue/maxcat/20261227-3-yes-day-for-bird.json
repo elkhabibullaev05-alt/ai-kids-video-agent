@@ -1,0 +1,1298 @@
+{
+ "id": "20261227-3-yes-day-for-bird",
+ "plot": "Max bets Bird it won't rain, gets 'rained' on during his nap and must say yes to everything Bird asks until dinner (horse rides, a terrible song, giving Dog his sardine, telling Grandma he's beautiful in a pink flower hat, a cone-shouted dance, a twig nest on his head), until he notices the bird bath is empty: the 'rain' was Dog's morning shake next to his nap spot, so Max actually won and spends the last five minutes of his own Yes Day before fish-pie dinner.",
+ "script": {
+  "title": "Yes Day for Bird",
+  "lead_in": 0,
+  "set": {
+   "place": "garden",
+   "time": "day"
+  },
+  "chars": {
+   "max": {
+    "name": "Max",
+    "voice": "am_puck",
+    "speed": 1.05,
+    "pitch": 2,
+    "color": [
+     0.98,
+     0.48,
+     0.1
+    ],
+    "kind": "cat",
+    "size": 1.0,
+    "home": [
+     -2,
+     6
+    ]
+   },
+   "dog": {
+    "name": "Dog",
+    "voice": "am_michael",
+    "speed": 1.0,
+    "pitch": -1,
+    "color": [
+     0.75,
+     0.55,
+     0.3
+    ],
+    "kind": "dog",
+    "size": 1.0,
+    "home": [
+     5,
+     8
+    ]
+   },
+   "mouse": {
+    "name": "Mouse",
+    "voice": "af_sky",
+    "speed": 1.1,
+    "pitch": 4,
+    "color": [
+     0.7,
+     0.7,
+     0.75
+    ],
+    "kind": "mouse",
+    "size": 1.0,
+    "home": [
+     1.5,
+     5
+    ]
+   },
+   "bird": {
+    "name": "Bird",
+    "voice": "af_bella",
+    "speed": 1.15,
+    "pitch": 5,
+    "color": [
+     0.25,
+     0.6,
+     1.0
+    ],
+    "kind": "bird",
+    "size": 1.0,
+    "home": [
+     2,
+     10
+    ]
+   },
+   "grandma": {
+    "name": "Grandma",
+    "voice": "bf_emma",
+    "speed": 0.95,
+    "pitch": 0,
+    "color": [
+     0.6,
+     0.35,
+     0.7
+    ],
+    "kind": "grandma",
+    "size": 1.0,
+    "home": [
+     -6,
+     9
+    ]
+   },
+   "narr": {
+    "name": "Narrator",
+    "voice": "bf_isabella",
+    "speed": 1.0,
+    "pitch": 0
+   }
+  },
+  "props": [
+   {
+    "id": "bath",
+    "type": "box",
+    "color": [
+     0.55,
+     0.75,
+     0.95
+    ],
+    "at": [
+     3.0,
+     6.0,
+     0.0
+    ],
+    "visible": true,
+    "scale": 0.45
+   },
+   {
+    "id": "sardine",
+    "type": "banana",
+    "color": [
+     0.75,
+     0.8,
+     0.85
+    ],
+    "at": [
+     0.0,
+     7.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "hat",
+    "type": "cone",
+    "color": [
+     1.0,
+     0.5,
+     0.75
+    ],
+    "at": [
+     1.0,
+     9.0,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   },
+   {
+    "id": "cone",
+    "type": "cone",
+    "color": [
+     1.0,
+     0.55,
+     0.1
+    ],
+    "at": [
+     -1.5,
+     9.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.35
+   },
+   {
+    "id": "nest",
+    "type": "ball",
+    "color": [
+     0.45,
+     0.3,
+     0.15
+    ],
+    "at": [
+     -2.0,
+     7.5,
+     0.0
+    ],
+    "visible": false,
+    "scale": 0.25
+   }
+  ],
+  "beats": [
+   {
+    "who": "bird",
+    "say": "Faster, horsey! Faster! Around the apple tree again!",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "max",
+      "enter:left"
+     ],
+     [
+      "max",
+      "to:1,7"
+     ],
+     [
+      "bird",
+      "enter:left"
+     ],
+     [
+      "bird",
+      "to:1.5,8.5"
+     ]
+    ],
+    "text": "YES DAY",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Why am I the horse? I am a cat! A proud cat!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "to:-1,8"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "This morning, Max bet Bird it would not rain today.",
+    "cam": "prop:bath",
+    "do": [
+     [
+      "bath",
+      "bounce"
+     ],
+     [
+      "dog",
+      "enter:right"
+     ],
+     [
+      "dog",
+      "to:4,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Ten seconds later, it rained. Right on Max's nap.",
+    "cam": "two:max,dog",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Rain? I missed it. I was having my morning bath.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "A bet is a bet. Rule one: say yes to everything.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "enter:left"
+     ],
+     [
+      "mouse",
+      "to:0,6"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Everything Bird asks, until Grandma calls everyone for dinner.",
+    "cam": "two:mouse,max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ],
+    "text": "UNTIL DINNER",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Fine. How bad can one small bird really be?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Very bad. Gloriously bad. Wish number one!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ],
+     [
+      "bird",
+      "to:0,9"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Sing me a song about how wonderful I am.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Oh Bird, you are small... and blue... and very loud.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I want to help! I know one note! Just one!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "jump"
+     ],
+     [
+      "dog",
+      "to:2,8"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Laaaaaaaaaaa.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "to:1,8"
+     ],
+     [
+      "max",
+      "shake"
+     ]
+    ],
+    "text": "LAAAAA",
+    "hold": 0.5
+   },
+   {
+    "who": "bird",
+    "say": "Beautiful. Both of you. Terrible, but truly beautiful.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Wait. Can I ask Max for things too?",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:0.5,7.5"
+     ],
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "No! Only Bird! Absolutely, completely not you!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Max, wish number two. Say yes to one Dog wish.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "...Yes.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ],
+    "text": "YES.",
+    "hold": 0.5
+   },
+   {
+    "who": "dog",
+    "say": "Your lunch sardine. The big shiny one. Please.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ],
+     [
+      "sardine",
+      "show"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max had saved that sardine since breakfast. All morning.",
+    "cam": "prop:sardine",
+    "do": [
+     [
+      "sardine",
+      "bounce"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Goodbye, my little silver friend. I will never forget you.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ],
+     [
+      "sardine",
+      "to:dog"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Mmm. Tastes like friendship. And fish. Mostly fish.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "laugh"
+     ],
+     [
+      "sardine",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Wish number three! Put on this lovely flower hat.",
+    "cam": "prop:hat",
+    "do": [
+     [
+      "hat",
+      "show"
+     ],
+     [
+      "hat",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's pink. It has a bee on it. A plastic bee.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Now tell the very next person you are beautiful.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "grandma",
+    "say": "Hello, darlings! Has anyone seen my garden gloves?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-4,8"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Grandma. I am... beautiful.",
+    "cam": "two:max,grandma",
+    "do": [
+     [
+      "max",
+      "turn:grandma"
+     ]
+    ],
+    "text": "I AM BEAUTIFUL",
+    "hold": 0.5
+   },
+   {
+    "who": "grandma",
+    "say": "I've always known it, sweetheart. Now, gloves, anyone?",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Grandma left with her gloves. Max left with no pride.",
+    "cam": "wide",
+    "do": [
+     [
+      "grandma",
+      "exit"
+     ],
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "It's only noon. Dinner is six hours away. I won't survive.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ],
+    "text": "6 HOURS LEFT",
+    "hold": 0.5
+   },
+   {
+    "who": "mouse",
+    "say": "Then don't let her finish a sentence. Be clever.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:-1,6.5"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Clever. Yes. I will pretend I can't hear her.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Max! Wish number four!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:-1,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "What? Sorry! Can't hear you! Very windy today! Whoosh!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "There was no wind. Not even a tiny breeze.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "all",
+      "look:max"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "No problem. I found Grandma's big garden cone.",
+    "cam": "prop:cone",
+    "do": [
+     [
+      "cone",
+      "show"
+     ],
+     [
+      "cone",
+      "to:bird"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "MAX! DO A LITTLE DANCE! A LITTLE DANCE!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ]
+    ],
+    "text": "DANCE!",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Yes. Yes. I'm dancing. Please stop yelling at me.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "spin"
+     ],
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Ooh, dancing! I know one move too!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "to:0,7.5"
+     ],
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Dog's one move was falling over. He did it eight times.",
+    "cam": "two:dog,max",
+    "do": [
+     [
+      "dog",
+      "squash"
+     ],
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Good news, Max. Only five hours and fifty minutes left.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:-0.5,6.5"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Wish number five. Build me a nest. On your head.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "happy"
+     ],
+     [
+      "cone",
+      "hide"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "My head is not a house! It is a head!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ],
+    "text": "NOT A NEST",
+    "hold": 0.5
+   },
+   {
+    "who": "bird",
+    "say": "Rule one, Max. Everything. Every single thing.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max collected forty-one twigs. Each one itchier than the last.",
+    "cam": "prop:nest",
+    "do": [
+     [
+      "nest",
+      "show"
+     ],
+     [
+      "nest",
+      "to:max"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Ah... ahh... AHHH-CHOO!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "squash"
+     ],
+     [
+      "nest",
+      "to:dog"
+     ]
+    ],
+    "text": "ACHOO!",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "The nest flew off and landed perfectly on Dog.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I have a hat! A twig hat! Nobody touch my hat!",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Fine. Dog can be my house. Max, you're my servant.",
+    "cam": "two:bird,dog",
+    "do": [
+     [
+      "bird",
+      "to:4,9"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "This morning I was a horse. Now I'm a servant.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Grandma's oven is on. Dinner in ten minutes. One last wish.",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "to:-1.5,7"
+     ]
+    ],
+    "text": "10 MINUTES",
+    "hold": 0.5
+   },
+   {
+    "who": "bird",
+    "say": "I saved the biggest wish for last. Get ready, Max.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Not the bird bath. Please. Anything but the bird bath.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "shake"
+     ]
+    ],
+    "text": "NOT THE BATH",
+    "hold": 0.5
+   },
+   {
+    "who": "narr",
+    "say": "Max looked over at the bird bath. And then he saw it.",
+    "cam": "prop:bath",
+    "do": [
+     [
+      "bath",
+      "spin"
+     ],
+     [
+      "max",
+      "to:2,7"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Wait. Why is the bird bath empty? It was full yesterday.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Oh, I had my morning bath. Then a big happy shake.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "shake"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Dog. Where exactly were you standing when you shook?",
+    "cam": "close:mouse",
+    "do": [
+     [
+      "mouse",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Right next to Max's nap spot. Under the apple tree.",
+    "cam": "two:dog,mouse",
+    "do": [
+     [
+      "dog",
+      "to:-1,8"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "It never rained this morning. The rain was Dog.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "look:dog"
+     ]
+    ],
+    "text": "IT WAS DOG",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "I didn't lose the bet. I WON the bet!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Oh. Well. That's... a very interesting little detail.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "to:0,9.5"
+     ],
+     [
+      "bird",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "mouse",
+    "say": "Rules are rules. Now it's Max's Yes Day. Until dinner.",
+    "cam": "two:mouse,bird",
+    "do": [
+     [
+      "mouse",
+      "to:0,6.5"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Dinner is in five minutes. I will make them count.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Wish one. Take back your flower hat. You wear it.",
+    "cam": "two:max,bird",
+    "do": [
+     [
+      "hat",
+      "to:bird"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "It's bigger than me! I can't see anything at all!",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "spin"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Wish two. Tell me I am the greatest cat alive.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "turn:front"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "You are the greatest cat... in this garden... today.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "sad"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "I'll take it. Wish three. Now you sing my song.",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "laugh"
+     ]
+    ]
+   },
+   {
+    "who": "bird",
+    "say": "Oh Max, you are orange... and fluffy... and sardine-less.",
+    "cam": "close:bird",
+    "do": [
+     [
+      "bird",
+      "jump"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "I can do the high note! Laaaaaaaaaa!",
+    "cam": "two:dog,bird",
+    "do": [
+     [
+      "dog",
+      "to:1,8.5"
+     ],
+     [
+      "dog",
+      "jump"
+     ]
+    ],
+    "text": "LAAAAA",
+    "hold": 0.5
+   },
+   {
+    "who": "grandma",
+    "say": "Dinner, darlings! Fish pie tonight! Come and wash your paws!",
+    "cam": "close:grandma",
+    "do": [
+     [
+      "grandma",
+      "enter:left"
+     ],
+     [
+      "grandma",
+      "to:-4,8"
+     ]
+    ],
+    "text": "DINNER!",
+    "hold": 0.5
+   },
+   {
+    "who": "max",
+    "say": "Fish pie! Best Yes Day ever! Yes, Grandma! Yes, yes!",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "jump"
+     ],
+     [
+      "max",
+      "to:-3,7"
+     ]
+    ]
+   },
+   {
+    "who": "narr",
+    "say": "Max learned one thing today. Always check the bird bath first.",
+    "cam": "wide",
+    "do": [
+     [
+      "all",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "dog",
+    "say": "Hey Max. Tomorrow, I bet you it won't snow.",
+    "cam": "close:dog",
+    "do": [
+     [
+      "dog",
+      "happy"
+     ]
+    ]
+   },
+   {
+    "who": "max",
+    "say": "Deal. Wait. Where exactly will you be standing?",
+    "cam": "close:max",
+    "do": [
+     [
+      "max",
+      "eyes_big"
+     ]
+    ]
+   }
+  ]
+ },
+ "long": {
+  "title": "Max Lost a Bet… Now He Must Say YES to Bird 😩",
+  "description": "\"This morning I was a horse. Now I'm a servant.\" 🐱\nMax bet Bird it wouldn't rain — ten seconds later it rained right on his nap. Now he has to say yes to everything Bird wants until dinner… until he looks at the bird bath.\n#MaxTheCuriousCat #CatAndDog #FunnyPets",
+  "tags": [
+   "funny cat",
+   "cat and dog",
+   "cat lost a bet",
+   "yes day",
+   "cat and bird",
+   "funny pets",
+   "cat comedy",
+   "3d animation",
+   "animated comedy",
+   "max the curious cat"
+  ],
+  "thumb_text": "YES TO BIRD?!",
+  "thumb_beat": 23,
+  "localizations": {
+   "es": {
+    "title": "Max perdió una apuesta… ahora le dice SÍ a Bird 😩",
+    "description": "\"Esta mañana era un caballo. Ahora soy un sirviente.\" 🐱\nMax apostó a que no llovería, y diez segundos después le llovió encima de la siesta. Ahora debe decirle sí a todo lo que pida Bird hasta la cena… hasta que mira el bebedero de pájaros.\n#MaxTheCuriousCat #GatoYPerro #MascotasGraciosas"
+   },
+   "pt": {
+    "title": "Max perdeu uma aposta… agora diz SIM para a Bird 😩",
+    "description": "\"De manhã eu era um cavalo. Agora sou um criado.\" 🐱\nMax apostou que não ia chover, e dez segundos depois choveu bem na soneca dele. Agora ele tem que dizer sim a tudo que a Bird pedir até o jantar… até olhar para a banheira dos pássaros.\n#MaxTheCuriousCat #GatoECachorro #PetsEngraçados"
+   },
+   "ar": {
+    "title": "ماكس خسر رهانًا… والآن يقول نعم لبيرد 😩",
+    "description": "\"في الصباح كنت حصانًا. والآن أنا خادم.\" 🐱\nراهن ماكس أنها لن تمطر، وبعد عشر ثوانٍ نزل المطر على قيلولته. الآن عليه أن يقول نعم لكل ما تطلبه بيرد حتى العشاء… إلى أن ينظر إلى حوض الطيور.\n#MaxTheCuriousCat #قط_وكلب #حيوانات_مضحكة"
+   },
+   "fr": {
+    "title": "Max a perdu un pari… il doit dire OUI à Bird 😩",
+    "description": "\"Ce matin, j'étais un cheval. Maintenant, je suis un serviteur.\" 🐱\nMax a parié qu'il ne pleuvrait pas, et dix secondes plus tard, il a plu sur sa sieste. Il doit dire oui à tout ce que Bird demande jusqu'au dîner… jusqu'à ce qu'il regarde le bain des oiseaux.\n#MaxTheCuriousCat #ChatEtChien #AnimauxDrôles"
+   },
+   "ja": {
+    "title": "賭けに負けたマックス、バードに全部「イエス」😩",
+    "description": "「朝は馬だった。今は召し使いだ」🐱\n「今日は雨が降らない」と賭けたマックス。10秒後、昼寝中の彼に雨が。夕ごはんまでバードの言うことに全部イエスと言わなきゃいけない…鳥の水浴び場を見るまでは。\n#MaxTheCuriousCat #ネコとイヌ #おもしろペット"
+   },
+   "ko": {
+    "title": "내기에 진 맥스, 이제 버드에게 무조건 YES 😩",
+    "description": "\"아침엔 말이었는데, 이젠 하인이야.\" 🐱\n맥스는 오늘 비가 안 온다는 데 걸었고, 10초 뒤 낮잠 자던 그 위로 비가 내렸다. 이제 저녁까지 버드가 원하는 건 전부 '예'라고 해야 한다… 새 물통을 보기 전까지는.\n#MaxTheCuriousCat #고양이와강아지 #웃긴동물"
+   },
+   "de": {
+    "title": "Max hat eine Wette verloren… jetzt JA zu Bird 😩",
+    "description": "\"Heute Morgen war ich ein Pferd. Jetzt bin ich ein Diener.\" 🐱\nMax wettete, dass es nicht regnet – zehn Sekunden später regnete es auf sein Nickerchen. Jetzt muss er bis zum Abendessen zu allem Ja sagen, was Bird will… bis er zur Vogeltränke schaut.\n#MaxTheCuriousCat #KatzeUndHund #LustigeTiere"
+   }
+  }
+ },
+ "shorts": [
+  {
+   "beat": 0,
+   "dur": 16,
+   "top": "WHY AM I THE HORSE?!",
+   "title": "He Lost One Bet… Now He's a Horse 🐴 #cat #shorts",
+   "description": "One lost bet, and Bird has a horse. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "cat and bird"
+   ],
+   "localizations": {
+    "es": {
+     "title": "Perdió una apuesta… ahora es un caballo 🐴 #cat #shorts",
+     "description": "Una apuesta perdida y Bird ya tiene su caballo. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "Perdeu uma aposta… agora é um cavalo 🐴 #cat #shorts",
+     "description": "Uma aposta perdida e a Bird já tem seu cavalo. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "خسر رهانًا… والآن صار حصانًا 🐴 #cat #shorts",
+     "description": "رهان واحد خاسر، وبيرد صار عندها حصان. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Un pari perdu… et le voilà cheval 🐴 #cat #shorts",
+     "description": "Un pari perdu, et Bird a trouvé son cheval. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "賭けに負けて…馬にされたネコ 🐴 #cat #shorts",
+     "description": "賭けに一回負けただけで、バードの馬に。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "내기 한 번 졌더니… 말이 됐다 🐴 #cat #shorts",
+     "description": "내기 한 번 졌을 뿐인데, 버드의 말이 됐다. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Eine Wette verloren… jetzt ist er ein Pferd 🐴 #cat #shorts",
+     "description": "Eine verlorene Wette, und Bird hat ihr Pferd. Ganze Folge: {LONG_URL}"
+    }
+   }
+  },
+  {
+   "beat": 22,
+   "dur": 18,
+   "top": "SAY IT TO GRANDMA...",
+   "title": "Cat Has to Tell Grandma He's Beautiful 🌸 #cat #shorts",
+   "description": "Pink hat, plastic bee, and Grandma right there. Full episode: {LONG_URL}",
+   "tags": [
+    "shorts",
+    "cat",
+    "funny cat",
+    "grandma"
+   ],
+   "localizations": {
+    "es": {
+     "title": "El gato tiene que decirle a la abuela que es guapo 🌸 #cat #shorts",
+     "description": "Sombrero rosa, abeja de plástico y la abuela delante. Episodio completo: {LONG_URL}"
+    },
+    "pt": {
+     "title": "O gato tem que dizer à vovó que é lindo 🌸 #cat #shorts",
+     "description": "Chapéu rosa, abelha de plástico e a vovó bem na frente. Episódio completo: {LONG_URL}"
+    },
+    "ar": {
+     "title": "على القط أن يقول للجدة إنه جميل 🌸 #cat #shorts",
+     "description": "قبعة وردية، نحلة بلاستيكية، والجدة أمامه. الحلقة كاملة: {LONG_URL}"
+    },
+    "fr": {
+     "title": "Le chat doit dire à Mamie qu'il est beau 🌸 #cat #shorts",
+     "description": "Chapeau rose, abeille en plastique, et Mamie juste devant. Épisode complet : {LONG_URL}"
+    },
+    "ja": {
+     "title": "おばあちゃんに「ぼくは美しい」と言うネコ 🌸 #cat #shorts",
+     "description": "ピンクの帽子にプラスチックのハチ、目の前にはおばあちゃん。本編はこちら：{LONG_URL}"
+    },
+    "ko": {
+     "title": "할머니에게 '난 아름다워'라고 해야 하는 고양이 🌸 #cat #shorts",
+     "description": "분홍 모자, 플라스틱 벌, 그리고 바로 앞의 할머니. 전체 에피소드: {LONG_URL}"
+    },
+    "de": {
+     "title": "Der Kater muss Oma sagen, dass er schön ist 🌸 #cat #shorts",
+     "description": "Rosa Hut, Plastikbiene und Oma direkt vor ihm. Ganze Folge: {LONG_URL}"
+    }
+   }
+  }
+ ]
+}
