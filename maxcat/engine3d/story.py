@@ -330,7 +330,10 @@ def clear_view(c, tm, loc, tgt, side):
         a, b = Vector((l.x, l.y)), Vector((tgt.x, tgt.y)); ab = b - a; n2 = ab.length_squared or 1e-6
         for o, q in others:
             q2 = Vector((q.x, q.y)); u = (q2 - a).dot(ab) / n2
-            if 0.05 < u < 1.1 and (a + ab * u - q2).length < max(C[o]["W"], C[o]["L"]) / 2 + 0.3 \
+            # 2026-12-27 review: max-lives-in-the-tree thumb had Bird right on Max's face and Dog's head over his cheek
+            # although the check passed: it only tested the line to the face centre (+0.3). Half the hero's head
+            # counts too, so a small blocker beside that line is caught.
+            if 0.05 < u < 1.1 and (a + ab * u - q2).length < max(C[o]["W"], C[o]["L"]) / 2 + 0.3 + 0.45 * C[c]["size"] \
                     and l.z + (tgt.z - l.z) * u < q.z + C[o]["H"] + 0.2:
                 return True
         return False

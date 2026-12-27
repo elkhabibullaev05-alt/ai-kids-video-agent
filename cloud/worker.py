@@ -642,6 +642,22 @@ def produce(job, jf):
     rng = ["--range", "1-24"] if QUICK else []
     # 2026-11-11 owner: Full HD quality on every channel -> 1280 px EEVEE frames (was 854) upscaled to 1920x1080
     blender(["--tl", os.path.join(d, "timeline.json"), "--out", os.path.join(d, "frames"), "--res", str(CFG.get("render_res", 1280)), "--samples", "2", *rng])
+    # 2026-12-27 review: bolt 'who-moved-bus-stop' (83 beats) and hollow 'boston-molasses-wave' (97 beats) were rejected
+    # as "uzun video uchun qisqa (3 daqiqadan kam)" while the PC/WSL kept restarting mid-render: ffmpeg's f_%04d input
+    # stops at the first missing or broken frame, so a gap made a 4-12 min story into a <3 min video and a good script
+    # was thrown away. Check the frames first; drop broken ones and raise (the job is kept, the render resumes).
+    if not QUICK:
+        want = int(tl["duration"] * 12) - 1
+        fdir = os.path.join(d, "frames")
+        broken = [p for p in glob.glob(os.path.join(fdir, "f_*.png")) if os.path.getsize(p) < 1024]
+        for p in broken:
+            os.remove(p)
+        have = {int(m.group(1)) for m in (re.match(r"f_(\d+)\.png$", os.path.basename(p))
+                                          for p in glob.glob(os.path.join(fdir, "f_*.png"))) if m}
+        first_gap = next((i for i in range(1, want + 1) if i not in have), None)
+        if broken or first_gap is not None:
+            raise RuntimeError(f"render incomplete: {len(have)}/{want} frames, first gap at {first_gap}, "
+                               f"{len(broken)} broken removed (resume)")
     status("assemble", job=jid)
     sh([PY, os.path.join(ENG, "soundtrack.py"), d])
     long_mp4 = os.path.join(d, "long.mp4")
