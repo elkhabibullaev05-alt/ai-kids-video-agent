@@ -82,3 +82,4 @@ the laptop "komputer", then check the Studio channel name is "Seoul Night Remix"
 the fix: "Ortiqcha brauzerdagi Claude kengaytmasi → Disconnect".
 Watchdog 2026-12-27 07:40 UTC: "Browser 1" (Windows, deviceId 278a458b-d9ae-4402-bb2a-56289e9190bc) was selected with
 `select_browser` and served youtube.com in Uzbek UI (the owner's Chrome). Choose that one first; then still verify the Studio channel name.
+Watchdog 2026-12-28 17:50 UTC: the display names swapped — deviceId 278a458b-… is now listed as "Browser 2" and fd58b45f-… as "Browser 1". Go by deviceId, never by the name. The owner was asked to Disconnect the extra one.
